@@ -1688,6 +1688,216 @@
   ]
 },
 {
+  "id": "domanda",
+  "sid": "2026-00518",
+  "word": "domanda",
+  "ipa": "/doˈmanda/",
+  "level": "A2",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "女性名詞。単数 la domanda、複数 le domande",
+      "it": "sostantivo femminile; singolare la domanda, plurale le domande"
+    },
+    "gender": "feminine",
+    "plural": "domande",
+    "pattern": "fare / porre una domanda a + persona / rispondere a una domanda / presentare una domanda di o per + oggetto / domanda di + bene o servizio"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "conversation",
+      "education",
+      "administration",
+      "law",
+      "intellectual_property",
+      "economics"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "答えや情報を求める質問",
+      "試験やアンケートの設問",
+      "官庁・学校などに対する正式な申請・出願、またはその書類",
+      "裁判所に対する請求・申立て",
+      "経済で、商品やサービスに対する需要"
+    ],
+    "it": [
+      "Parole con cui si chiede un’informazione o una risposta.",
+      "Quesito di un esame o di un questionario.",
+      "Richiesta formale rivolta a un ente o a un ufficio, oppure il documento che la contiene.",
+      "Richiesta rivolta al giudice affinché si pronunci su una pretesa.",
+      "In economia, quantità di un bene o servizio che gli acquirenti intendono acquistare a determinate condizioni."
+    ]
+  },
+  "nuance": {
+    "ja": "fare una domanda は通常「質問する」。presentare una domanda は「申請書を出す」で、質問を提出するとは限らない。fare domanda per un posto のように冠詞なしで使うと「職などに応募する」の意味にもなる。richiesta は物・対応・許可などを求める「依頼・要請」全般。経済では domanda が需要、offerta が供給。知財では domanda di brevetto は「特許出願」で、すでに成立した brevetto「特許」とは区別する。",
+    "it": "Fare una domanda indica di norma il chiedere un’informazione; presentare una domanda significa inoltrare una richiesta formale. Senza articolo, fare domanda per un posto può significare candidarsi. Richiesta è più ampio e si usa anche per chiedere oggetti, interventi o permessi. In economia domanda si contrappone a offerta. La domanda di brevetto è la richiesta di concessione, non il brevetto già concesso."
+  },
+  "etymology": {
+    "ja": "動詞 domandare「尋ねる、求める」から派生した名詞。「答えを求める」が質問、「許可や措置を求める」が申請、「商品やサービスを求める」が需要という形でつながる。",
+    "it": "Deriva dal verbo domandare, «chiedere». Nei diversi usi cambia ciò che si chiede: una risposta, un provvedimento oppure un bene o servizio."
+  },
+  "minimal": [
+    {
+      "word": "domanda",
+      "ja": "質問、正式な申請・出願、経済上の需要",
+      "it": "quesito, richiesta formale oppure domanda di mercato"
+    },
+    {
+      "word": "richiesta",
+      "ja": "依頼・要請の一般語。正式な申請とは限らない",
+      "it": "atto di chiedere qualcosa, anche senza una procedura formale"
+    },
+    {
+      "word": "quesito",
+      "ja": "試験の設問や専門家に提示する問いなど、明確な形をとった質問",
+      "it": "domanda formulata in modo preciso, per esempio in un esame o a un esperto"
+    },
+    {
+      "word": "istanza",
+      "ja": "官庁や裁判所に対する申請・申立て。改まった用語",
+      "it": "richiesta formale rivolta all’autorità, in linguaggio amministrativo o giuridico"
+    },
+    {
+      "word": "offerta",
+      "ja": "経済での「供給」。また別の文脈では「申し出」",
+      "it": "in economia, la quantità proposta sul mercato; in altri contesti, una proposta"
+    }
+  ],
+  "synonyms": [
+    "quesito",
+    "interrogativo",
+    "richiesta",
+    "istanza"
+  ],
+  "equivalents": {
+    "en": [
+      "question",
+      "application",
+      "demand"
+    ],
+    "de": [
+      "Frage",
+      "Antrag",
+      "Nachfrage"
+    ],
+    "fr": [
+      "question",
+      "demande",
+      "demande du marché"
+    ],
+    "es": [
+      "pregunta",
+      "solicitud",
+      "demanda"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "fare una domanda",
+      "ja": "質問する"
+    },
+    {
+      "it": "porre una domanda a qualcuno",
+      "ja": "人に質問を投げかける"
+    },
+    {
+      "it": "rispondere a una domanda",
+      "ja": "質問に答える"
+    },
+    {
+      "it": "domanda a risposta multipla",
+      "ja": "選択式の設問"
+    },
+    {
+      "it": "domanda aperta",
+      "ja": "自由回答式の質問・設問"
+    },
+    {
+      "it": "domanda retorica",
+      "ja": "修辞疑問（答えを求めない問い）"
+    },
+    {
+      "it": "presentare una domanda",
+      "ja": "申請書を提出する"
+    },
+    {
+      "it": "fare domanda per un posto",
+      "ja": "職に応募する"
+    },
+    {
+      "it": "domanda di ammissione",
+      "ja": "入学・参加などの申請"
+    },
+    {
+      "it": "accogliere una domanda",
+      "ja": "申請・申立てを認める"
+    },
+    {
+      "it": "respingere una domanda",
+      "ja": "申請・申立てを退ける"
+    },
+    {
+      "it": "depositare una domanda di brevetto",
+      "ja": "特許出願をする"
+    },
+    {
+      "it": "domanda di registrazione di un marchio",
+      "ja": "商標登録出願"
+    },
+    {
+      "it": "domanda e offerta",
+      "ja": "需要と供給"
+    },
+    {
+      "it": "aumento della domanda",
+      "ja": "需要の増加"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Posso farti una domanda prima che tu vada via?",
+      "ja": "帰る前に一つ聞いてもいい？"
+    },
+    {
+      "it": "L’ultima domanda dell’esame era a risposta multipla.",
+      "ja": "試験の最後の設問は選択式だった。"
+    },
+    {
+      "it": "Ho fatto domanda per un posto in biblioteca.",
+      "ja": "図書館の仕事に応募した。"
+    },
+    {
+      "it": "La domanda di ammissione va presentata entro venerdì.",
+      "ja": "入学申請書は金曜までに提出しなければならない。"
+    },
+    {
+      "it": "Abbiamo depositato la domanda di brevetto, ma il brevetto non è ancora stato concesso.",
+      "ja": "特許を出願したけれど、まだ特許は付与されていない。"
+    },
+    {
+      "it": "Il giudice ha respinto la domanda di risarcimento.",
+      "ja": "裁判官は損害賠償請求を退けた。"
+    },
+    {
+      "it": "Con l’arrivo dell’estate aumenta la domanda di ventilatori.",
+      "ja": "夏が来ると扇風機の需要が増える。"
+    },
+    {
+      "it": "La domanda di alloggi supera l’offerta.",
+      "ja": "住宅需要が供給を上回っている。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
