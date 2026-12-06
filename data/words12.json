@@ -3148,6 +3148,214 @@
   ]
 },
 {
+  "id": "scatola",
+  "sid": "2026-00525",
+  "word": "scatola",
+  "ipa": "/ˈskatola/",
+  "level": "A2",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "女性名詞。単数 la scatola、複数 le scatole",
+      "it": "sostantivo femminile; singolare la scatola, plurale le scatole"
+    },
+    "gender": "feminine",
+    "plural": "scatole",
+    "pattern": "scatola di + materiale o contenuto / scatola per + uso / mettere qualcosa in una scatola / alimento in scatola / comprare a scatola chiusa"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "daily_life",
+      "shopping",
+      "food",
+      "packing",
+      "technology",
+      "idioms"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "物を入れる箱・容器。紙、金属、プラスチックなどでできたもの",
+      "箱や缶一つ分の中身、またはその単位",
+      "in scatola の形で、食品が缶詰・缶入りであること",
+      "scatola nera の形で、航空機の飛行記録装置や内部の仕組みが見えないブラックボックス",
+      "複数形 scatole を用いる口語の慣用表現。rompere le scatole は「うるさく言う・うんざりさせる」"
+    ],
+    "it": [
+      "Contenitore per oggetti o alimenti, di cartone, metallo, plastica o altri materiali.",
+      "Ciò che è contenuto in una scatola, oppure la quantità contenuta.",
+      "Nella locuzione in scatola, di un alimento conservato in una confezione metallica.",
+      "Nella locuzione scatola nera, registratore di volo o sistema considerato senza conoscerne il funzionamento interno.",
+      "Al plurale in alcune locuzioni colloquiali, come rompere le scatole, «dare fastidio»."
+    ]
+  },
+  "nuance": {
+    "ja": "scatola di cartone の di は材質、scatola di biscotti の di は中身。scatola per scarpe なら用途を表す。tonno in scatola は「ツナ缶・缶詰のマグロ」。容器を数えるなら una scatoletta di tonno が自然。cartone だけなら段ボールという材質、または段ボール箱を指す。pacco は送る荷物・包みで、箱とは限らない。a scatola chiusa は、物や条件をよく確かめずに買ったり受け入れたりする言い方。",
+    "it": "In scatola di cartone il complemento indica il materiale; in scatola di biscotti indica il contenuto. Scatola per scarpe indica l’uso. Tonno in scatola descrive il prodotto; per contare le singole confezioni è comune una scatoletta di tonno. Cartone può indicare il materiale o una scatola di quel materiale; pacco indica un involucro o una spedizione, non necessariamente una scatola. A scatola chiusa significa senza aver verificato il prodotto o le condizioni."
+  },
+  "etymology": {
+    "ja": "中世ラテン語 castula に由来すると考えられている。Treccani は、語の中の音の順序が入れ替わった形とし、さらにゲルマン系の起源を挙げている。",
+    "it": "Probabilmente dal latino medievale castula, per metatesi; Treccani riconduce la forma medievale a un’origine germanica."
+  },
+  "minimal": [
+    {
+      "word": "scatola",
+      "ja": "箱一般。材質は紙、金属、プラスチックなどさまざま",
+      "it": "contenitore a forma di scatola, di materiali diversi"
+    },
+    {
+      "word": "scatoletta",
+      "ja": "小箱・小型の缶。ツナ缶などを数えるときに自然",
+      "it": "piccola scatola, spesso una confezione metallica per alimenti"
+    },
+    {
+      "word": "lattina",
+      "ja": "金属製の缶。炭酸飲料などの飲料缶にもよく使う",
+      "it": "piccolo contenitore metallico, frequente per le bevande"
+    },
+    {
+      "word": "cartone",
+      "ja": "厚紙・段ボール、またはその材質でできた箱",
+      "it": "materiale cartaceo rigido, o scatola fatta di quel materiale"
+    },
+    {
+      "word": "pacco",
+      "ja": "包み・小包。箱というよりひとまとめの荷物",
+      "it": "oggetto o insieme di oggetti imballati, spesso da spedire"
+    }
+  ],
+  "synonyms": [
+    "contenitore",
+    "recipiente",
+    "confezione",
+    "involucro"
+  ],
+  "equivalents": {
+    "en": [
+      "box",
+      "tin",
+      "can"
+    ],
+    "de": [
+      "Schachtel",
+      "Karton",
+      "Dose"
+    ],
+    "fr": [
+      "boîte",
+      "boîte de conserve"
+    ],
+    "es": [
+      "caja",
+      "lata"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "scatola di cartone",
+      "ja": "段ボール箱"
+    },
+    {
+      "it": "scatola di latta",
+      "ja": "ブリキの缶・金属製の箱"
+    },
+    {
+      "it": "scatola di plastica",
+      "ja": "プラスチック製の箱"
+    },
+    {
+      "it": "scatola di biscotti",
+      "ja": "ビスケット一箱・ビスケットの箱"
+    },
+    {
+      "it": "scatola per scarpe",
+      "ja": "靴を入れる箱"
+    },
+    {
+      "it": "scatola vuota",
+      "ja": "空き箱"
+    },
+    {
+      "it": "aprire una scatola",
+      "ja": "箱を開ける"
+    },
+    {
+      "it": "mettere qualcosa in una scatola",
+      "ja": "何かを箱に入れる"
+    },
+    {
+      "it": "il coperchio della scatola",
+      "ja": "箱のふた"
+    },
+    {
+      "it": "tonno in scatola",
+      "ja": "ツナ缶・缶詰のマグロ"
+    },
+    {
+      "it": "una scatoletta di tonno",
+      "ja": "ツナ缶一つ"
+    },
+    {
+      "it": "scatola nera",
+      "ja": "ブラックボックス・航空機の飛行記録装置"
+    },
+    {
+      "it": "scatole cinesi",
+      "ja": "入れ子の箱・入れ子構造"
+    },
+    {
+      "it": "comprare a scatola chiusa",
+      "ja": "中身や品質を確かめずに買う"
+    },
+    {
+      "it": "rompere le scatole a qualcuno",
+      "ja": "人をうんざりさせる・しつこく絡む（くだけた言い方）"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Ho messo i cavi in una scatola di cartone.",
+      "ja": "ケーブルを段ボール箱に入れたよ。"
+    },
+    {
+      "it": "Mi passi la scatola di biscotti che è sul tavolo?",
+      "ja": "テーブルの上のビスケットの箱を取ってくれる？"
+    },
+    {
+      "it": "Non buttare la scatola delle scarpe: possiamo usarla per le foto.",
+      "ja": "靴箱は捨てないで。写真を入れるのに使えるから。"
+    },
+    {
+      "it": "Per l’insalata basta una scatoletta di tonno.",
+      "ja": "サラダにはツナ缶一つで足りるよ。"
+    },
+    {
+      "it": "Dopo l’incidente hanno recuperato la scatola nera dell’aereo.",
+      "ja": "事故のあと、航空機の飛行記録装置が回収された。"
+    },
+    {
+      "it": "Prima di pagare, vorrei vedere il prodotto: non compro a scatola chiusa.",
+      "ja": "払う前に商品を見たいです。確かめずには買いません。"
+    },
+    {
+      "it": "Smettila di rompermi le scatole mentre lavoro.",
+      "ja": "仕事中にしつこく邪魔するのはやめてよ。"
+    },
+    {
+      "it": "Le scatole sono una dentro l’altra, come le scatole cinesi.",
+      "ja": "箱は入れ子になっていて、一つずつ内側に入っている。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
