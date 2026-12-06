@@ -2315,6 +2315,209 @@
   ]
 },
 {
+  "id": "fiume",
+  "sid": "2026-00521",
+  "word": "fiume",
+  "ipa": "/ˈfjume/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "男性名詞。単数 il fiume、複数 i fiumi。discorso fiume のような後置修飾では不変",
+      "it": "sostantivo maschile; singolare il fiume, plurale i fiumi; invariabile come modificatore posposto"
+    },
+    "gender": "masculine",
+    "plural": "fiumi",
+    "pattern": "lungo il fiume / sulla riva del fiume / il fiume sfocia in + luogo / un fiume di + nome / nome + fiume"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "geography",
+      "nature",
+      "travel",
+      "daily_life",
+      "figurative_language"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "川、河川",
+      "川のように流れる大量の液体",
+      "途切れず押し寄せる大勢の人や大量の言葉など",
+      "名詞の後ろについて、非常に長い・大がかりなことを表す"
+    ],
+    "it": [
+      "Corso d’acqua naturale di una certa estensione.",
+      "Grande quantità di liquido che scorre come un fiume.",
+      "In senso figurato, gran numero di persone o grande quantità di parole, pensieri e simili.",
+      "Posposto a un nome, indica durata o ampiezza eccezionali."
+    ]
+  },
+  "nuance": {
+    "ja": "fiume は普通の「川」。torrente は流れが急で、水量の変化が大きいことが多い。ruscello は小川。sorgente は水が湧き出す場所、foce は川が海・湖などに注ぐところ。un fiume di parole は「とめどない言葉」、discorso fiume は「やたら長い話・演説」。後者では複数でも discorsi fiume と fiume の形は変わらない。",
+    "it": "Fiume è il termine comune per un corso d’acqua di una certa importanza. Torrente indica spesso un corso più rapido e dalla portata più variabile; ruscello è un corso d’acqua piccolo. La sorgente è all’origine del corso d’acqua, la foce è dove esso sbocca, per esempio nel mare o in un lago. Un fiume di parole indica parole in grande quantità; un discorso fiume dura molto a lungo. In quest’ultimo uso fiume resta invariato anche al plurale: discorsi fiume."
+  },
+  "etymology": {
+    "ja": "ラテン語 flūmen「川、流れ」に由来し、fluere「流れる」と同じ語族。イタリア語の fluire「流れる」にもつながる。",
+    "it": "Dal latino flūmen, derivato da fluere, «scorrere». Alla stessa famiglia appartiene l’italiano fluire."
+  },
+  "minimal": [
+    {
+      "word": "fiume",
+      "ja": "ある程度の規模がある川・河川",
+      "it": "corso d’acqua naturale di una certa estensione"
+    },
+    {
+      "word": "torrente",
+      "ja": "急流・渓流。雨や季節で流量が大きく変わることが多い",
+      "it": "corso d’acqua spesso rapido e con portata variabile"
+    },
+    {
+      "word": "ruscello",
+      "ja": "小川、細い流れ",
+      "it": "piccolo corso d’acqua"
+    },
+    {
+      "word": "affluente",
+      "ja": "別の川などに流れ込む支流",
+      "it": "corso d’acqua che confluisce in un altro corso o in un bacino"
+    },
+    {
+      "word": "canale",
+      "ja": "水路。人工的なものも多く、自然の川とは限らない",
+      "it": "via d’acqua spesso artificiale, non necessariamente un fiume"
+    }
+  ],
+  "synonyms": [
+    "corso d’acqua",
+    "corso fluviale",
+    "flusso",
+    "torrente"
+  ],
+  "equivalents": {
+    "en": [
+      "river",
+      "stream (figurative)"
+    ],
+    "de": [
+      "Fluss",
+      "Strom"
+    ],
+    "fr": [
+      "rivière",
+      "fleuve"
+    ],
+    "es": [
+      "río",
+      "caudal (figurativo)"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "attraversare il fiume",
+      "ja": "川を渡る"
+    },
+    {
+      "it": "un ponte sul fiume",
+      "ja": "川に架かる橋"
+    },
+    {
+      "it": "passeggiare lungo il fiume",
+      "ja": "川沿いを散歩する"
+    },
+    {
+      "it": "la riva del fiume",
+      "ja": "川岸"
+    },
+    {
+      "it": "il letto del fiume",
+      "ja": "川床・河床"
+    },
+    {
+      "it": "la sorgente del fiume",
+      "ja": "川の源・水源"
+    },
+    {
+      "it": "la foce del fiume",
+      "ja": "河口"
+    },
+    {
+      "it": "un affluente del fiume",
+      "ja": "川の支流"
+    },
+    {
+      "it": "il fiume sfocia nel mare",
+      "ja": "川が海に注ぐ"
+    },
+    {
+      "it": "fiume navigabile",
+      "ja": "船が航行できる川"
+    },
+    {
+      "it": "fiume in piena",
+      "ja": "増水した川"
+    },
+    {
+      "it": "il fiume straripa",
+      "ja": "川が氾濫する"
+    },
+    {
+      "it": "un fiume di gente",
+      "ja": "押し寄せる大勢の人"
+    },
+    {
+      "it": "un fiume di parole",
+      "ja": "とめどなくあふれる言葉"
+    },
+    {
+      "it": "un discorso fiume",
+      "ja": "やたら長い話・演説"
+    }
+  ],
+  "examples": [
+    {
+      "it": "La domenica ci piace passeggiare lungo il fiume.",
+      "ja": "日曜日は川沿いを散歩するのが好きだ。"
+    },
+    {
+      "it": "Per raggiungere il paese, devi attraversare il fiume.",
+      "ja": "その町に行くには川を渡らないといけない。"
+    },
+    {
+      "it": "Vicino alla foce il fiume è molto più largo.",
+      "ja": "河口の近くでは川幅がずっと広い。"
+    },
+    {
+      "it": "Dopo le piogge il fiume era in piena e il ponte era chiuso.",
+      "ja": "雨が続いて川が増水し、橋は通行止めだった。"
+    },
+    {
+      "it": "Dalla stazione usciva un fiume di gente.",
+      "ja": "駅から大勢の人が流れるように出てきた。"
+    },
+    {
+      "it": "Quando gli ho chiesto com’era andata, mi ha risposto con un fiume di parole.",
+      "ja": "どうだったか聞いたら、言葉が次から次へとあふれてきた。"
+    },
+    {
+      "it": "La riunione si è aperta con un discorso fiume.",
+      "ja": "会議はやたら長いスピーチで始まった。"
+    },
+    {
+      "it": "Abbiamo seguito il fiume dalla sorgente fino al mare.",
+      "ja": "私たちは水源から海まで川沿いにたどった。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
