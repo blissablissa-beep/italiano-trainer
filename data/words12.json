@@ -2725,6 +2725,218 @@
   ]
 },
 {
+  "id": "punto",
+  "sid": "2026-00523",
+  "word": "punto",
+  "ipa": "/ˈpunto/",
+  "level": "A2",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "男性名詞。単数 il punto、複数 i punti",
+      "it": "sostantivo maschile; singolare il punto, plurale i punti"
+    },
+    "gender": "masculine",
+    "plural": "punti",
+    "pattern": "punto di + nome / a questo punto / a che punto + essere / al punto di + infinito / a un certo punto / in punto dopo un orario"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "conversation",
+      "directions",
+      "writing",
+      "debate",
+      "work",
+      "sports"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "小さな点、位置を示す点、文末のピリオド",
+      "ある場所・地点、または時間や進行の一時点",
+      "話・議論の要点、検討すべき項目",
+      "試合やテストなどで数える点・得点",
+      "縫い目、または傷口を縫ったときの一針"
+    ],
+    "it": [
+      "Segno grafico piccolo, punto nello spazio o segno che chiude una frase.",
+      "Luogo preciso o momento individuato in una sequenza o in un processo.",
+      "Aspetto, elemento o questione da discutere.",
+      "Unità con cui si misura un punteggio.",
+      "Singolo passaggio del filo in una cucitura o in una sutura."
+    ]
+  },
+  "nuance": {
+    "ja": "punto は地図上の「地点」だけでなく、話の「要点」や物事の「進み具合」の基準にもなる。a un certo punto は「ある時点で・そのうち」、a questo punto は「ここまで来たら・こうなった以上」、a che punto siamo? は「どこまで進んだ？」。時刻の後ろの in punto は「きっかり」。名詞の punto とは別に、口語の否定 non… punto に「まったく〜ない」という用法もあるが、このカードでは名詞とその慣用表現を扱う。",
+    "it": "Punto può indicare un luogo, un aspetto del discorso o una fase di un’attività. A un certo punto colloca un fatto in un momento non precisato; a questo punto indica la fase a cui si è arrivati e può introdurre una conseguenza. A che punto siamo? chiede come procede qualcosa. Dopo un orario, in punto significa «esattamente». La scheda si concentra sul sostantivo e sulle sue locuzioni, non sull’avverbio di negazione."
+  },
+  "etymology": {
+    "ja": "ラテン語 punctum「刺し跡、小さな点」に由来し、pungere「刺す」と同じ語族。点という具体的な意味から、位置、時点、議論の項目などにも使われる。",
+    "it": "Dal latino punctum, «segno lasciato da una puntura, punto», della famiglia di pungere. Dal segno concreto si è esteso alla posizione, al momento e al singolo aspetto di un discorso."
+  },
+  "minimal": [
+    {
+      "word": "punto",
+      "ja": "点・地点・要点・得点などを表す語",
+      "it": "segno, posizione, aspetto di un discorso o unità di punteggio"
+    },
+    {
+      "word": "luogo",
+      "ja": "場所・空間を広く指し、特定の一点とは限らない",
+      "it": "spazio o località, non necessariamente una posizione precisa"
+    },
+    {
+      "word": "momento",
+      "ja": "時間の一時点や短い間。場所や得点には使わない",
+      "it": "istante o breve tratto di tempo"
+    },
+    {
+      "word": "aspetto",
+      "ja": "物事の側面。検討項目や論点で punto と重なることがある",
+      "it": "lato di una questione, talvolta vicino a punto nella discussione"
+    },
+    {
+      "word": "punteggio",
+      "ja": "得点や評価点。punto はその単位として数えられる",
+      "it": "risultato espresso in punti; punto è l’unità con cui lo si misura"
+    }
+  ],
+  "synonyms": [
+    "posizione",
+    "luogo",
+    "aspetto",
+    "questione",
+    "segno"
+  ],
+  "equivalents": {
+    "en": [
+      "point",
+      "dot",
+      "full stop",
+      "stitch"
+    ],
+    "de": [
+      "Punkt",
+      "Stelle",
+      "Stich"
+    ],
+    "fr": [
+      "point",
+      "endroit",
+      "point de suture"
+    ],
+    "es": [
+      "punto",
+      "lugar",
+      "punto de sutura"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "mettere il punto",
+      "ja": "文末にピリオドを打つ"
+    },
+    {
+      "it": "punto e virgola",
+      "ja": "セミコロン"
+    },
+    {
+      "it": "punto di partenza",
+      "ja": "出発地点・出発点"
+    },
+    {
+      "it": "punto di riferimento",
+      "ja": "目印・基準点"
+    },
+    {
+      "it": "punto di vista",
+      "ja": "視点・見方"
+    },
+    {
+      "it": "punto di forza",
+      "ja": "強み"
+    },
+    {
+      "it": "punto debole",
+      "ja": "弱点"
+    },
+    {
+      "it": "andare al punto",
+      "ja": "要点に入る"
+    },
+    {
+      "it": "fare il punto della situazione",
+      "ja": "状況を整理・確認する"
+    },
+    {
+      "it": "a un certo punto",
+      "ja": "ある時点で・途中で"
+    },
+    {
+      "it": "a questo punto",
+      "ja": "ここまで来たら・こうなった以上"
+    },
+    {
+      "it": "a che punto siamo?",
+      "ja": "どこまで進んだ？"
+    },
+    {
+      "it": "alle nove in punto",
+      "ja": "9時きっかりに"
+    },
+    {
+      "it": "segnare un punto",
+      "ja": "1点を取る"
+    },
+    {
+      "it": "mettere tre punti di sutura",
+      "ja": "傷口を3針縫う"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Alla fine della frase manca un punto.",
+      "ja": "文末にピリオドが抜けている。"
+    },
+    {
+      "it": "La fontana è il nostro punto di riferimento: ci vediamo lì.",
+      "ja": "噴水が目印だよ。そこで会おう。"
+    },
+    {
+      "it": "Dal mio punto di vista, conviene aspettare.",
+      "ja": "ぼくの見方では、待ったほうがいい。"
+    },
+    {
+      "it": "A un certo punto si sono spente tutte le luci.",
+      "ja": "途中で明かりが全部消えた。"
+    },
+    {
+      "it": "A questo punto, tanto vale tornare a casa.",
+      "ja": "こうなったら、もう家に帰ったほうがいいね。"
+    },
+    {
+      "it": "Prima di decidere, facciamo il punto della situazione.",
+      "ja": "決める前に、今の状況を整理しよう。"
+    },
+    {
+      "it": "La nostra squadra ha vinto per un solo punto.",
+      "ja": "ぼくたちのチームはわずか1点差で勝った。"
+    },
+    {
+      "it": "Mi hanno messo tre punti di sutura alla mano.",
+      "ja": "手を3針縫ってもらった。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
