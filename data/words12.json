@@ -3356,6 +3356,206 @@
   ]
 },
 {
+  "id": "giardino",
+  "sid": "2026-00526",
+  "word": "giardino",
+  "ipa": "/dʒarˈdino/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "男性名詞。単数 il giardino、複数 i giardini",
+      "it": "sostantivo maschile; singolare il giardino, plurale i giardini"
+    },
+    "gender": "masculine",
+    "plural": "giardini",
+    "pattern": "in giardino / nel giardino di + luogo / una casa con giardino / mobili da giardino / giardino + aggettivo"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "home",
+      "gardening",
+      "outdoors",
+      "travel",
+      "architecture"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "家などに付いた庭。草花や木を植えたり、くつろいだりする場所",
+      "見て楽しんだり散策したりする庭園、公共の緑地",
+      "giardino botanico（植物園）、giardino zoologico（動物園）など、用途を表す語を伴った施設名"
+    ],
+    "it": [
+      "Spazio verde vicino a una casa, con piante o fiori, usato anche per stare all’aperto.",
+      "Area verde progettata per essere visitata o per passeggiare, privata o pubblica.",
+      "In nomi come giardino botanico e giardino zoologico, spazio organizzato per una destinazione specifica."
+    ]
+  },
+  "nuance": {
+    "ja": "giardino は草花や木がある庭・庭園。野菜を育てる区画なら orto、建物に囲まれた中庭なら cortile が自然で、cortile は舗装されていてもよい。parco は公園や広い緑地を指すことが多いが、giardini pubblici も公共の庭園・公園を指す。家の庭について「庭で」と言うなら in giardino が自然。nel giardino del museo のように特定の庭を示すときは nel giardino が使える。",
+    "it": "Giardino indica uno spazio verde, spesso destinato al riposo o alla vista. Orto mette in primo piano la coltivazione di ortaggi; cortile è uno spazio scoperto tra edifici o accanto a essi e può essere pavimentato. Parco indica spesso uno spazio verde più ampio; anche giardini pubblici indica un’area verde accessibile al pubblico. In giardino è naturale per il giardino di casa; nel giardino del museo indica un giardino preciso."
+  },
+  "etymology": {
+    "ja": "フランス語 jardin に由来し、さらに「囲い」を表すゲルマン系の語にさかのぼる。英語 garden やドイツ語 Garten と同系。",
+    "it": "Dal francese jardin, di origine germanica, collegato all’idea di uno spazio recintato. È della stessa famiglia dell’inglese garden e del tedesco Garten."
+  },
+  "minimal": [
+    {
+      "word": "giardino",
+      "ja": "草花や木を育てたり、眺めてくつろいだりする庭・庭園",
+      "it": "spazio verde con piante, destinato anche al riposo o al passeggio"
+    },
+    {
+      "word": "orto",
+      "ja": "野菜などを育てる菜園・畑",
+      "it": "terreno destinato soprattutto alla coltivazione di ortaggi"
+    },
+    {
+      "word": "cortile",
+      "ja": "建物に囲まれた、または建物に付属する中庭。植栽は必須でない",
+      "it": "spazio scoperto tra edifici o annesso a un edificio, non necessariamente verde"
+    },
+    {
+      "word": "parco",
+      "ja": "一般に広めの公園・緑地。自然公園にも使う",
+      "it": "area verde spesso ampia, urbana o naturale"
+    },
+    {
+      "word": "prato",
+      "ja": "草が生えている場所、芝生・草地。庭の一部分にもなる",
+      "it": "superficie erbosa, che può essere anche parte di un giardino"
+    }
+  ],
+  "synonyms": [
+    "area verde",
+    "spazio verde",
+    "parco"
+  ],
+  "equivalents": {
+    "en": [
+      "garden",
+      "public garden"
+    ],
+    "de": [
+      "Garten",
+      "Gartenanlage"
+    ],
+    "fr": [
+      "jardin",
+      "jardin public"
+    ],
+    "es": [
+      "jardín",
+      "jardín público"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "una casa con giardino",
+      "ja": "庭付きの家"
+    },
+    {
+      "it": "giardino privato",
+      "ja": "私有の庭・専用の庭"
+    },
+    {
+      "it": "giardini pubblici",
+      "ja": "公共の庭園・公園"
+    },
+    {
+      "it": "giardino botanico",
+      "ja": "植物園"
+    },
+    {
+      "it": "giardino zoologico",
+      "ja": "動物園"
+    },
+    {
+      "it": "giardino all’italiana",
+      "ja": "イタリア式庭園"
+    },
+    {
+      "it": "giardino pensile",
+      "ja": "屋上・テラスなどに造った庭園"
+    },
+    {
+      "it": "giardino d’inverno",
+      "ja": "温室風のガラス張りの部屋・ウィンターガーデン"
+    },
+    {
+      "it": "mobili da giardino",
+      "ja": "庭用の家具"
+    },
+    {
+      "it": "in fondo al giardino",
+      "ja": "庭のいちばん奥に"
+    },
+    {
+      "it": "sedersi in giardino",
+      "ja": "庭に座る"
+    },
+    {
+      "it": "pranzare in giardino",
+      "ja": "庭で昼食をとる"
+    },
+    {
+      "it": "curare il giardino",
+      "ja": "庭の手入れをする"
+    },
+    {
+      "it": "innaffiare il giardino",
+      "ja": "庭に水をやる"
+    },
+    {
+      "it": "piantare un albero in giardino",
+      "ja": "庭に木を植える"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Quando fa bel tempo, pranziamo in giardino.",
+      "ja": "天気がいい日は庭で昼ご飯を食べる。"
+    },
+    {
+      "it": "Cerchiamo una casa con giardino, anche piccolo.",
+      "ja": "小さくてもいいから、庭付きの家を探している。"
+    },
+    {
+      "it": "I bambini giocano ai giardini pubblici dietro la scuola.",
+      "ja": "子どもたちは学校の裏の公園で遊んでいる。"
+    },
+    {
+      "it": "Nel giardino del museo ci sono alcune sculture.",
+      "ja": "美術館の庭には彫刻がいくつかある。"
+    },
+    {
+      "it": "In fondo al giardino abbiamo fatto un piccolo orto.",
+      "ja": "庭のいちばん奥に小さな菜園を作った。"
+    },
+    {
+      "it": "Anna innaffia il giardino la sera, quando fa più fresco.",
+      "ja": "アンナは涼しくなる夕方に庭の水やりをする。"
+    },
+    {
+      "it": "Il giardino all’italiana della villa ha siepi disposte in forme geometriche.",
+      "ja": "その邸宅のイタリア式庭園には、生け垣が幾何学模様に配置されている。"
+    },
+    {
+      "it": "Il cortile è tutto pavimentato; il giardino si trova sul retro.",
+      "ja": "中庭は一面舗装されていて、庭は建物の裏にある。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
