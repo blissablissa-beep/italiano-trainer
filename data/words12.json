@@ -1475,6 +1475,219 @@
   ]
 },
 {
+  "id": "scadenza",
+  "sid": "2026-00517",
+  "word": "scadenza",
+  "ipa": "/skaˈdɛntsa/",
+  "level": "B1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "女性名詞。単数 la scadenza、複数 le scadenze",
+      "it": "sostantivo femminile; singolare la scadenza, plurale le scadenze"
+    },
+    "gender": "feminine",
+    "plural": "scadenze",
+    "pattern": "scadenza di + nome / data di scadenza / entro la scadenza / alla scadenza / in scadenza / a scadenza + aggettivo"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "daily_life",
+      "work",
+      "payments",
+      "contracts",
+      "food",
+      "administration",
+      "intellectual_property"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "提出・申請・作業などの締め切り、期限",
+      "請求書や分割払いなどの支払期日",
+      "契約・証明書などの満了、またはその日",
+      "食品・製品などの使用期限・消費期限",
+      "金融商品などの満期"
+    ],
+    "it": [
+      "Data o momento entro cui presentare, consegnare o completare qualcosa.",
+      "Giorno in cui è dovuto un pagamento, per esempio una rata.",
+      "Fine del periodo di validità di un contratto o documento, oppure data in cui tale periodo termina.",
+      "Data limite indicata per il consumo o l’uso di un prodotto.",
+      "Data in cui un titolo o un investimento giunge a maturazione."
+    ]
+  },
+  "nuance": {
+    "ja": "scadenza は「何かを済ませるべき日」と「有効期間が終わる日」の両方を表せる。entro la scadenza は「期限までに」、alla scadenza は「期限が来たら／満了時に」、in scadenza は「期限が迫っている」。termine は期限のほか、認められた期間そのものを表すこともある（un termine di dieci giorni「10日間の期限」）。食品表示で、data di scadenza（da consumarsi entro）と termine minimo di conservazione（da consumarsi preferibilmente entro）は同じではない。",
+    "it": "Scadenza può indicare sia il momento entro cui fare qualcosa sia la fine del periodo di validità. Entro la scadenza indica il limite da rispettare; alla scadenza, il momento in cui il termine arriva; in scadenza, che quel momento è vicino. Termine può indicare anche il periodo concesso, come in un termine di dieci giorni. Nelle etichette alimentari, la data di scadenza (da consumarsi entro) si distingue dal termine minimo di conservazione (da consumarsi preferibilmente entro)."
+  },
+  "etymology": {
+    "ja": "動詞 scadere「期限が切れる、支払期日が来る」から派生した名詞。scadere は、ラテン語で「落ちる」を意味する cadere と同じ語族。",
+    "it": "Deriva da scadere, «arrivare alla fine del periodo di validità o al termine fissato», verbo della stessa famiglia di cadere."
+  },
+  "minimal": [
+    {
+      "word": "scadenza",
+      "ja": "締め切り・支払期日・有効期間の満了など、期限が到来する時点",
+      "it": "data o momento in cui si deve fare qualcosa o finisce la validità"
+    },
+    {
+      "word": "termine",
+      "ja": "期限や期間。法務・行政の同じ文脈で使えることも多い",
+      "it": "limite temporale o periodo concesso, frequente anche nel linguaggio giuridico e amministrativo"
+    },
+    {
+      "word": "durata",
+      "ja": "始まりから終わりまでの長さ",
+      "it": "lunghezza del periodo tra l’inizio e la fine"
+    },
+    {
+      "word": "proroga",
+      "ja": "もともとの期限を先に延ばすこと",
+      "it": "prolungamento di un termine già fissato"
+    },
+    {
+      "word": "validità",
+      "ja": "効力があること・有効な期間",
+      "it": "efficacia o periodo durante il quale qualcosa rimane valido"
+    }
+  ],
+  "synonyms": [
+    "termine",
+    "data limite",
+    "data di pagamento",
+    "fine del periodo di validità"
+  ],
+  "equivalents": {
+    "en": [
+      "deadline",
+      "due date",
+      "expiry date",
+      "maturity"
+    ],
+    "de": [
+      "Frist",
+      "Fälligkeit",
+      "Ablaufdatum"
+    ],
+    "fr": [
+      "échéance",
+      "date limite",
+      "date d’expiration"
+    ],
+    "es": [
+      "plazo",
+      "fecha límite",
+      "vencimiento",
+      "fecha de caducidad"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "data di scadenza",
+      "ja": "期限日・有効期限・消費期限"
+    },
+    {
+      "it": "scadenza per la presentazione della domanda",
+      "ja": "申請書の提出期限"
+    },
+    {
+      "it": "scadenza della rata",
+      "ja": "分割払いの支払期日"
+    },
+    {
+      "it": "scadenza del contratto",
+      "ja": "契約の満了"
+    },
+    {
+      "it": "scadenza del passaporto",
+      "ja": "パスポートの有効期限"
+    },
+    {
+      "it": "entro la scadenza",
+      "ja": "期限までに"
+    },
+    {
+      "it": "alla scadenza",
+      "ja": "期限が来たら・満了時に"
+    },
+    {
+      "it": "in scadenza",
+      "ja": "期限が迫っている"
+    },
+    {
+      "it": "rispettare una scadenza",
+      "ja": "締め切りを守る"
+    },
+    {
+      "it": "mancare una scadenza",
+      "ja": "締め切りに間に合わない"
+    },
+    {
+      "it": "fissare una scadenza",
+      "ja": "締め切りを設定する"
+    },
+    {
+      "it": "prorogare la scadenza",
+      "ja": "期限を延長する"
+    },
+    {
+      "it": "avvicinarsi alla scadenza",
+      "ja": "期限が近づく"
+    },
+    {
+      "it": "a scadenza mensile",
+      "ja": "毎月期限が来る・月ごとの支払期日で"
+    },
+    {
+      "it": "a breve scadenza",
+      "ja": "満期・期限までの期間が短い"
+    }
+  ],
+  "examples": [
+    {
+      "it": "La scadenza per presentare la domanda è venerdì alle dodici.",
+      "ja": "申請の締め切りは金曜の正午です。"
+    },
+    {
+      "it": "Dobbiamo depositare la risposta entro la scadenza indicata dall’ufficio.",
+      "ja": "官庁が指定した期限までに応答書を提出しなければならない。"
+    },
+    {
+      "it": "Hai controllato la data di scadenza del latte?",
+      "ja": "牛乳の消費期限は確認した？"
+    },
+    {
+      "it": "Il passaporto è in scadenza: devo rinnovarlo prima del viaggio.",
+      "ja": "パスポートの期限が迫ってるから、旅行前に更新しなきゃ。"
+    },
+    {
+      "it": "Alla scadenza del contratto dovremo riconsegnare le chiavi.",
+      "ja": "契約が満了したら、鍵を返さなければならない。"
+    },
+    {
+      "it": "Possiamo chiedere di prorogare la scadenza di una settimana?",
+      "ja": "期限を1週間延ばしてもらえるか聞いてみようか？"
+    },
+    {
+      "it": "Ho segnato sul calendario la scadenza della prossima rata.",
+      "ja": "次の分割払いの支払日をカレンダーに入れた。"
+    },
+    {
+      "it": "Con due scadenze nello stesso giorno, preferisco finire una pratica in anticipo.",
+      "ja": "同じ日に締め切りが二つあるから、片方の案件は先に済ませておきたい。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
