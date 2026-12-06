@@ -3556,6 +3556,207 @@
   ]
 },
 {
+  "id": "maglietta",
+  "sid": "2026-00527",
+  "word": "maglietta",
+  "ipa": "/maʎˈʎetta/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "女性名詞。単数 la maglietta、複数 le magliette",
+      "it": "sostantivo femminile; singolare la maglietta, plurale le magliette"
+    },
+    "gender": "feminine",
+    "plural": "magliette",
+    "pattern": "maglietta di + materiale / a + tipo di maniche o scollo / da + uso / indossare, mettersi o cambiarsi la maglietta"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "daily_life",
+      "shopping",
+      "clothing",
+      "travel",
+      "sport"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "Tシャツ。日常的に着る軽い上衣で、ふつうは半袖",
+      "シャツなどの下に着る薄手の肌着・アンダーシャツ",
+      "特定の分野で、額縁を掛ける金具やネックレスの留め具をつなぐ小さな輪"
+    ],
+    "it": [
+      "Indumento leggero di maglia, di solito a maniche corte, portato come capo esterno; una T-shirt.",
+      "Maglia leggera portata sotto una camicia o un altro indumento, come capo intimo.",
+      "In usi specifici, piccolo anello di una cornice o della chiusura di una collana."
+    ]
+  },
+  "nuance": {
+    "ja": "maglietta は maglia の縮小形だけど、日常会話では単に「Tシャツ」で、小さいサイズを意味しない。長袖なら maglietta a maniche lunghe と言える。maglia はニットの上衣やスポーツのユニフォームなどを含む広い語。camicia はふつう襟と前ボタンのあるシャツ、canottiera は袖なしの肌着やタンクトップ。イタリア語の T-shirt も普通に通じ、英語由来のため複数でも le T-shirt と形が変わらない。",
+    "it": "Pur essendo un diminutivo di maglia, maglietta nell’uso comune non indica necessariamente una taglia piccola. Può avere le maniche lunghe, se lo si specifica. Maglia ha un significato più ampio e comprende anche capi di maglieria e maglie sportive. Camicia indica di solito un capo con colletto e abbottonatura anteriore; canottiera un capo senza maniche. Anche T-shirt è comune ed è invariabile al plurale."
+  },
+  "etymology": {
+    "ja": "maglia「編み目、ニットの衣服」に、縮小を表す接尾辞 -etta が付いた語。服の名前として定着し、現在は小ささを強調せずに使う。",
+    "it": "Diminutivo di maglia, con il suffisso -etta. Come nome di un capo di abbigliamento si è stabilizzato senza implicare dimensioni ridotte."
+  },
+  "minimal": [
+    {
+      "word": "maglietta",
+      "ja": "Tシャツ。肌着として着る薄手のものにも使う",
+      "it": "capo leggero di maglia, spesso una T-shirt, anche come indumento intimo"
+    },
+    {
+      "word": "maglia",
+      "ja": "編み地の上衣全般。スポーツのユニフォームにも使う",
+      "it": "termine più ampio, usato per capi di maglieria e per le maglie sportive"
+    },
+    {
+      "word": "T-shirt",
+      "ja": "Tシャツ。複数でも同じ形",
+      "it": "prestito invariabile usato per la maglietta, in genere a maniche corte"
+    },
+    {
+      "word": "camicia",
+      "ja": "ふつう襟と前ボタンのあるシャツ",
+      "it": "capo di solito con colletto e abbottonatura sul davanti"
+    },
+    {
+      "word": "canottiera",
+      "ja": "袖なしの肌着・タンクトップ",
+      "it": "indumento senza maniche, intimo o sportivo"
+    }
+  ],
+  "synonyms": [
+    "T-shirt",
+    "maglia leggera",
+    "maglia intima"
+  ],
+  "equivalents": {
+    "en": [
+      "T-shirt",
+      "tee",
+      "undershirt"
+    ],
+    "de": [
+      "T-Shirt",
+      "Unterhemd"
+    ],
+    "fr": [
+      "tee-shirt",
+      "maillot de corps"
+    ],
+    "es": [
+      "camiseta",
+      "playera (México)"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "maglietta di cotone",
+      "ja": "綿のTシャツ"
+    },
+    {
+      "it": "maglietta a maniche corte",
+      "ja": "半袖のTシャツ"
+    },
+    {
+      "it": "maglietta a maniche lunghe",
+      "ja": "長袖のTシャツ"
+    },
+    {
+      "it": "maglietta senza maniche",
+      "ja": "袖なしのTシャツ"
+    },
+    {
+      "it": "maglietta a girocollo",
+      "ja": "丸首のTシャツ"
+    },
+    {
+      "it": "maglietta con scollo a V",
+      "ja": "VネックのTシャツ"
+    },
+    {
+      "it": "maglietta a righe",
+      "ja": "しま模様のTシャツ"
+    },
+    {
+      "it": "maglietta a tinta unita",
+      "ja": "無地のTシャツ"
+    },
+    {
+      "it": "maglietta stampata",
+      "ja": "プリントTシャツ"
+    },
+    {
+      "it": "maglietta della salute",
+      "ja": "肌着・アンダーシャツ（地域によっては袖なしの下着）"
+    },
+    {
+      "it": "maglietta da allenamento",
+      "ja": "トレーニング用のTシャツ"
+    },
+    {
+      "it": "indossare una maglietta",
+      "ja": "Tシャツを着る"
+    },
+    {
+      "it": "mettersi una maglietta",
+      "ja": "Tシャツを身につける"
+    },
+    {
+      "it": "cambiarsi la maglietta",
+      "ja": "Tシャツを着替える"
+    },
+    {
+      "it": "provare una maglietta",
+      "ja": "Tシャツを試着する"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Oggi metto una maglietta bianca e un paio di jeans.",
+      "ja": "今日は白いTシャツにジーンズを合わせるよ。"
+    },
+    {
+      "it": "Avete questa maglietta in una taglia più grande?",
+      "ja": "このTシャツ、もう一つ大きいサイズはありますか？"
+    },
+    {
+      "it": "Posso provare la maglietta a righe?",
+      "ja": "しま模様のTシャツを試着してもいいですか？"
+    },
+    {
+      "it": "Sotto la camicia porto una maglietta di cotone.",
+      "ja": "シャツの下に綿の肌着を着ている。"
+    },
+    {
+      "it": "La sera fa fresco: porta una maglietta a maniche lunghe.",
+      "ja": "夜は涼しくなるから、長袖のTシャツを持っていってね。"
+    },
+    {
+      "it": "Dopo l’allenamento mi sono cambiato la maglietta.",
+      "ja": "練習のあと、Tシャツを着替えた。"
+    },
+    {
+      "it": "Preferisco le magliette a tinta unita, senza scritte.",
+      "ja": "文字が入っていない無地のTシャツのほうが好きだ。"
+    },
+    {
+      "it": "Questa maglietta si è ristretta dopo il lavaggio.",
+      "ja": "このTシャツ、洗ったら縮んだ。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
