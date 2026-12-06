@@ -1267,6 +1267,214 @@
   }
 },
 {
+  "id": "ricerca",
+  "sid": "2026-00516",
+  "word": "ricerca",
+  "ipa": "/riˈtʃerka/",
+  "level": "B1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "女性名詞。単数 la ricerca、複数 le ricerche",
+      "it": "sostantivo femminile; singolare la ricerca, plurale le ricerche"
+    },
+    "gender": "feminine",
+    "plural": "ricerche",
+    "pattern": "ricerca di + ciò che si cerca / ricerca su + tema / alla ricerca di + nome / fare, condurre o svolgere una ricerca"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "daily_life",
+      "education",
+      "academic",
+      "business",
+      "web",
+      "intellectual_property"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "物・人・情報などを探すこと、探索・捜索",
+      "特定のテーマについて体系的に行う研究・調査",
+      "個々の研究やその成果、学校での調べ学習・調べてまとめた課題",
+      "仕事・解決策などを求めること、追求"
+    ],
+    "it": [
+      "Attività di cercare una cosa, una persona o un’informazione.",
+      "Studio o indagine condotti in modo sistematico per approfondire un argomento.",
+      "Singolo lavoro di indagine o il suo risultato; a scuola, anche un compito di approfondimento.",
+      "Tentativo di trovare o ottenere qualcosa, per esempio un lavoro o una soluzione."
+    ]
+  },
+  "nuance": {
+    "ja": "ricerca di は探している対象を表せる（ricerca di un lavoro「仕事探し」）。ricerca su は調べたり研究したりするテーマを示す（ricerca sulla storia locale「郷土史の研究」）。ただし ricerca di mercato や ricerca di anteriorità のような定型表現では di が調査の種類を表す。la ricerca は活動一般、una ricerca は一件の研究・調査や学校の課題にもなる。studio は勉強や研究全般、indagine は事実関係を明らかにする調査にもよく使う。",
+    "it": "Ricerca di può introdurre ciò che si cerca (ricerca di un lavoro); ricerca su indica l’argomento studiato (ricerca sulla storia locale). In locuzioni come ricerca di mercato e ricerca di anteriorità, invece, di rientra nel nome di un tipo di indagine. La ricerca può indicare l’attività in generale; una ricerca, un singolo studio o un compito scolastico. Studio è più ampio; indagine mette spesso in rilievo l’accertamento dei fatti."
+  },
+  "etymology": {
+    "ja": "ricercare「探し出す、調べる」から派生した名詞。ricercare は ri- と cercare「探す」から成るが、現代語の ricerca は必ずしも「もう一度探す」という意味ではない。",
+    "it": "Deriva da ricercare, formato da ri- e cercare. Nell’uso moderno ricerca non implica necessariamente che si cerchi una seconda volta."
+  },
+  "minimal": [
+    {
+      "word": "ricerca",
+      "ja": "何かを探すこと、または体系的に知識を深める研究・調査",
+      "it": "attività di cercare qualcosa o di approfondire sistematicamente un argomento"
+    },
+    {
+      "word": "studio",
+      "ja": "勉強、学習、または個別の研究。探し物にはふつう使わない",
+      "it": "apprendimento o analisi di un argomento, non la ricerca di un oggetto smarrito"
+    },
+    {
+      "word": "indagine",
+      "ja": "事実や原因を明らかにする調査。捜査にも使う",
+      "it": "accertamento di fatti o cause, anche in ambito giudiziario"
+    },
+    {
+      "word": "esplorazione",
+      "ja": "未知の場所や分野に足を踏み入れて探ること",
+      "it": "esame o scoperta di un territorio o di un ambito poco conosciuto"
+    },
+    {
+      "word": "ricercare",
+      "ja": "探し出す・調べる。ricerca はその活動や成果を表す名詞",
+      "it": "verbo che indica il cercare con cura o l’indagare; ricerca ne è il sostantivo"
+    }
+  ],
+  "synonyms": [
+    "studio",
+    "indagine",
+    "esplorazione",
+    "ricognizione"
+  ],
+  "equivalents": {
+    "en": [
+      "research",
+      "search",
+      "study"
+    ],
+    "de": [
+      "Forschung",
+      "Suche",
+      "Untersuchung"
+    ],
+    "fr": [
+      "recherche",
+      "étude",
+      "enquête"
+    ],
+    "es": [
+      "investigación",
+      "búsqueda",
+      "estudio"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "alla ricerca di un lavoro",
+      "ja": "仕事を探して"
+    },
+    {
+      "it": "la ricerca di una soluzione",
+      "ja": "解決策を探すこと"
+    },
+    {
+      "it": "le ricerche di una persona scomparsa",
+      "ja": "行方不明者の捜索"
+    },
+    {
+      "it": "fare una ricerca online",
+      "ja": "ネットで検索する・調べる"
+    },
+    {
+      "it": "motore di ricerca",
+      "ja": "検索エンジン"
+    },
+    {
+      "it": "ricerca avanzata",
+      "ja": "詳細検索"
+    },
+    {
+      "it": "fare una ricerca di storia",
+      "ja": "歴史の調べ学習をする"
+    },
+    {
+      "it": "condurre una ricerca su un tema",
+      "ja": "あるテーマについて研究する"
+    },
+    {
+      "it": "ricerca scientifica",
+      "ja": "科学研究"
+    },
+    {
+      "it": "progetto di ricerca",
+      "ja": "研究計画・研究プロジェクト"
+    },
+    {
+      "it": "centro di ricerca",
+      "ja": "研究センター"
+    },
+    {
+      "it": "i risultati della ricerca",
+      "ja": "研究・調査の結果"
+    },
+    {
+      "it": "ricerca di mercato",
+      "ja": "市場調査"
+    },
+    {
+      "it": "ricerca e sviluppo (R&S)",
+      "ja": "研究開発（R&D）"
+    },
+    {
+      "it": "ricerca di anteriorità",
+      "ja": "先行技術調査（特許）"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Sono alla ricerca di un appartamento vicino alla stazione.",
+      "ja": "駅の近くでアパートを探している。"
+    },
+    {
+      "it": "Ho fatto una ricerca online, ma non ho trovato il documento.",
+      "ja": "ネットで検索したけど、その文書は見つからなかった。"
+    },
+    {
+      "it": "Le ricerche della persona scomparsa sono riprese all’alba.",
+      "ja": "行方不明者の捜索は明け方に再開された。"
+    },
+    {
+      "it": "Per lunedì dobbiamo fare una ricerca sulla storia del quartiere.",
+      "ja": "月曜までに地区の歴史を調べてまとめなきゃいけない。"
+    },
+    {
+      "it": "Il gruppo sta conducendo una ricerca sulle abitudini di lettura.",
+      "ja": "そのグループは読書習慣について調査を行っている。"
+    },
+    {
+      "it": "I risultati della ricerca verranno presentati al convegno.",
+      "ja": "研究結果は学会で発表される予定だ。"
+    },
+    {
+      "it": "Prima di lanciare il prodotto, l’azienda ha fatto una ricerca di mercato.",
+      "ja": "製品を発売する前に、その会社は市場調査を行った。"
+    },
+    {
+      "it": "Prima di depositare la domanda di brevetto, abbiamo svolto una ricerca di anteriorità.",
+      "ja": "特許を出願する前に、先行技術調査を行った。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
