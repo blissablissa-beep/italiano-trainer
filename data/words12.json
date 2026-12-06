@@ -2105,6 +2105,216 @@
   ]
 },
 {
+  "id": "paese",
+  "sid": "2026-00520",
+  "word": "paese",
+  "ipa": "/paˈeze/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "男性名詞。単数 il paese、複数 i paesi。a と e は別の音節",
+      "it": "sostantivo maschile; singolare il paese, plurale i paesi; a ed e appartengono a sillabe distinte"
+    },
+    "gender": "masculine",
+    "plural": "paesi",
+    "pattern": "un paese di + luogo / paese d’origine / vivere in un paese / tornare al proprio paese / di paese"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "conversation",
+      "travel",
+      "geography",
+      "community",
+      "politics"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "国、国家やその領土",
+      "小さな町・村など、比較的小規模な集落",
+      "地形や気候などに共通の特徴がある土地・地域",
+      "自分の国・故郷。文脈によっては国民や町の住民全体"
+    ],
+    "it": [
+      "Paese inteso come Stato o come territorio nazionale.",
+      "Centro abitato di dimensioni contenute, come un paese di montagna.",
+      "Territorio caratterizzato da elementi geografici, climatici o economici comuni.",
+      "Luogo o Stato a cui ci si sente legati; per estensione, la comunità che vi abita."
+    ]
+  },
+  "nuance": {
+    "ja": "同じ paese が「国」と「小さな町・村」の両方を指す。In quale paese vivi? は国についても町についても聞けるが、un paese di montagna ならふつう「山あいの町・村」。stato は統治機構や法的な国家、nazione は国民や共通の帰属意識に焦点が当たりやすい。campagna は「田園・農村部」で、集落そのものを指す paese とは違う。tornare al proprio paese は、話の流れによって「母国に帰る」にも「故郷の町に帰る」にもなる。",
+    "it": "Paese può indicare sia uno Stato sia un piccolo centro abitato. In quale paese vivi? può riferirsi a entrambi; un paese di montagna è di solito un centro abitato. Stato mette in primo piano l’ordinamento e le istituzioni; nazione può sottolineare la comunità e l’appartenenza. Campagna indica invece la zona rurale, non necessariamente un centro abitato. Tornare al proprio paese può significare tornare in patria o nel proprio paese natale."
+  },
+  "etymology": {
+    "ja": "ラテン語の再建形 *pagensis（村・地方の）に由来し、pagus「村、地方」とつながる。現在のイタリア語では小さな町も国全体も指せる。",
+    "it": "Dal latino ricostruito *pagensis, derivato da pagus, «villaggio, distretto». Nell’italiano moderno indica anche uno Stato o il suo territorio."
+  },
+  "minimal": [
+    {
+      "word": "paese",
+      "ja": "国、または小さな町・村。地理や話の流れで判断する",
+      "it": "Stato, territorio o centro abitato di dimensioni contenute"
+    },
+    {
+      "word": "stato",
+      "ja": "制度・統治機構を備えた国家",
+      "it": "organizzazione politica e giuridica di un territorio e della sua popolazione"
+    },
+    {
+      "word": "nazione",
+      "ja": "共通の歴史・文化・帰属意識を持つ国民・国",
+      "it": "comunità che si riconosce in una storia, cultura o appartenenza comune"
+    },
+    {
+      "word": "villaggio",
+      "ja": "小規模な集落。国という意味はない",
+      "it": "piccolo insediamento, non uno Stato"
+    },
+    {
+      "word": "campagna",
+      "ja": "田園・農村部。集落ではなく周囲の土地を指すことが多い",
+      "it": "zona rurale, spesso contrapposta alla città"
+    }
+  ],
+  "synonyms": [
+    "Stato",
+    "nazione",
+    "patria",
+    "borgo",
+    "villaggio"
+  ],
+  "equivalents": {
+    "en": [
+      "country",
+      "small town",
+      "village",
+      "homeland"
+    ],
+    "de": [
+      "Land",
+      "Kleinstadt",
+      "Dorf",
+      "Heimatland"
+    ],
+    "fr": [
+      "pays",
+      "petite ville",
+      "village"
+    ],
+    "es": [
+      "país",
+      "pueblo",
+      "patria"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "paese straniero",
+      "ja": "外国"
+    },
+    {
+      "it": "paese d’origine",
+      "ja": "出身国・原産国"
+    },
+    {
+      "it": "paese di residenza",
+      "ja": "居住国"
+    },
+    {
+      "it": "paese membro",
+      "ja": "加盟国"
+    },
+    {
+      "it": "paese confinante",
+      "ja": "隣接国"
+    },
+    {
+      "it": "vivere in un altro paese",
+      "ja": "別の国で暮らす"
+    },
+    {
+      "it": "tornare al proprio paese",
+      "ja": "母国・故郷の町に帰る"
+    },
+    {
+      "it": "paese natale",
+      "ja": "生まれ故郷"
+    },
+    {
+      "it": "paese di montagna",
+      "ja": "山あいの町・村"
+    },
+    {
+      "it": "paese di pescatori",
+      "ja": "漁村"
+    },
+    {
+      "it": "piazza del paese",
+      "ja": "町の広場・村の広場"
+    },
+    {
+      "it": "festa di paese",
+      "ja": "地元の町・村の祭り"
+    },
+    {
+      "it": "tutto il paese",
+      "ja": "国全体・町じゅうの人"
+    },
+    {
+      "it": "i Paesi Bassi",
+      "ja": "オランダ"
+    },
+    {
+      "it": "mandare qualcuno a quel paese",
+      "ja": "人に「失せろ」と言う（くだけた表現）"
+    }
+  ],
+  "examples": [
+    {
+      "it": "In quanti paesi hai vissuto finora?",
+      "ja": "今までに何か国で暮らしたことがある？"
+    },
+    {
+      "it": "Sul modulo devi indicare il paese di residenza.",
+      "ja": "用紙には居住国を書かないといけないよ。"
+    },
+    {
+      "it": "Mia nonna è cresciuta in un piccolo paese di montagna.",
+      "ja": "祖母は山あいの小さな町で育った。"
+    },
+    {
+      "it": "Ci vediamo nella piazza del paese, davanti al municipio.",
+      "ja": "町の広場、市役所の前で会おう。"
+    },
+    {
+      "it": "Dopo anni all’estero, è tornata al suo paese.",
+      "ja": "何年も海外で暮らしたあと、彼女は母国に帰った。"
+    },
+    {
+      "it": "Alla festa sembrava esserci tutto il paese.",
+      "ja": "お祭りには町じゅうの人が来ているみたいだった。"
+    },
+    {
+      "it": "L’anno prossimo vorrei visitare i Paesi Bassi.",
+      "ja": "来年はオランダに行ってみたい。"
+    },
+    {
+      "it": "Al telefono è rimasto calmo, anche se avrebbe voluto mandarlo a quel paese.",
+      "ja": "電話では落ち着いていたけど、本当は相手に「失せろ」と言ってやりたかった。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
