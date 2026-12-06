@@ -572,6 +572,354 @@
   }
 },
 {
+  "id": "farcela",
+  "sid": "2026-00514",
+  "word": "farcela",
+  "ipa": "/ˈfartʃela/",
+  "level": "B1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "verb",
+    "label": {
+      "ja": "代名動詞（口語でよく使う）。fare に ce と la がついた形",
+      "it": "verbo procomplementare, molto comune nel parlato, formato da fare con ce e la"
+    },
+    "auxiliary": "avere",
+    "pastParticiple": "fatta",
+    "gerundPresent": "facendocela",
+    "pattern": "farcela (a + infinito) / farcela entro + termine / ce l’ho fatta / non ce la faccio più"
+  },
+  "usage": {
+    "register": [
+      "colloquial"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "conversation",
+      "daily_life",
+      "work",
+      "travel",
+      "encouragement"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "何とかやり遂げる、目的を果たす",
+      "時間に間に合う、予定に合わせて行ける",
+      "non ce la faccio の形で、できない・体力や気力がもたない",
+      "non ce la faccio più の形で、もう無理だ・これ以上耐えられない"
+    ],
+    "it": [
+      "Riuscire a portare a termine qualcosa o a raggiungere un obiettivo.",
+      "Riuscire ad arrivare in tempo o a rispettare un orario.",
+      "Nella forma negativa, non riuscire a fare qualcosa o non avere le forze per farlo.",
+      "Con più, non essere più in grado di sopportare una situazione o di continuare."
+    ]
+  },
+  "nuance": {
+    "ja": "farcela は「できたか、間に合ったか」という結果に焦点を置く。cavarsela は「どう切り抜けたか、どの程度こなせるか」に焦点を置く。Ce l’ho fatta! は課題を終えたときの「やった、できた！」。Con l’italiano me la cavo. は普段の腕前を表す「イタリア語はまあなんとかなる」。ce と la は主語が変わっても同じで、複合時制は avere、過去分詞は主語に関係なく fatta。助動詞を使うと Ce la posso fare と Posso farcela のどちらも自然。",
+    "it": "Farcela mette in primo piano il risultato: riuscire, arrivare in tempo, raggiungere un obiettivo. Cavarsela riguarda piuttosto il modo in cui si affronta una situazione o il livello a cui si riesce a fare qualcosa. Ce e la non cambiano con il soggetto. Nei tempi composti l’ausiliare è avere e il participio resta fatta. Con un verbo modale sono possibili sia Ce la posso fare sia Posso farcela."
+  },
+  "etymology": {
+    "ja": "fare「する、作る」（ラテン語 facere）に、ci の形が変わった ce と la がついた表現。この ce と la は、場所や具体的な女性名詞を一つずつ指すものではなく、まとまって「うまくやり遂げる」という意味を作る。",
+    "it": "Da fare, che risale al latino facere, con i clitici ce (forma di ci davanti a la) e la. La combinazione si è lessicalizzata con il significato di «riuscire»; non occorre attribuire ai due clitici un referente preciso."
+  },
+  "minimal": [
+    {
+      "word": "farcela",
+      "ja": "何とかやり遂げる・間に合う。結果に焦点",
+      "it": "riuscire a raggiungere un obiettivo, anche espresso solo dal contesto"
+    },
+    {
+      "word": "cavarsela",
+      "ja": "難局を切り抜ける・ある分野をそれなりにこなす",
+      "it": "gestire una difficoltà o riuscire abbastanza bene in un ambito"
+    },
+    {
+      "word": "riuscire a",
+      "ja": "〜することができる。文体を選ばず使いやすい",
+      "it": "portare a termine l’azione espressa dall’infinito, con registro neutro"
+    },
+    {
+      "word": "potere",
+      "ja": "能力・許可・状況として可能。実際の達成までは示さない",
+      "it": "indicare possibilità, capacità o permesso, senza implicare il successo"
+    },
+    {
+      "word": "resistere",
+      "ja": "耐える・持ちこたえる。成果より継続に焦点",
+      "it": "reggere o durare di fronte a una difficoltà"
+    }
+  ],
+  "synonyms": [
+    "riuscire",
+    "riuscire nell’impresa",
+    "venirne a capo",
+    "andare fino in fondo"
+  ],
+  "equivalents": {
+    "en": [
+      "to make it",
+      "to manage",
+      "to pull it off"
+    ],
+    "de": [
+      "es schaffen",
+      "es hinbekommen",
+      "es hinkriegen"
+    ],
+    "fr": [
+      "y arriver",
+      "réussir",
+      "y parvenir"
+    ],
+    "es": [
+      "lograrlo",
+      "conseguirlo",
+      "poder con ello"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "farcela a finire",
+      "ja": "なんとか終える"
+    },
+    {
+      "it": "farcela a partire",
+      "ja": "なんとか出発できる"
+    },
+    {
+      "it": "farcela ad arrivare in tempo",
+      "ja": "なんとか時間に間に合う"
+    },
+    {
+      "it": "farcela entro venerdì",
+      "ja": "なんとか金曜までに間に合う"
+    },
+    {
+      "it": "farcela in due ore",
+      "ja": "2時間でなんとかやり遂げる"
+    },
+    {
+      "it": "farcela da soli",
+      "ja": "自力でやり遂げる"
+    },
+    {
+      "it": "farcela senza aiuto",
+      "ja": "助けなしでなんとかやり遂げる"
+    },
+    {
+      "it": "farcela per un pelo",
+      "ja": "ぎりぎりで間に合う・うまくいく"
+    },
+    {
+      "it": "pensare di farcela",
+      "ja": "自分ならできると思う"
+    },
+    {
+      "it": "non sapere se farcela",
+      "ja": "自分にできるかどうか分からない"
+    },
+    {
+      "it": "ce la puoi fare",
+      "ja": "君ならできるよ"
+    },
+    {
+      "it": "ce l’ho fatta!",
+      "ja": "やった、できた！"
+    },
+    {
+      "it": "ce l’abbiamo fatta!",
+      "ja": "やった、できたよ！〈私たち〉"
+    },
+    {
+      "it": "non ce la faccio più",
+      "ja": "もう無理だ・これ以上耐えられない"
+    },
+    {
+      "it": "ce la fai per le otto?",
+      "ja": "8時に間に合いそう？"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Ce l’ho fatta! Ho superato l’esame.",
+      "ja": "やった！ 試験に受かったよ。"
+    },
+    {
+      "it": "Ce la fai ad arrivare per le otto, o dobbiamo spostare la cena?",
+      "ja": "8時に間に合いそう？ それとも夕食の時間をずらそうか？"
+    },
+    {
+      "it": "Pensavo di non farcela, ma ho preso l’ultimo treno per un pelo.",
+      "ja": "無理かと思ったけど、ぎりぎりで終電に乗れた。"
+    },
+    {
+      "it": "Se ci dividiamo il lavoro, ce la faremo entro venerdì.",
+      "ja": "作業を分担すれば、金曜までになんとか終えられるよ。"
+    },
+    {
+      "it": "Ho corso per un’ora e non ce la faccio più.",
+      "ja": "1時間走って、もうこれ以上は無理。"
+    },
+    {
+      "it": "Se non ce la fai da sola, chiamami.",
+      "ja": "一人でできそうになかったら、電話してね。"
+    },
+    {
+      "it": "Speravo che ce la facessero senza il mio aiuto.",
+      "ja": "ぼくの手を借りずに、あの人たちがなんとかやり遂げられればと思っていた。"
+    },
+    {
+      "it": "Con l’italiano me la cavo; ieri ce l’ho fatta persino a fare una telefonata in italiano.",
+      "ja": "イタリア語はまあなんとかなる。昨日はイタリア語で電話までできたよ。"
+    }
+  ],
+  "conjugations": {
+    "Indicativo": {
+      "Presente": [
+        "ce la faccio",
+        "ce la fai",
+        "ce la fa",
+        "ce la facciamo",
+        "ce la fate",
+        "ce la fanno"
+      ],
+      "Imperfetto": [
+        "ce la facevo",
+        "ce la facevi",
+        "ce la faceva",
+        "ce la facevamo",
+        "ce la facevate",
+        "ce la facevano"
+      ],
+      "Passato prossimo": [
+        "ce l’ho fatta",
+        "ce l’hai fatta",
+        "ce l’ha fatta",
+        "ce l’abbiamo fatta",
+        "ce l’avete fatta",
+        "ce l’hanno fatta"
+      ],
+      "Passato remoto": [
+        "ce la feci",
+        "ce la facesti",
+        "ce la fece",
+        "ce la facemmo",
+        "ce la faceste",
+        "ce la fecero"
+      ],
+      "Trapassato prossimo": [
+        "ce l’avevo fatta",
+        "ce l’avevi fatta",
+        "ce l’aveva fatta",
+        "ce l’avevamo fatta",
+        "ce l’avevate fatta",
+        "ce l’avevano fatta"
+      ],
+      "Trapassato remoto": [
+        "ce l’ebbi fatta",
+        "ce l’avesti fatta",
+        "ce l’ebbe fatta",
+        "ce l’avemmo fatta",
+        "ce l’aveste fatta",
+        "ce l’ebbero fatta"
+      ],
+      "Futuro semplice": [
+        "ce la farò",
+        "ce la farai",
+        "ce la farà",
+        "ce la faremo",
+        "ce la farete",
+        "ce la faranno"
+      ],
+      "Futuro anteriore": [
+        "ce l’avrò fatta",
+        "ce l’avrai fatta",
+        "ce l’avrà fatta",
+        "ce l’avremo fatta",
+        "ce l’avrete fatta",
+        "ce l’avranno fatta"
+      ]
+    },
+    "Congiuntivo": {
+      "Presente": [
+        "ce la faccia",
+        "ce la faccia",
+        "ce la faccia",
+        "ce la facciamo",
+        "ce la facciate",
+        "ce la facciano"
+      ],
+      "Imperfetto": [
+        "ce la facessi",
+        "ce la facessi",
+        "ce la facesse",
+        "ce la facessimo",
+        "ce la faceste",
+        "ce la facessero"
+      ],
+      "Passato": [
+        "ce l’abbia fatta",
+        "ce l’abbia fatta",
+        "ce l’abbia fatta",
+        "ce l’abbiamo fatta",
+        "ce l’abbiate fatta",
+        "ce l’abbiano fatta"
+      ],
+      "Trapassato": [
+        "ce l’avessi fatta",
+        "ce l’avessi fatta",
+        "ce l’avesse fatta",
+        "ce l’avessimo fatta",
+        "ce l’aveste fatta",
+        "ce l’avessero fatta"
+      ]
+    },
+    "Condizionale": {
+      "Presente": [
+        "ce la farei",
+        "ce la faresti",
+        "ce la farebbe",
+        "ce la faremmo",
+        "ce la fareste",
+        "ce la farebbero"
+      ],
+      "Passato": [
+        "ce l’avrei fatta",
+        "ce l’avresti fatta",
+        "ce l’avrebbe fatta",
+        "ce l’avremmo fatta",
+        "ce l’avreste fatta",
+        "ce l’avrebbero fatta"
+      ]
+    },
+    "Imperativo": {
+      "Presente": [
+        "—",
+        "fàccela",
+        "ce la faccia",
+        "facciamocela",
+        "fatecela",
+        "ce la facciano"
+      ]
+    },
+    "Forme indefinite": {
+      "Forme": [
+        "farcela",
+        "avercela fatta",
+        "—",
+        "fatta",
+        "facendocela",
+        "avendocela fatta"
+      ]
+    }
+  }
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
