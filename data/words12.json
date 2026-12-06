@@ -920,6 +920,353 @@
   }
 },
 {
+  "id": "rendersi-conto",
+  "sid": "2026-00515",
+  "word": "rendersi conto",
+  "ipa": "/ˈrɛndersi ˈkonto/",
+  "level": "B1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "verb",
+    "label": {
+      "ja": "再帰形を含む動詞句。rendere の活用に conto が続く",
+      "it": "locuzione verbale pronominale formata da rendersi e conto"
+    },
+    "auxiliary": "essere",
+    "pastParticiple": "reso/a",
+    "gerundPresent": "rendendosi conto",
+    "pattern": "rendersi conto di + nome / di + infinito / che + frase / rendersi conto di quanto, di come… / rendersi conto di ciò → rendersene conto"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "conversation",
+      "daily_life",
+      "work",
+      "reflection",
+      "realization"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "〜に気づく、今まで意識していなかった事実を認識する",
+      "状況や事実の重大さ・意味を理解する、実感する",
+      "non rendersi conto di come… の形で、どうしてそうなったのか理解できない"
+    ],
+    "it": [
+      "Accorgersi di un fatto che prima non si era notato o considerato.",
+      "Prendere coscienza della portata o del significato di una situazione.",
+      "Con forme come non rendersi conto di come…, non riuscire a spiegarsi come sia accaduto qualcosa."
+    ]
+  },
+  "nuance": {
+    "ja": "accorgersi は見落としていた変化や事実に気づくときに自然。rendersi conto は気づくだけでなく、その意味や重大さを理解する場面にもよく使う（重なる用法も多い）。名詞・不定詞の前には di、ふつうの従属節には che を使う。すでに出た話題は ne で受けて me ne rendo conto。cavarsela や farcela と違い、複合時制では過去分詞が主語に一致する：mi sono reso／resa conto、ci siamo resi／rese conto。rendere conto a qualcuno は「人に説明する・報告する」で別の表現。",
+    "it": "Accorgersi è naturale quando si nota un fatto o un cambiamento sfuggito prima; rendersi conto si usa anche quando se ne comprende il significato o la portata. I due usi possono sovrapporsi. Si usa di davanti a un nome o a un infinito, e che davanti a una frase dichiarativa esplicita. Se il contenuto è già noto, si può riprendere con ne: me ne rendo conto. Nei tempi composti il participio concorda con il soggetto: mi sono reso o resa conto. Rendere conto a qualcuno significa invece fornire spiegazioni o riferire sul proprio operato."
+  },
+  "etymology": {
+    "ja": "rendere「返す、与える」と conto「計算、勘定、報告」から成る定型表現。rendere conto は人に説明すること、再帰形の rendersi conto は自分で事情を理解することを表す。",
+    "it": "Da rendere e conto, che può indicare un calcolo o un resoconto. Rendere conto significa dare spiegazioni; nella locuzione pronominale rendersi conto l’idea è quella di comprendere qualcosa o prenderne coscienza."
+  },
+  "minimal": [
+    {
+      "word": "rendersi conto",
+      "ja": "事実に気づき、その意味や重大さを認識する",
+      "it": "accorgersi di un fatto o comprenderne la portata"
+    },
+    {
+      "word": "accorgersi",
+      "ja": "見落としていた事実や変化に気づく",
+      "it": "notare qualcosa che prima era sfuggito"
+    },
+    {
+      "word": "capire",
+      "ja": "意味・理由などを理解するという広い語",
+      "it": "comprendere il significato, le ragioni o la natura di qualcosa"
+    },
+    {
+      "word": "prendere coscienza",
+      "ja": "はっきりと自覚する。やや改まった表現",
+      "it": "diventare consapevoli di qualcosa, spesso in un registro più formale"
+    },
+    {
+      "word": "rendere conto a",
+      "ja": "〜に説明する・報告する（再帰形ではない）",
+      "it": "fornire spiegazioni o riferire a qualcuno sul proprio operato"
+    }
+  ],
+  "synonyms": [
+    "accorgersi di",
+    "capire",
+    "comprendere",
+    "prendere coscienza di",
+    "diventare consapevole di"
+  ],
+  "equivalents": {
+    "en": [
+      "to realize",
+      "to become aware of",
+      "to grasp"
+    ],
+    "de": [
+      "sich bewusst werden",
+      "begreifen",
+      "merken"
+    ],
+    "fr": [
+      "se rendre compte de",
+      "prendre conscience de",
+      "comprendre"
+    ],
+    "es": [
+      "darse cuenta de",
+      "tomar conciencia de",
+      "comprender"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "rendersi conto di un errore",
+      "ja": "間違いに気づく"
+    },
+    {
+      "it": "rendersi conto del problema",
+      "ja": "問題に気づく・問題を認識する"
+    },
+    {
+      "it": "rendersi conto della gravità della situazione",
+      "ja": "事態の重大さを認識する"
+    },
+    {
+      "it": "rendersi conto delle conseguenze",
+      "ja": "結果として何が起きるかを認識する"
+    },
+    {
+      "it": "rendersi conto del rischio",
+      "ja": "リスクを認識する"
+    },
+    {
+      "it": "rendersi conto della differenza",
+      "ja": "違いに気づく"
+    },
+    {
+      "it": "rendersi conto di aver sbagliato",
+      "ja": "自分が間違っていたと気づく"
+    },
+    {
+      "it": "rendersi conto di non avere tempo",
+      "ja": "時間がないと気づく"
+    },
+    {
+      "it": "rendersi conto che è troppo tardi",
+      "ja": "もう手遅れだと気づく"
+    },
+    {
+      "it": "rendersi conto di quanto sia difficile",
+      "ja": "どれほど難しいかを実感する"
+    },
+    {
+      "it": "rendersi conto solo dopo",
+      "ja": "あとになって初めて気づく"
+    },
+    {
+      "it": "rendersi conto all’improvviso",
+      "ja": "はっと気づく"
+    },
+    {
+      "it": "senza rendersene conto",
+      "ja": "それと気づかずに・無意識に"
+    },
+    {
+      "it": "me ne rendo conto",
+      "ja": "そのことは分かっている"
+    },
+    {
+      "it": "ti rendi conto di quello che è successo?",
+      "ja": "何が起きたか分かってる？"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Mi sono resa conto di aver lasciato le chiavi a casa.",
+      "ja": "鍵を家に置いてきたことに気づいた。"
+    },
+    {
+      "it": "Ci siamo resi conto che il treno era già partito.",
+      "ja": "列車がもう出たあとだと気づいた。"
+    },
+    {
+      "it": "Solo vivendo all’estero mi sono reso conto di quanto mi mancasse parlare la mia lingua.",
+      "ja": "外国で暮らして初めて、自分の言葉で話すことがどれほど恋しいか実感した。"
+    },
+    {
+      "it": "È un problema serio, me ne rendo conto.",
+      "ja": "深刻な問題だってことは分かっている。"
+    },
+    {
+      "it": "Ho alzato la voce senza rendermene conto.",
+      "ja": "自分でも気づかないうちに声を荒らげていた。"
+    },
+    {
+      "it": "Ti rendi conto di quanto tempo ci vuole per tradurre tutto?",
+      "ja": "全部訳すのにどれだけ時間がかかるか分かってる？"
+    },
+    {
+      "it": "Spero che si rendano conto del rischio prima di decidere.",
+      "ja": "決める前に、あの人たちがリスクに気づくといいけど。"
+    },
+    {
+      "it": "Me ne sono resa conto solo quando ho riletto il messaggio.",
+      "ja": "メッセージを読み返して初めて、そのことに気づいた。"
+    }
+  ],
+  "conjugations": {
+    "Indicativo": {
+      "Presente": [
+        "mi rendo conto",
+        "ti rendi conto",
+        "si rende conto",
+        "ci rendiamo conto",
+        "vi rendete conto",
+        "si rendono conto"
+      ],
+      "Imperfetto": [
+        "mi rendevo conto",
+        "ti rendevi conto",
+        "si rendeva conto",
+        "ci rendevamo conto",
+        "vi rendevate conto",
+        "si rendevano conto"
+      ],
+      "Passato prossimo": [
+        "mi sono reso/a conto",
+        "ti sei reso/a conto",
+        "si è reso/a conto",
+        "ci siamo resi/e conto",
+        "vi siete resi/e conto",
+        "si sono resi/e conto"
+      ],
+      "Passato remoto": [
+        "mi resi conto",
+        "ti rendesti conto",
+        "si rese conto",
+        "ci rendemmo conto",
+        "vi rendeste conto",
+        "si resero conto"
+      ],
+      "Trapassato prossimo": [
+        "mi ero reso/a conto",
+        "ti eri reso/a conto",
+        "si era reso/a conto",
+        "ci eravamo resi/e conto",
+        "vi eravate resi/e conto",
+        "si erano resi/e conto"
+      ],
+      "Trapassato remoto": [
+        "mi fui reso/a conto",
+        "ti fosti reso/a conto",
+        "si fu reso/a conto",
+        "ci fummo resi/e conto",
+        "vi foste resi/e conto",
+        "si furono resi/e conto"
+      ],
+      "Futuro semplice": [
+        "mi renderò conto",
+        "ti renderai conto",
+        "si renderà conto",
+        "ci renderemo conto",
+        "vi renderete conto",
+        "si renderanno conto"
+      ],
+      "Futuro anteriore": [
+        "mi sarò reso/a conto",
+        "ti sarai reso/a conto",
+        "si sarà reso/a conto",
+        "ci saremo resi/e conto",
+        "vi sarete resi/e conto",
+        "si saranno resi/e conto"
+      ]
+    },
+    "Congiuntivo": {
+      "Presente": [
+        "mi renda conto",
+        "ti renda conto",
+        "si renda conto",
+        "ci rendiamo conto",
+        "vi rendiate conto",
+        "si rendano conto"
+      ],
+      "Imperfetto": [
+        "mi rendessi conto",
+        "ti rendessi conto",
+        "si rendesse conto",
+        "ci rendessimo conto",
+        "vi rendeste conto",
+        "si rendessero conto"
+      ],
+      "Passato": [
+        "mi sia reso/a conto",
+        "ti sia reso/a conto",
+        "si sia reso/a conto",
+        "ci siamo resi/e conto",
+        "vi siate resi/e conto",
+        "si siano resi/e conto"
+      ],
+      "Trapassato": [
+        "mi fossi reso/a conto",
+        "ti fossi reso/a conto",
+        "si fosse reso/a conto",
+        "ci fossimo resi/e conto",
+        "vi foste resi/e conto",
+        "si fossero resi/e conto"
+      ]
+    },
+    "Condizionale": {
+      "Presente": [
+        "mi renderei conto",
+        "ti renderesti conto",
+        "si renderebbe conto",
+        "ci renderemmo conto",
+        "vi rendereste conto",
+        "si renderebbero conto"
+      ],
+      "Passato": [
+        "mi sarei reso/a conto",
+        "ti saresti reso/a conto",
+        "si sarebbe reso/a conto",
+        "ci saremmo resi/e conto",
+        "vi sareste resi/e conto",
+        "si sarebbero resi/e conto"
+      ]
+    },
+    "Imperativo": {
+      "Presente": [
+        "—",
+        "renditi conto",
+        "si renda conto",
+        "rendiamoci conto",
+        "rendetevi conto",
+        "si rendano conto"
+      ]
+    },
+    "Forme indefinite": {
+      "Forme": [
+        "rendersi conto",
+        "essersi reso/a/i/e conto",
+        "—",
+        "reso/a/i/e (conto)",
+        "rendendosi conto",
+        "essendosi reso/a/i/e conto"
+      ]
+    }
+  }
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
