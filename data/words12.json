@@ -1898,6 +1898,213 @@
   ]
 },
 {
+  "id": "risposta",
+  "sid": "2026-00519",
+  "word": "risposta",
+  "ipa": "/riˈsposta/",
+  "level": "A2",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "女性名詞。単数 la risposta、複数 le risposte",
+      "it": "sostantivo femminile; singolare la risposta, plurale le risposte"
+    },
+    "gender": "feminine",
+    "plural": "risposte",
+    "pattern": "risposta a + domanda / messaggio / stimolo; dare / ricevere / attendere una risposta; in risposta a + nome"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "conversation",
+      "education",
+      "correspondence",
+      "work",
+      "administration",
+      "technology"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "質問への答え、試験などでの回答",
+      "メール・招待・要請などへの返事、返信、返答",
+      "意見や批判に対する応答、反論や対応",
+      "刺激や操作などに対して起こる反応・応答"
+    ],
+    "it": [
+      "Ciò che si dice o si scrive per rispondere a una domanda o a un quesito.",
+      "Replica a un messaggio, a un invito o a una richiesta, anche scritta.",
+      "Reazione verbale o concreta a un’osservazione, a una critica o a una situazione.",
+      "Reazione di un organismo o di un sistema a uno stimolo, a un comando o a un altro input."
+    ]
+  },
+  "nuance": {
+    "ja": "risposta は「質問に対する答え」と「連絡への返事」をどちらも表す。risposta alla domanda は文脈次第で「質問への回答」または「申請への返答」。soluzione は問題を解く方法や解決策で、単なる返事とは違う。reazione は刺激や知らせに対する反応一般で、言葉による返事とは限らない。in risposta a はメールなどで「〜を受けて、〜への返答として」と書くときにも使う。",
+    "it": "Risposta può essere sia la soluzione espressa a un quesito sia la replica a un messaggio. Risposta alla domanda può riferirsi a un quesito o a un’istanza, a seconda del contesto. Soluzione indica il modo di risolvere un problema, non una semplice replica. Reazione è più generale e non richiede che ci sia una domanda. In risposta a si usa anche nella corrispondenza per indicare a che cosa si sta rispondendo."
+  },
+  "etymology": {
+    "ja": "rispondere「答える」の過去分詞 risposto の女性形からできた名詞。動詞の rispondere と同じく、何に対する返答・反応かを a で示せる。",
+    "it": "Deriva da risposto, participio passato di rispondere, nella forma femminile. Come rispondere, può introdurre con a ciò a cui si risponde."
+  },
+  "minimal": [
+    {
+      "word": "risposta",
+      "ja": "質問への答え、連絡への返信、刺激などへの応答",
+      "it": "ciò che si risponde o il modo in cui si reagisce a uno stimolo"
+    },
+    {
+      "word": "domanda",
+      "ja": "答えを求める質問。文脈によっては申請や需要",
+      "it": "quesito cui si risponde; in altri contesti, istanza o domanda di mercato"
+    },
+    {
+      "word": "replica",
+      "ja": "発言への返答。議論では反論や切り返しの含みを持つ",
+      "it": "risposta a parole già dette, spesso in una discussione o come obiezione"
+    },
+    {
+      "word": "soluzione",
+      "ja": "問題を解く方法、またはその結果",
+      "it": "modo di risolvere un problema o risultato della sua risoluzione"
+    },
+    {
+      "word": "riscontro",
+      "ja": "返答・反応のほか、照合・確認の意味もある。事務文書でよく使う",
+      "it": "risposta o verifica, frequente nella corrispondenza formale"
+    }
+  ],
+  "synonyms": [
+    "replica",
+    "riscontro",
+    "reazione",
+    "esito"
+  ],
+  "equivalents": {
+    "en": [
+      "answer",
+      "reply",
+      "response"
+    ],
+    "de": [
+      "Antwort",
+      "Rückmeldung",
+      "Reaktion"
+    ],
+    "fr": [
+      "réponse",
+      "réaction"
+    ],
+    "es": [
+      "respuesta",
+      "contestación",
+      "reacción"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "dare una risposta",
+      "ja": "答える・返事をする"
+    },
+    {
+      "it": "ricevere una risposta",
+      "ja": "返事をもらう"
+    },
+    {
+      "it": "attendere una risposta",
+      "ja": "返事を待つ"
+    },
+    {
+      "it": "sollecitare una risposta",
+      "ja": "返事を催促する"
+    },
+    {
+      "it": "risposta a una domanda",
+      "ja": "質問への答え"
+    },
+    {
+      "it": "risposta corretta",
+      "ja": "正しい答え"
+    },
+    {
+      "it": "risposta scritta",
+      "ja": "書面での回答"
+    },
+    {
+      "it": "risposta affermativa",
+      "ja": "肯定の返答"
+    },
+    {
+      "it": "risposta negativa",
+      "ja": "否定の返答・断りの返事"
+    },
+    {
+      "it": "risposta automatica",
+      "ja": "自動返信・自動応答"
+    },
+    {
+      "it": "risposta a una comunicazione dell’ufficio",
+      "ja": "官庁からの通知に対する応答"
+    },
+    {
+      "it": "in risposta a una richiesta",
+      "ja": "依頼・要請に応じて"
+    },
+    {
+      "it": "lasciare una domanda senza risposta",
+      "ja": "質問に答えないままにする"
+    },
+    {
+      "it": "tempo di risposta",
+      "ja": "返答に要する時間・応答時間"
+    },
+    {
+      "it": "botta e risposta",
+      "ja": "素早いやりとり・応酬"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Non conosco la risposta all’ultima domanda.",
+      "ja": "最後の質問の答えが分からない。"
+    },
+    {
+      "it": "Ho mandato un’e-mail lunedì, ma non ho ancora ricevuto risposta.",
+      "ja": "月曜にメールを送ったけど、まだ返事が来ていない。"
+    },
+    {
+      "it": "Mi serve una risposta scritta entro venerdì.",
+      "ja": "金曜までに書面で回答してほしい。"
+    },
+    {
+      "it": "La risposta alla domanda di ammissione è arrivata ieri.",
+      "ja": "入学申請への返答は昨日届いた。"
+    },
+    {
+      "it": "Abbiamo depositato la risposta alla comunicazione dell’ufficio.",
+      "ja": "官庁からの通知に対する応答書を提出した。"
+    },
+    {
+      "it": "In risposta alla tua richiesta, ti mando una copia del documento.",
+      "ja": "頼まれていた書類の写しを送るね。"
+    },
+    {
+      "it": "Dopo l’aggiornamento, il tempo di risposta dell’app si è ridotto.",
+      "ja": "更新後、アプリの応答時間が短くなった。"
+    },
+    {
+      "it": "La discussione si è trasformata in un botta e risposta.",
+      "ja": "話し合いは、互いにすぐ言い返す応酬になった。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
