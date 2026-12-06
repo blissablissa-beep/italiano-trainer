@@ -2518,6 +2518,213 @@
   ]
 },
 {
+  "id": "fermata",
+  "sid": "2026-00522",
+  "word": "fermata",
+  "ipa": "/ferˈmata/",
+  "level": "A2",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "女性名詞。単数 la fermata、複数 le fermate",
+      "it": "sostantivo femminile; singolare la fermata, plurale le fermate"
+    },
+    "gender": "feminine",
+    "plural": "fermate",
+    "pattern": "fermata di + mezzo / fermata a + luogo / fermata a richiesta / scendere alla fermata successiva / tra due fermate"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "public_transport",
+      "travel",
+      "directions",
+      "daily_life",
+      "music"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "バス・トラムなどの停留所、交通機関の停車地点",
+      "乗客を乗せたり降ろしたりする停車。停車回数を数えるときにも使う",
+      "移動中に一時的に止まること、短い立ち寄り",
+      "音楽用語で、音符や休符を通常より長く保つ記号（フェルマータ）"
+    ],
+    "it": [
+      "Luogo in cui un autobus, un tram o un altro mezzo si ferma per i passeggeri.",
+      "Sosta di un mezzo pubblico per far salire o scendere i passeggeri, anche quando si contano le tappe.",
+      "Breve interruzione di uno spostamento, anche fuori dal trasporto pubblico.",
+      "In musica, segno detto anche corona, che prolunga una nota o una pausa."
+    ]
+  },
+  "nuance": {
+    "ja": "fermata は「止まる場所」と「実際に止まること」の両方。Dov’è la fermata? は場所、Il treno fa due fermate. は停車回数を指す。stazione は鉄道・地下鉄の駅やターミナルなど、施設としての呼び方。地下鉄でも scendere alla prossima fermata と言える。sosta は移動の途中の休憩や車を止めておくことに使え、公共交通の停留所という意味にはならない。capolinea は路線の起点・終点。",
+    "it": "Fermata può essere il luogo oppure l’atto di fermarsi: Dov’è la fermata? chiede un luogo; Il treno fa due fermate conta le soste. Stazione indica spesso la struttura, per esempio della ferrovia o della metropolitana. Anche in metropolitana si può dire scendere alla prossima fermata. Sosta indica una pausa o il sostare di un veicolo, non normalmente il luogo di fermata di una linea. Capolinea è il punto iniziale o finale del percorso."
+  },
+  "etymology": {
+    "ja": "fermare「止める」から、動作を表す接尾辞 -ata でできた名詞。止まる行為から、その場所も指すようになった。",
+    "it": "Deriva da fermare con il suffisso -ata. Il nome indica l’atto di fermarsi e, per estensione, il luogo in cui ci si ferma."
+  },
+  "minimal": [
+    {
+      "word": "fermata",
+      "ja": "公共交通の停留所、またはそこでの停車",
+      "it": "luogo o atto della sosta prevista per i passeggeri"
+    },
+    {
+      "word": "stazione",
+      "ja": "鉄道駅・地下鉄駅など、施設としての駅",
+      "it": "struttura di una linea ferroviaria, metropolitana o di altro trasporto"
+    },
+    {
+      "word": "sosta",
+      "ja": "一時停止・休憩・駐車。停留所そのものではない",
+      "it": "interruzione di uno spostamento o permanenza di un veicolo fermo"
+    },
+    {
+      "word": "capolinea",
+      "ja": "路線の起点・終点",
+      "it": "punto di partenza o di arrivo di una linea"
+    },
+    {
+      "word": "tappa",
+      "ja": "旅程の一区間・立ち寄り先。定期便の停留所とは限らない",
+      "it": "tratto o luogo intermedio di un itinerario, non necessariamente una fermata di linea"
+    }
+  ],
+  "synonyms": [
+    "sosta",
+    "arresto",
+    "sospensione",
+    "punto di fermata"
+  ],
+  "equivalents": {
+    "en": [
+      "stop",
+      "bus stop",
+      "fermata (music)"
+    ],
+    "de": [
+      "Haltestelle",
+      "Halt",
+      "Fermate (Musik)"
+    ],
+    "fr": [
+      "arrêt",
+      "arrêt de bus",
+      "point d’orgue"
+    ],
+    "es": [
+      "parada",
+      "parada de autobús",
+      "calderón (música)"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "fermata dell’autobus",
+      "ja": "バス停"
+    },
+    {
+      "it": "fermata del tram",
+      "ja": "トラムの停留所"
+    },
+    {
+      "it": "fermata della metropolitana",
+      "ja": "地下鉄の駅・停車駅"
+    },
+    {
+      "it": "fermata a richiesta",
+      "ja": "利用者が合図したときだけ止まる停留所・停車"
+    },
+    {
+      "it": "fermata obbligatoria",
+      "ja": "合図がなくても停車する停留所・停車"
+    },
+    {
+      "it": "la prossima fermata",
+      "ja": "次の停留所・次の駅"
+    },
+    {
+      "it": "la fermata precedente",
+      "ja": "一つ前の停留所・駅"
+    },
+    {
+      "it": "scendere alla prossima fermata",
+      "ja": "次の停留所で降りる"
+    },
+    {
+      "it": "aspettare l’autobus alla fermata",
+      "ja": "バス停でバスを待つ"
+    },
+    {
+      "it": "fare una breve fermata",
+      "ja": "短時間だけ立ち寄る・停車する"
+    },
+    {
+      "it": "effettuare due fermate",
+      "ja": "2か所に停車する"
+    },
+    {
+      "it": "saltare una fermata",
+      "ja": "停留所を一つ通過する"
+    },
+    {
+      "it": "prenotare la fermata",
+      "ja": "降車ボタンなどで停車を知らせる"
+    },
+    {
+      "it": "a due fermate da qui",
+      "ja": "ここから2駅・停留所2つ分先"
+    },
+    {
+      "it": "una fermata di cinque minuti",
+      "ja": "5分間の停車・立ち寄り"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Scusi, dov’è la fermata dell’autobus per il centro?",
+      "ja": "すみません、中心街に行くバスの停留所はどこですか？"
+    },
+    {
+      "it": "Scendiamo alla prossima fermata e proseguiamo a piedi.",
+      "ja": "次の停留所で降りて、そこから歩こう。"
+    },
+    {
+      "it": "Il museo è a due fermate da qui.",
+      "ja": "博物館はここから2駅先です。"
+    },
+    {
+      "it": "Questa è una fermata a richiesta: se vuoi scendere, premi il pulsante.",
+      "ja": "ここは合図があったときだけ止まる停留所だよ。降りるならボタンを押してね。"
+    },
+    {
+      "it": "Il treno fa solo due fermate prima di arrivare al capolinea.",
+      "ja": "その列車は終点に着くまでに2駅しか止まらない。"
+    },
+    {
+      "it": "Facciamo una breve fermata al bar prima di ripartire.",
+      "ja": "出発する前に、ちょっとバールに寄ろう。"
+    },
+    {
+      "it": "Per i lavori, il tram salta la fermata davanti alla stazione.",
+      "ja": "工事のため、トラムは駅前の停留所には止まらない。"
+    },
+    {
+      "it": "Sopra l’ultima nota c’è una fermata: tienila più a lungo.",
+      "ja": "最後の音符にフェルマータが付いているから、音を長めに伸ばして。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
