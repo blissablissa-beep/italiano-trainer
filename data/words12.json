@@ -2937,6 +2937,217 @@
   ]
 },
 {
+  "id": "scala",
+  "sid": "2026-00524",
+  "word": "scala",
+  "ipa": "/ˈskala/",
+  "level": "A2",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "noun",
+    "label": {
+      "ja": "女性名詞。単数 la scala、複数 le scale。建物の階段には複数形もよく使う",
+      "it": "sostantivo femminile; singolare la scala, plurale le scale; il plurale è comune per le scale di un edificio"
+    },
+    "gender": "feminine",
+    "plural": "scale",
+    "pattern": "salire / scendere le scale / scala a + tipo / in scala 1:… / su una scala da … a … / su larga scala / scala di + nota"
+  },
+  "usage": {
+    "register": [
+      "neutral"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "home",
+      "directions",
+      "design",
+      "measurement",
+      "music",
+      "business"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "階段。建物などの高低差を上り下りするための設備",
+      "はしご・脚立など、持ち運べる昇降用の器具",
+      "地図や図面などの縮尺・比例尺度",
+      "段階を並べた尺度・目盛り。a/su … scala の形で物事の規模",
+      "音楽の音階。ポーカーなどでは連続した札の役（ストレート）"
+    ],
+    "it": [
+      "Struttura fissa con gradini che permette di salire e scendere.",
+      "Attrezzo mobile con pioli o gradini, anche pieghevole.",
+      "Rapporto tra una misura su una carta o un disegno e la misura reale.",
+      "Serie ordinata di valori o livelli; in espressioni come su larga scala, dimensione di un’attività.",
+      "Successione ordinata di note; in alcuni giochi di carte, serie di carte consecutive."
+    ]
+  },
+  "nuance": {
+    "ja": "建物の階段は salire le scale のように複数形で言うことが多いが、una scala a chiocciola なら一つのらせん階段。gradino は階段の一段、piolo ははしごの横木。地図・図面の in scala は「縮尺で」、su una scala da uno a dieci は「1〜10の尺度で」、su larga scala は「大規模に」。同じ「スケール」でも前置詞と後ろの語で違いが分かる。",
+    "it": "Per una scala di un edificio il plurale è comune, come in salire le scale; una scala a chiocciola indica una struttura specifica. Il gradino è un singolo scalino, il piolo è un elemento trasversale di una scala portatile. In scala riguarda la rappresentazione in proporzione; su una scala da uno a dieci indica una graduazione; su larga scala riguarda l’ampiezza di un’attività."
+  },
+  "etymology": {
+    "ja": "ラテン語後期の scala に由来。古典ラテン語では複数形 scalae で「階段・はしご」を表し、scandere「上る」と同じ語族。段を上るイメージが、尺度や音階の意味を覚える手がかりになる。",
+    "it": "Dal latino tardo scala, in latino classico al plurale scalae, dalla famiglia di scandere, «salire». L’immagine dei gradini aiuta a ricordare gli usi estesi relativi a valori e note."
+  },
+  "minimal": [
+    {
+      "word": "scala",
+      "ja": "階段・はしご、または縮尺・尺度・音階",
+      "it": "struttura per salire o scendere; anche rapporto di misura o serie ordinata"
+    },
+    {
+      "word": "gradino",
+      "ja": "階段の一段",
+      "it": "singolo elemento di una scala a gradini"
+    },
+    {
+      "word": "piolo",
+      "ja": "はしごの横木・踏み桟",
+      "it": "elemento trasversale su cui si posa il piede in una scala a pioli"
+    },
+    {
+      "word": "scalinata",
+      "ja": "まとまった階段、特に幅広い屋外階段や大階段",
+      "it": "ampia successione di gradini, spesso esterna o monumentale"
+    },
+    {
+      "word": "misura",
+      "ja": "測定値・寸法・単位など。必ずしも段階や縮尺ではない",
+      "it": "valore o criterio di misurazione, non necessariamente una serie o un rapporto di scala"
+    }
+  ],
+  "synonyms": [
+    "scalinata",
+    "gradinata",
+    "scala a pioli",
+    "graduazione",
+    "rapporto di riduzione"
+  ],
+  "equivalents": {
+    "en": [
+      "stairs",
+      "ladder",
+      "scale"
+    ],
+    "de": [
+      "Treppe",
+      "Leiter",
+      "Maßstab",
+      "Tonleiter"
+    ],
+    "fr": [
+      "escalier",
+      "échelle",
+      "gamme"
+    ],
+    "es": [
+      "escalera",
+      "escala"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "salire le scale",
+      "ja": "階段を上る"
+    },
+    {
+      "it": "scendere le scale",
+      "ja": "階段を下りる"
+    },
+    {
+      "it": "prendere le scale",
+      "ja": "エレベーターなどを使わず階段で行く"
+    },
+    {
+      "it": "scala a chiocciola",
+      "ja": "らせん階段"
+    },
+    {
+      "it": "scala mobile",
+      "ja": "エスカレーター"
+    },
+    {
+      "it": "scala a pioli",
+      "ja": "はしご"
+    },
+    {
+      "it": "scala pieghevole",
+      "ja": "折りたたみ式のはしご・脚立"
+    },
+    {
+      "it": "scala di emergenza",
+      "ja": "非常階段"
+    },
+    {
+      "it": "disegno in scala",
+      "ja": "縮尺図"
+    },
+    {
+      "it": "in scala 1:100",
+      "ja": "縮尺100分の1で"
+    },
+    {
+      "it": "su una scala da uno a dieci",
+      "ja": "1〜10の尺度で"
+    },
+    {
+      "it": "scala di valori",
+      "ja": "価値の序列・何を重視するかの基準"
+    },
+    {
+      "it": "su larga scala",
+      "ja": "大規模に"
+    },
+    {
+      "it": "scala maggiore",
+      "ja": "長音階"
+    },
+    {
+      "it": "suonare una scala",
+      "ja": "音階を弾く・演奏する"
+    }
+  ],
+  "examples": [
+    {
+      "it": "L’ascensore è guasto, quindi prendiamo le scale.",
+      "ja": "エレベーターが故障しているから、階段で行こう。"
+    },
+    {
+      "it": "Per arrivare al terrazzo bisogna salire una scala a chiocciola.",
+      "ja": "テラスに出るには、らせん階段を上らないといけない。"
+    },
+    {
+      "it": "Mi presti la scala pieghevole? Non arrivo allo scaffale più alto.",
+      "ja": "脚立を貸してくれる？ いちばん上の棚に手が届かなくて。"
+    },
+    {
+      "it": "La pianta dell’appartamento è in scala uno a cento.",
+      "ja": "マンションの間取り図は縮尺100分の1だ。"
+    },
+    {
+      "it": "Su una scala da uno a dieci, quanto ti è piaciuto il film?",
+      "ja": "1〜10で言うと、その映画はどのくらい気に入った？"
+    },
+    {
+      "it": "Prima di produrlo su larga scala, vogliamo provarlo in un solo stabilimento.",
+      "ja": "大規模に生産する前に、一つの工場だけで試したい。"
+    },
+    {
+      "it": "Prima del brano ho suonato la scala di do maggiore.",
+      "ja": "曲を弾く前に、ハ長調の音階を弾いた。"
+    },
+    {
+      "it": "Con cinque carte consecutive ha fatto una scala.",
+      "ja": "連続する5枚の札でストレートを作った。"
+    }
+  ]
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
