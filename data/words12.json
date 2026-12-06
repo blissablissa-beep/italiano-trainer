@@ -226,6 +226,352 @@
     ]
 }, 
 {
+  "id": "cavarsela",
+  "sid": "2026-00513",
+  "word": "cavarsela",
+  "ipa": "/kaˈvarsela/",
+  "level": "B1",
+  "frequency": "common",
+  "grammar": {
+    "pos": "verb",
+    "label": {
+      "ja": "代名動詞（口語）。cavare に再帰代名詞と la がついた形",
+      "it": "verbo procomplementare d’uso colloquiale, formato da cavare con il pronome riflessivo e la"
+    },
+    "auxiliary": "essere",
+    "pastParticiple": "cavata",
+    "gerundPresent": "cavandosela",
+    "pattern": "cavarsela (bene / male / da soli) / cavarsela con + nome / cavarsela in + ambito / me la sono cavata"
+  },
+  "usage": {
+    "register": [
+      "colloquial"
+    ],
+    "medium": [
+      "spoken",
+      "written"
+    ],
+    "situations": [
+      "conversation",
+      "daily_life",
+      "travel",
+      "work",
+      "language_learning"
+    ]
+  },
+  "meaning": {
+    "ja": [
+      "困難や厄介な状況をなんとか切り抜ける",
+      "大きな被害を受けずに済む、軽い負担で済む",
+      "あることをそれなりにこなす、まずまずできる"
+    ],
+    "it": [
+      "Riuscire a uscire da una situazione difficile o a gestirla.",
+      "Uscire da un pericolo o da un problema con conseguenze limitate.",
+      "Riuscire abbastanza bene in un’attività o in un determinato ambito."
+    ]
+  },
+  "nuance": {
+    "ja": "farcela は目標に届く・やり遂げることに焦点を置く。cavarsela は厄介な状況をどうしのぐか、ある分野でどの程度やっていけるかに焦点を置く。Con l’italiano me la cavo. は「イタリア語はまあなんとかなる」で、流暢さを誇る言い方ではない。la は特定の女性名詞を指すわけではなく、me／te／se／ce／ve の部分が主語に応じて変わる。複合時制は essere を使い、過去分詞は主語の性・数にかかわらず cavata：Luca se l’è cavata; loro se la sono cavata.",
+    "it": "Farcela mette in primo piano il raggiungimento di un obiettivo; cavarsela riguarda piuttosto il modo in cui si affronta una difficoltà o ci si muove in un ambito. Con l’italiano me la cavo indica una competenza pratica, senza vantarsi di parlarlo correntemente. La non rinvia a un nome preciso; me, te, se, ce, ve cambiano secondo il soggetto. Nei tempi composti si usa essere e il participio resta al femminile singolare: Luca se l’è cavata; loro se la sono cavata."
+  },
+  "etymology": {
+    "ja": "cavare「掘る、取り出す」に再帰代名詞 se と la がついてできた形。具体的に何かを取り出すという意味ではなく、自分を困った状況から引き出すという比喩で捉えると覚えやすい。",
+    "it": "Da cavare, «estrarre, tirar fuori», con il riflessivo se e il clitico la. Il senso figurato si può ricondurre all’idea di tirarsi fuori da una difficoltà."
+  },
+  "minimal": [
+    {
+      "word": "cavarsela",
+      "ja": "なんとか切り抜ける・それなりにこなす",
+      "it": "gestire una difficoltà o riuscire discretamente in un ambito"
+    },
+    {
+      "word": "farcela",
+      "ja": "目標を達成する・やり遂げる",
+      "it": "riuscire a raggiungere un obiettivo o a completare qualcosa"
+    },
+    {
+      "word": "arrangiarsi",
+      "ja": "手元にある物や自分の力でなんとかする",
+      "it": "trovare una soluzione con i mezzi a disposizione"
+    },
+    {
+      "word": "uscirne",
+      "ja": "その状況から抜け出す（ne は具体的な状況を受ける）",
+      "it": "uscire dalla situazione a cui rinvia ne"
+    },
+    {
+      "word": "riuscire a",
+      "ja": "〜することができる（達成する行為を不定詞で示す）",
+      "it": "riuscire a compiere l’azione espressa dall’infinito"
+    }
+  ],
+  "synonyms": [
+    "arrangiarsi",
+    "venirne fuori",
+    "uscirne",
+    "farcela",
+    "sbrigarsela"
+  ],
+  "equivalents": {
+    "en": [
+      "to manage",
+      "to get by",
+      "to get through"
+    ],
+    "de": [
+      "zurechtkommen",
+      "sich durchschlagen",
+      "davonkommen"
+    ],
+    "fr": [
+      "s’en sortir",
+      "se débrouiller"
+    ],
+    "es": [
+      "apañárselas",
+      "arreglárselas",
+      "salir del paso"
+    ]
+  },
+  "collocations": [
+    {
+      "it": "cavarsela bene",
+      "ja": "うまくこなす・うまく切り抜ける"
+    },
+    {
+      "it": "cavarsela abbastanza bene",
+      "ja": "まずまずこなせる"
+    },
+    {
+      "it": "cavarsela male",
+      "ja": "うまく対処できない"
+    },
+    {
+      "it": "cavarsela da soli",
+      "ja": "自力でなんとかする"
+    },
+    {
+      "it": "cavarsela senza aiuto",
+      "ja": "助けを借りずに切り抜ける"
+    },
+    {
+      "it": "cavarsela in italiano",
+      "ja": "イタリア語でなんとかやりとりできる"
+    },
+    {
+      "it": "cavarsela con l’inglese",
+      "ja": "英語はそこそここなせる"
+    },
+    {
+      "it": "cavarsela ai fornelli",
+      "ja": "料理はまずまずできる"
+    },
+    {
+      "it": "cavarsela in una situazione difficile",
+      "ja": "難しい状況を切り抜ける"
+    },
+    {
+      "it": "cavarsela con poco",
+      "ja": "わずかな負担で済む・少ない手持ちでなんとかする"
+    },
+    {
+      "it": "cavarsela con qualche graffio",
+      "ja": "かすり傷がいくつかで済む"
+    },
+    {
+      "it": "cavarsela per miracolo",
+      "ja": "奇跡的になんとか切り抜ける"
+    },
+    {
+      "it": "cavarsela per il rotto della cuffia",
+      "ja": "すんでのところで切り抜ける"
+    },
+    {
+      "it": "sapere come cavarsela",
+      "ja": "どう切り抜ければよいか分かっている"
+    },
+    {
+      "it": "Come te la cavi con…?",
+      "ja": "〜はどのくらいできる？"
+    }
+  ],
+  "examples": [
+    {
+      "it": "Con l’italiano me la cavo, ma al telefono faccio ancora fatica.",
+      "ja": "イタリア語はまあなんとかなるけど、電話ではまだ苦労する。"
+    },
+    {
+      "it": "Come te la cavi ai fornelli?",
+      "ja": "料理の腕はどんな感じ？"
+    },
+    {
+      "it": "Non sapevamo come tornare in albergo, ma alla fine ce la siamo cavata.",
+      "ja": "ホテルへの帰り方が分からなかったけど、結局なんとかなった。"
+    },
+    {
+      "it": "Luca è caduto dalla bici, ma se l’è cavata con qualche graffio.",
+      "ja": "ルカは自転車で転んだけど、かすり傷がいくつかで済んだ。"
+    },
+    {
+      "it": "Se il computer si blocca di nuovo, saprai cavartela da solo?",
+      "ja": "パソコンがまた固まったら、自分でなんとかできそう？"
+    },
+    {
+      "it": "Non preoccuparti: se la caveranno anche senza di noi.",
+      "ja": "心配しないで。ぼくたちがいなくても、あの人たちならなんとかするよ。"
+    },
+    {
+      "it": "Pensavo che all’inizio te la cavassi peggio con il francese.",
+      "ja": "最初はフランス語にもっと苦労していたと思ってたよ。"
+    },
+    {
+      "it": "Da quando vivo da sola, me la cavo anche con le piccole riparazioni.",
+      "ja": "一人暮らしを始めてから、ちょっとした修理もなんとかできるようになった。"
+    }
+  ],
+  "conjugations": {
+    "Indicativo": {
+      "Presente": [
+        "me la cavo",
+        "te la cavi",
+        "se la cava",
+        "ce la caviamo",
+        "ve la cavate",
+        "se la cavano"
+      ],
+      "Imperfetto": [
+        "me la cavavo",
+        "te la cavavi",
+        "se la cavava",
+        "ce la cavavamo",
+        "ve la cavavate",
+        "se la cavavano"
+      ],
+      "Passato prossimo": [
+        "me la sono cavata",
+        "te la sei cavata",
+        "se l’è cavata",
+        "ce la siamo cavata",
+        "ve la siete cavata",
+        "se la sono cavata"
+      ],
+      "Passato remoto": [
+        "me la cavai",
+        "te la cavasti",
+        "se la cavò",
+        "ce la cavammo",
+        "ve la cavaste",
+        "se la cavarono"
+      ],
+      "Trapassato prossimo": [
+        "me la ero cavata",
+        "te la eri cavata",
+        "se la era cavata",
+        "ce la eravamo cavata",
+        "ve la eravate cavata",
+        "se la erano cavata"
+      ],
+      "Trapassato remoto": [
+        "me la fui cavata",
+        "te la fosti cavata",
+        "se la fu cavata",
+        "ce la fummo cavata",
+        "ve la foste cavata",
+        "se la furono cavata"
+      ],
+      "Futuro semplice": [
+        "me la caverò",
+        "te la caverai",
+        "se la caverà",
+        "ce la caveremo",
+        "ve la caverete",
+        "se la caveranno"
+      ],
+      "Futuro anteriore": [
+        "me la sarò cavata",
+        "te la sarai cavata",
+        "se la sarà cavata",
+        "ce la saremo cavata",
+        "ve la sarete cavata",
+        "se la saranno cavata"
+      ]
+    },
+    "Congiuntivo": {
+      "Presente": [
+        "me la cavi",
+        "te la cavi",
+        "se la cavi",
+        "ce la caviamo",
+        "ve la caviate",
+        "se la cavino"
+      ],
+      "Imperfetto": [
+        "me la cavassi",
+        "te la cavassi",
+        "se la cavasse",
+        "ce la cavassimo",
+        "ve la cavaste",
+        "se la cavassero"
+      ],
+      "Passato": [
+        "me la sia cavata",
+        "te la sia cavata",
+        "se la sia cavata",
+        "ce la siamo cavata",
+        "ve la siate cavata",
+        "se la siano cavata"
+      ],
+      "Trapassato": [
+        "me la fossi cavata",
+        "te la fossi cavata",
+        "se la fosse cavata",
+        "ce la fossimo cavata",
+        "ve la foste cavata",
+        "se la fossero cavata"
+      ]
+    },
+    "Condizionale": {
+      "Presente": [
+        "me la caverei",
+        "te la caveresti",
+        "se la caverebbe",
+        "ce la caveremmo",
+        "ve la cavereste",
+        "se la caverebbero"
+      ],
+      "Passato": [
+        "me la sarei cavata",
+        "te la saresti cavata",
+        "se la sarebbe cavata",
+        "ce la saremmo cavata",
+        "ve la sareste cavata",
+        "se la sarebbero cavata"
+      ]
+    },
+    "Imperativo": {
+      "Presente": [
+        "—",
+        "càvatela",
+        "se la cavi",
+        "caviamocela",
+        "cavatevela",
+        "se la cavino"
+      ]
+    },
+    "Forme indefinite": {
+      "Forme": [
+        "cavarsela",
+        "essersela cavata",
+        "—",
+        "cavata",
+        "cavandosela",
+        "essendosela cavata"
+      ]
+    }
+  }
+},
+{
   "id": "subito",
   "sid": "2026-00528",
   "word": "subito",
