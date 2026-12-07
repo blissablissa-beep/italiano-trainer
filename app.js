@@ -36,6 +36,11 @@ const POS_FILTERS = [
 
 const I18N = {
   ja: {
+    speakLabel: "「%s」をイタリア語で読み上げる",
+    speechPreparing: "読み上げ準備中…",
+    speechUnsupported: "このブラウザは音声読み上げに対応していません。",
+    speechVoiceUnavailable: "イタリア語の音声を利用できません。",
+    speechFailed: "読み上げを開始または完了できませんでした。",
     intro:
       "意味だけでなく、語感・語源・結びつき・活用まで。使えるイタリア語を静かに積み上げます。",
     search: "単語・意味・例文を検索",
@@ -71,6 +76,11 @@ const I18N = {
   },
 
   it: {
+    speakLabel: "Ascolta la pronuncia di «%s»",
+    speechPreparing: "Preparazione della pronuncia…",
+    speechUnsupported: "Questo browser non supporta la sintesi vocale.",
+    speechVoiceUnavailable: "Non è disponibile una voce italiana.",
+    speechFailed: "Non è stato possibile avviare o completare la pronuncia.",
     intro:
       "Non solo significati: sfumature, etimologia, collocazioni e coniugazioni per costruire un lessico vivo.",
     search: "Cerca parola, significato o esempio",
@@ -676,6 +686,34 @@ function makeCard(word) {
               ${escapeHtml(word.word)}
             </h2>
 
+            <span class="word-audio">
+              <button
+                class="speak-button"
+                data-speak="${escapeHtml(word.word)}"
+                aria-label="${escapeHtml(
+                  text.speakLabel.replace(
+                    "%s",
+                    word.word
+                  )
+                )}"
+                title="${escapeHtml(
+                  text.speakLabel.replace(
+                    "%s",
+                    word.word
+                  )
+                )}"
+                type="button"
+              >
+                <span aria-hidden="true">🔊</span>
+              </button>
+
+              <span
+                class="speech-status"
+                role="status"
+                aria-live="polite"
+              ></span>
+            </span>
+
             <span class="ipa">
               ${escapeHtml(word.ipa)}
             </span>
@@ -976,6 +1014,8 @@ function clearWordRoute() {
 }
 
 function render() {
+  stopItalianSpeech();
+
   const text = I18N[state.lang];
 
   const routedId = readWordRoute();
@@ -1084,9 +1124,134 @@ function render() {
   }
 }
 
+let activeItalianSpeech = null;
+
+function stopItalianSpeech() {
+  if (!activeItalianSpeech) {
+    return;
+  }
+
+  activeItalianSpeech.finish();
+  window.speechSynthesis?.cancel();
+}
+
+function speakItalian(spoken, status) {
+  const synth = window.speechSynthesis;
+  const Utterance =
+    window.SpeechSynthesisUtterance;
+  const text = I18N[state.lang];
+
+  if (
+    !synth ||
+    typeof Utterance !== "function"
+  ) {
+    if (status) {
+      status.textContent =
+        text.speechUnsupported;
+    }
+
+    return;
+  }
+
+  stopItalianSpeech();
+
+  const utterance =
+    new Utterance(spoken);
+  const voices = synth.getVoices();
+  const voice = voices.find(
+    item =>
+      item.lang.toLowerCase() === "it-it"
+  ) || voices.find(
+    item => /^it(?:-|$)/i.test(item.lang)
+  );
+
+  utterance.lang = voice?.lang || "it-IT";
+  utterance.rate = 0.9;
+
+  if (voice) {
+    utterance.voice = voice;
+  }
+
+  const request = {
+    utterance,
+
+    finish(message = "") {
+      if (activeItalianSpeech !== request) {
+        return;
+      }
+
+      clearTimeout(startTimer);
+
+      if (status) {
+        status.textContent = message;
+      }
+
+      activeItalianSpeech = null;
+    }
+  };
+
+  const startTimer = setTimeout(() => {
+    request.finish(text.speechFailed);
+    synth.cancel();
+  }, 5000);
+
+  activeItalianSpeech = request;
+
+  if (status) {
+    status.textContent =
+      text.speechPreparing;
+  }
+
+  utterance.onstart = () => {
+    if (activeItalianSpeech !== request) {
+      return;
+    }
+
+    clearTimeout(startTimer);
+
+    if (status) {
+      status.textContent = "";
+    }
+  };
+
+  utterance.onend = () =>
+    request.finish();
+
+  utterance.onerror = ({ error }) => {
+    request.finish(
+      error === "language-unavailable" ||
+      error === "voice-unavailable"
+        ? text.speechVoiceUnavailable
+        : text.speechFailed
+    );
+  };
+
+  try {
+    synth.speak(utterance);
+  } catch {
+    request.finish(text.speechFailed);
+  }
+}
+
 document.addEventListener(
   "click",
   event => {
+    const speakButton =
+      event.target.closest("[data-speak]");
+
+    if (speakButton) {
+      const status = speakButton
+        .closest(".word-audio")
+        ?.querySelector(".speech-status");
+
+      speakItalian(
+        speakButton.dataset.speak,
+        status
+      );
+
+      return;
+    }
+
     const bookmarkButton =
       event.target.closest(
         "[data-bookmark]"

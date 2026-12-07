@@ -1,5 +1,5 @@
 const CACHE_NAME =
-  "italiano-trainer-v4";
+  "italiano-trainer-v5";
 
 const ASSETS = [
   "./",
@@ -14,7 +14,12 @@ const ASSETS = [
   "./data/words4.json",
   "./data/words5.json",
   "./data/words6.json",
-  "./data/words7.json"
+  "./data/words7.json",
+  "./data/words8.json",
+  "./data/words9.json",
+  "./data/words10.json",
+  "./data/words11.json",
+  "./data/words12.json"
 ];
 
 self.addEventListener(
