@@ -3885,5 +3885,131 @@
       "ja": "彼・彼女は旅行中に損害を被りました。"
     }
   ]
-}  
+},
+{
+  "id": "fiero",
+  "sid": "2026-00529",
+  "word": "fiero",
+  "ipa": "/ˈfjɛro/",
+  "level": "B1",
+  "frequency": "common",
+  "grammar": {
+    "pos": "adjective",
+    "label": {
+      "ja": "形容詞",
+      "it": "aggettivo qualificativo"
+    },
+    "forms": ["fiero", "fiera", "fieri", "fiere"],
+    "pattern": "essere fiero di + persona, nome o infinito / sguardo, carattere o atteggiamento fiero / fiera resistenza"
+  },
+  "usage": {
+    "register": ["neutral", "literary"],
+    "medium": ["spoken", "written"],
+    "situations": ["conversation", "family", "achievement", "identity", "personality", "literature"]
+  },
+  "meaning": {
+    "ja": [
+      "人・行為・成果などを誇りに思っている、誇らしい",
+      "自尊心と威厳を備え、屈服しない、気高い・毅然とした",
+      "態度・表情などが誇りと強い意志を示す、堂々とした",
+      "文学的用法で、激しい・荒々しい・猛烈な"
+    ],
+    "it": [
+      "Che prova orgoglio o soddisfazione per una persona, un risultato o un'azione.",
+      "Dotato di dignità, forza d'animo e volontà di non cedere.",
+      "Che manifesta nell'aspetto o nel comportamento orgoglio e fermezza.",
+      "In uso letterario, feroce, violento, aspro o impetuoso."
+    ]
+  },
+  "nuance": {
+    "ja": "日常語ではessere fiero diの形が特に一般的で、Sono fiero di teは相手の努力・人柄・成果を認める温かい「君を誇りに思う」である。fieroは多くの場合、正当な誇りや威厳を肯定的に表す。orgogliosoも「誇りに思う」を表すが、文脈によっては自尊心の強さや「プライドが高い」という否定的な響きも持つ。superboは通常、他者を見下す「高慢な」に傾く。sguardo fieroやpopolo fieroでは、屈せず堂々とした態度が中心になる。fiera battagliaやfiera resistenzaのような「激しい」は文学的・改まった用法である。名詞fiera「見本市・野獣」とは同じ綴りになる形があるが、文法と文脈が異なる。",
+    "it": "Nell'uso quotidiano è particolarmente comune nella costruzione essere fiero di: Sono fiero di te esprime approvazione e affetto per una persona, i suoi sforzi o i suoi risultati. Fiero presenta spesso l'orgoglio come legittimo e positivo. Orgoglioso può avere lo stesso valore, ma secondo il contesto può anche suggerire un eccessivo attaccamento al proprio orgoglio; superbo indica più chiaramente presunzione e superiorità verso gli altri. In sguardo fiero o popolo fiero prevalgono dignità, fermezza e rifiuto di sottomettersi. Il valore di «feroce, violento» in fiera battaglia o fiera resistenza appartiene soprattutto alla lingua letteraria o sostenuta. La forma fiera può coincidere con il sostantivo fiera, ma funzione e significato dipendono dal contesto."
+  },
+  "etymology": {
+    "ja": "ラテン語ferus「野生の、飼いならされていない、荒々しい」に由来する。もとの「野生で屈服しない」という意味から、「激しい・獰猛な」、さらに「自尊心があり毅然とした」「誇りに思う」という意味が発達した。feroce「獰猛な」やfiera「野獣」も同じラテン語系統に属する。",
+    "it": "Deriva dal latino ferus, «selvatico, non domato, feroce». Dall'idea originaria di una natura indomita si sono sviluppati sia i valori letterari di «aspro, violento» sia quelli di «dignitoso, altero» e infine di «orgoglioso, soddisfatto». Appartengono alla stessa famiglia anche feroce e fiera nel significato di animale selvatico."
+  },
+  "minimal": [
+    {
+      "word": "fiero",
+      "ja": "正当な誇り、威厳、屈しない態度を表すことが多い",
+      "it": "esprime spesso orgoglio legittimo, dignità e fermezza"
+    },
+    {
+      "word": "orgoglioso",
+      "ja": "誇らしい気持ちのほか、文脈によりプライドの高さも表す",
+      "it": "indica orgoglio o soddisfazione, talvolta anche eccessivo amor proprio"
+    },
+    {
+      "word": "superbo",
+      "ja": "自分を優れていると考え、他者を見下す高慢さを表しやすい",
+      "it": "suggerisce spesso presunzione e senso di superiorità"
+    },
+    {
+      "word": "dignitoso",
+      "ja": "苦境でも品位と節度を保つことに重点がある",
+      "it": "sottolinea il mantenimento della dignità e del decoro"
+    },
+    {
+      "word": "feroce",
+      "ja": "攻撃性・残酷さ・激しさを直接的に表す",
+      "it": "indica direttamente aggressività, crudeltà o grande violenza"
+    }
+  ],
+  "synonyms": ["orgoglioso", "altero", "dignitoso", "indomito", "fermo", "feroce"],
+  "equivalents": {
+    "en": ["proud", "dignified", "fierce"],
+    "de": ["stolz", "würdevoll", "unbeugsam", "heftig"],
+    "fr": ["fier", "digne", "farouche"],
+    "es": ["orgulloso", "altivo", "digno", "feroz"]
+  },
+  "collocations": [
+    {"it": "essere fiero di qualcuno", "ja": "誰かを誇りに思う"},
+    {"it": "essere fiero di qualcosa", "ja": "何かを誇りに思う"},
+    {"it": "essere fiero di sé", "ja": "自分自身を誇りに思う"},
+    {"it": "fiero del proprio lavoro", "ja": "自分の仕事を誇りに思って"},
+    {"it": "fiero di appartenere a", "ja": "～に属することを誇りに思って"},
+    {"it": "uno sguardo fiero", "ja": "誇りと意志を感じさせるまなざし"},
+    {"it": "un atteggiamento fiero", "ja": "毅然とした態度"},
+    {"it": "un popolo fiero", "ja": "誇り高く屈しない民族"},
+    {"it": "a testa alta e fiera", "ja": "誇らしげに頭を高く上げて"},
+    {"it": "una fiera resistenza", "ja": "激しい抵抗〈文章語〉"},
+    {"it": "una fiera battaglia", "ja": "激しい戦い〈文章語〉"},
+    {"it": "troppo fiero per chiedere aiuto", "ja": "誇りが高すぎて助けを求められない"}
+  ],
+  "examples": [
+    {
+      "it": "Sono fiero di te e di tutto quello che hai fatto.",
+      "ja": "私は君と、君が成し遂げたすべてのことを誇りに思います。"
+    },
+    {
+      "it": "È fiera del lavoro che ha svolto.",
+      "ja": "彼女は自分が行った仕事を誇りに思っています。"
+    },
+    {
+      "it": "Siamo fieri di appartenere a questa comunità.",
+      "ja": "私たちはこの共同体の一員であることを誇りに思っています。"
+    },
+    {
+      "it": "Dovresti essere fiero di te stesso.",
+      "ja": "君は自分自身を誇りに思ってよいはずです。"
+    },
+    {
+      "it": "La donna avanzò con passo sicuro e sguardo fiero.",
+      "ja": "その女性は確かな足取りと毅然としたまなざしで前へ進みました。"
+    },
+    {
+      "it": "È un popolo fiero che non rinuncia facilmente alla propria libertà.",
+      "ja": "それは自らの自由を簡単には手放さない、誇り高い民族です。"
+    },
+    {
+      "it": "Era troppo fiero per ammettere di avere bisogno di aiuto.",
+      "ja": "彼はプライドが高すぎて、助けが必要だと認められませんでした。"
+    },
+    {
+      "it": "I difensori opposero una fiera resistenza.",
+      "ja": "守備側は激しく抵抗しました。"
+    }
+  ]
+}
 ]
