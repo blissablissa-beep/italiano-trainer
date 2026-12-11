@@ -4146,5 +4146,295 @@
       "ja": "このテーブルは手作業で作られました。"
     }
   ]
+},
+{
+  "id": "soddisfare",
+  "sid": "2026-00532",
+  "word": "soddisfare",
+  "ipa": "/soddisˈfare/",
+  "level": "B1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "verb",
+    "label": {
+      "ja": "他動詞。まれに自動詞",
+      "it": "verbo transitivo e, meno comunemente, intransitivo"
+    },
+    "auxiliary": "avere",
+    "pastParticiple": "soddisfatto",
+    "gerundPresent": "soddisfacendo",
+    "pattern": "soddisfare + persona, bisogno, desiderio, richiesta, requisito o aspettativa / soddisfare a + obbligo o richiesta, uso meno comune"
+  },
+  "usage": {
+    "register": ["neutral", "formal", "technical"],
+    "medium": ["spoken", "written"],
+    "situations": ["conversation", "business", "service", "requirements", "law", "mathematics", "daily_life"]
+  },
+  "meaning": {
+    "ja": [
+      "人を満足させる、期待に応えて納得・満足させる",
+      "欲求・必要・願望などを満たす",
+      "依頼・要求・期待などに応じる、かなえる",
+      "条件・基準・要件を満たす",
+      "義務・約束・債務などを履行する",
+      "数学・論理学で、式・方程式・命題などを成立させる"
+    ],
+    "it": [
+      "Rendere contenta una persona rispondendo alle sue aspettative o esigenze.",
+      "Appagare un bisogno, un desiderio o una necessità.",
+      "Accogliere o esaudire una richiesta, una preghiera o un'aspettativa.",
+      "Possedere o realizzare le condizioni e i requisiti richiesti.",
+      "Adempiere un obbligo, un impegno o quanto è dovuto.",
+      "In matematica e logica, rendere vera un'equazione, una condizione o una proposizione."
+    ]
+  },
+  "nuance": {
+    "ja": "soddisfareは、人を満足させる場合にも、必要・要求・条件を満たす場合にも使える。soddisfare un clienteは「顧客を満足させる」、soddisfare i requisitiは「要件を満たす」。accontentareは相手の希望を受け入れて不満をなくすこと、appagareは欲求を十分に満たして深い充足を与えること、esaudireは願い・祈り・依頼をかなえることに重点がある。現代語では目的語を直接取る用法が一般的だが、soddisfare a una richiestaのような形もある。活用にはfare型のsoddisfaccio、soddisfanno、soddisfacciaと、単純化されたsoddisfo、soddisfano、soddisfiの両系列が認められる。このカードの活用表では現代語で広く使われる形を中心に示す。",
+    "it": "Soddisfare può avere come oggetto una persona oppure un bisogno, una richiesta o una condizione. Soddisfare un cliente significa renderlo contento; soddisfare i requisiti significa possedere quanto è richiesto. Accontentare mette spesso in rilievo l'accoglimento di una volontà, appagare una sensazione più piena di compimento ed esaudire la realizzazione di un desiderio, una preghiera o una richiesta. Nell'uso moderno la costruzione transitiva è la più comune, ma è possibile anche soddisfare a una richiesta. La coniugazione presenta sia forme modellate su fare, come soddisfaccio, soddisfanno e soddisfaccia, sia forme semplificate molto diffuse, come soddisfo, soddisfano e soddisfi."
+  },
+  "etymology": {
+    "ja": "ラテン語satisfacĕre「十分に行う、償う、満足させる」に由来する。satis「十分に」とfacĕre「行う、作る」から成り、語源的には「十分なだけ行う」という意味である。イタリア語でもfareと同じ語族であり、過去分詞soddisfattoにはfattoとの関係が明瞭に残っている。",
+    "it": "Deriva dal latino satisfacĕre, composto di satis, «abbastanza, sufficientemente», e facĕre, «fare». Il significato originario era quindi «fare quanto basta». La parentela con fare rimane evidente anche nel participio passato soddisfatto."
+  },
+  "minimal": [
+    {
+      "word": "soddisfare",
+      "ja": "人を満足させるほか、必要・要求・条件などを満たす",
+      "it": "rendere contenta una persona oppure rispondere a bisogni, richieste o condizioni"
+    },
+    {
+      "word": "accontentare",
+      "ja": "相手の希望を受け入れ、不満がない状態にする",
+      "it": "accogliere la volontà di qualcuno rendendolo contento"
+    },
+    {
+      "word": "appagare",
+      "ja": "欲求・願望を十分に満たし、深い充足を与える",
+      "it": "soddisfare pienamente un bisogno o un desiderio"
+    },
+    {
+      "word": "esaudire",
+      "ja": "願い・祈り・依頼などをかなえる",
+      "it": "realizzare un desiderio o accogliere una preghiera o una richiesta"
+    },
+    {
+      "word": "adempiere",
+      "ja": "義務・約束・職務などを正式に履行する",
+      "it": "eseguire quanto è imposto da un obbligo, un impegno o un incarico"
+    }
+  ],
+  "synonyms": ["accontentare", "appagare", "esaudire", "adempiere", "rispettare", "compiacere"],
+  "equivalents": {
+    "en": ["to satisfy", "to meet", "to fulfill"],
+    "de": ["zufriedenstellen", "erfüllen", "genügen"],
+    "fr": ["satisfaire", "contenter", "remplir"],
+    "es": ["satisfacer", "cumplir", "colmar"]
+  },
+  "collocations": [
+    {"it": "soddisfare un cliente", "ja": "顧客を満足させる"},
+    {"it": "soddisfare un bisogno", "ja": "必要・欲求を満たす"},
+    {"it": "soddisfare un desiderio", "ja": "願望を満たす"},
+    {"it": "soddisfare una richiesta", "ja": "依頼・要求に応じる"},
+    {"it": "soddisfare le aspettative", "ja": "期待に応える"},
+    {"it": "soddisfare i requisiti", "ja": "要件を満たす"},
+    {"it": "soddisfare una condizione", "ja": "条件を満たす"},
+    {"it": "soddisfare i criteri", "ja": "基準を満たす"},
+    {"it": "soddisfare la domanda", "ja": "需要を満たす"},
+    {"it": "soddisfare un obbligo", "ja": "義務を履行する"},
+    {"it": "soddisfare pienamente", "ja": "十分に満足させる・完全に満たす"},
+    {"it": "soddisfare un'equazione", "ja": "方程式を成立させる"}
+  ],
+  "examples": [
+    {
+      "it": "Questo prodotto soddisfa le esigenze della maggior parte dei clienti.",
+      "ja": "この製品は大多数の顧客のニーズを満たします。"
+    },
+    {
+      "it": "Faremo il possibile per soddisfare la sua richiesta.",
+      "ja": "ご要望にお応えできるよう最善を尽くします。"
+    },
+    {
+      "it": "Il candidato soddisfa tutti i requisiti previsti.",
+      "ja": "その候補者は定められたすべての要件を満たしています。"
+    },
+    {
+      "it": "Il risultato non ha soddisfatto le nostre aspettative.",
+      "ja": "その結果は私たちの期待に応えませんでした。"
+    },
+    {
+      "it": "Una sola soluzione soddisfa entrambe le condizioni.",
+      "ja": "ただ一つの解だけが両方の条件を満たします。"
+    },
+    {
+      "it": "Non è facile soddisfare tutti.",
+      "ja": "全員を満足させるのは簡単ではありません。"
+    },
+    {
+      "it": "Il nuovo servizio ha soddisfatto pienamente i partecipanti.",
+      "ja": "新しいサービスは参加者を十分に満足させました。"
+    },
+    {
+      "it": "Questo valore soddisfa l'equazione.",
+      "ja": "この値は方程式を成立させます。"
+    }
+  ],
+  "conjugations": {
+    "Indicativo": {
+      "Presente": ["soddisfo", "soddisfi", "soddisfa", "soddisfacciamo", "soddisfate", "soddisfano"],
+      "Imperfetto": ["soddisfacevo", "soddisfacevi", "soddisfaceva", "soddisfacevamo", "soddisfacevate", "soddisfacevano"],
+      "Passato prossimo": ["ho soddisfatto", "hai soddisfatto", "ha soddisfatto", "abbiamo soddisfatto", "avete soddisfatto", "hanno soddisfatto"],
+      "Passato remoto": ["soddisfeci", "soddisfacesti", "soddisfece", "soddisfacemmo", "soddisfaceste", "soddisfecero"],
+      "Trapassato prossimo": ["avevo soddisfatto", "avevi soddisfatto", "aveva soddisfatto", "avevamo soddisfatto", "avevate soddisfatto", "avevano soddisfatto"],
+      "Trapassato remoto": ["ebbi soddisfatto", "avesti soddisfatto", "ebbe soddisfatto", "avemmo soddisfatto", "aveste soddisfatto", "ebbero soddisfatto"],
+      "Futuro semplice": ["soddisfarò", "soddisfarai", "soddisfarà", "soddisfaremo", "soddisfarete", "soddisfaranno"],
+      "Futuro anteriore": ["avrò soddisfatto", "avrai soddisfatto", "avrà soddisfatto", "avremo soddisfatto", "avrete soddisfatto", "avranno soddisfatto"]
+    },
+    "Congiuntivo": {
+      "Presente": ["soddisfi", "soddisfi", "soddisfi", "soddisfacciamo", "soddisfacciate", "soddisfino"],
+      "Imperfetto": ["soddisfacessi", "soddisfacessi", "soddisfacesse", "soddisfacessimo", "soddisfaceste", "soddisfacessero"],
+      "Passato": ["abbia soddisfatto", "abbia soddisfatto", "abbia soddisfatto", "abbiamo soddisfatto", "abbiate soddisfatto", "abbiano soddisfatto"],
+      "Trapassato": ["avessi soddisfatto", "avessi soddisfatto", "avesse soddisfatto", "avessimo soddisfatto", "aveste soddisfatto", "avessero soddisfatto"]
+    },
+    "Condizionale": {
+      "Presente": ["soddisfarei", "soddisferesti", "soddisferebbe", "soddisferemmo", "soddisfereste", "soddisferebbero"],
+      "Passato": ["avrei soddisfatto", "avresti soddisfatto", "avrebbe soddisfatto", "avremmo soddisfatto", "avreste soddisfatto", "avrebbero soddisfatto"]
+    },
+    "Imperativo": {
+      "Presente": ["—", "soddisfa", "soddisfi", "soddisfacciamo", "soddisfate", "soddisfino"]
+    },
+    "Forme indefinite": {
+      "Forme": ["soddisfare", "avere soddisfatto", "soddisfacente", "soddisfatto", "soddisfacendo", "avendo soddisfatto"]
+    }
+  }
+},
+{
+  "id": "soddisfatto",
+  "sid": "2026-00533",
+  "word": "soddisfatto",
+  "ipa": "/soddisˈfatto/",
+  "level": "A2",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "adjective",
+    "label": {
+      "ja": "形容詞・soddisfareの過去分詞",
+      "it": "aggettivo e participio passato di soddisfare"
+    },
+    "forms": ["soddisfatto", "soddisfatta", "soddisfatti", "soddisfatte"],
+    "pattern": "essere, sentirsi, sembrare o rimanere soddisfatto di + nome, pronome o infinito passato / soddisfatto del risultato / requisito o condizione soddisfatta"
+  },
+  "usage": {
+    "register": ["neutral", "formal", "technical"],
+    "medium": ["spoken", "written"],
+    "situations": ["conversation", "emotions", "work", "service", "achievement", "requirements", "relationships"]
+  },
+  "meaning": {
+    "ja": [
+      "結果・経験・行動などに満足している、納得している",
+      "欲求・期待・必要が満たされ、充足している",
+      "人の働き・態度・成果を高く評価し、不満がない",
+      "表情や態度が満足感を示している",
+      "過去分詞として、要求・条件・必要などが満たされた",
+      "過去分詞として、人・欲求・要求などを満足させた"
+    ],
+    "it": [
+      "Contento di un risultato, di un'esperienza o del proprio operato.",
+      "Appagato perché un bisogno, un desiderio o un'aspettativa è stato realizzato.",
+      "Privo di motivi di lamentela riguardo al comportamento o al risultato di qualcuno.",
+      "Che manifesta soddisfazione nell'espressione o nell'atteggiamento.",
+      "Come participio passato, riferito a una richiesta, una condizione o una necessità che è stata adempiuta.",
+      "Come participio passato, indica che qualcuno o qualcosa è stato reso soddisfatto."
+    ]
+  },
+  "nuance": {
+    "ja": "soddisfattoは、期待・要求・目標と実際の結果を比べて「十分だ」と評価する満足を表すことが多い。contentoはより日常的で、単純な喜びや機嫌のよさにも広く使える。feliceは幸福感や強い喜び、appagatoは欲求や人生上の願いが深く満たされた充足感に重点がある。通常はessere soddisfatto di qualcosa、del risultato、di aver fatto qualcosaと言う。人についてもSono soddisfatto di teと言えるが、文脈によっては上司や評価者の立場からの発言に聞こえる。条件・要件についてはLa condizione è soddisfattaのように、soddisfareの過去分詞として「満たされている」を表す。",
+    "it": "Soddisfatto esprime spesso una valutazione positiva ottenuta confrontando un risultato con aspettative, esigenze o obiettivi. Contento è più generale e quotidiano e può indicare anche semplice gioia o buon umore; felice esprime una felicità più intensa; appagato sottolinea una sensazione profonda di compimento. Si dice essere soddisfatto di qualcosa, del risultato o di aver fatto qualcosa. Sono soddisfatto di te è possibile, ma può suggerire il punto di vista di chi valuta il comportamento altrui. In La condizione è soddisfatta, la parola funziona come participio passato e significa che la condizione è stata rispettata."
+  },
+  "etymology": {
+    "ja": "動詞soddisfareの過去分詞で、ラテン語satisfactusに由来する。satis「十分に」とfactus「行われた、作られた」から成り、語源的には「十分になされた」という意味である。factusはfareの過去分詞fattoと同じ語源を持つ。",
+    "it": "È il participio passato di soddisfare e continua il latino satisfactus, composto di satis, «abbastanza», e factus, «fatto». Il significato etimologico è quindi «reso sufficiente» o «compiuto quanto basta»."
+  },
+  "minimal": [
+    {
+      "word": "soddisfatto",
+      "ja": "結果が期待・必要・基準を満たしていると評価して満足した",
+      "it": "contento perché un risultato corrisponde alle aspettative o alle esigenze"
+    },
+    {
+      "word": "contento",
+      "ja": "喜び・機嫌のよさ・満足を広く表す日常的な語",
+      "it": "termine quotidiano e generale per gioia, buon umore o soddisfazione"
+    },
+    {
+      "word": "felice",
+      "ja": "幸福である、または強い喜びを感じている",
+      "it": "indica felicità o una gioia più intensa e complessiva"
+    },
+    {
+      "word": "appagato",
+      "ja": "欲求・願望・人生上の目標が深く満たされている",
+      "it": "esprime una sensazione profonda di compimento e pienezza"
+    },
+    {
+      "word": "compiaciuto",
+      "ja": "自分や他者の成果に満足している。文脈により得意げな響きもある",
+      "it": "soddisfatto di sé o di un risultato, talvolta con una sfumatura di autocompiacimento"
+    }
+  ],
+  "synonyms": ["contento", "appagato", "compiaciuto", "gratificato", "lieto"],
+  "equivalents": {
+    "en": ["satisfied", "pleased", "fulfilled"],
+    "de": ["zufrieden", "befriedigt", "erfüllt"],
+    "fr": ["satisfait", "content", "comblé"],
+    "es": ["satisfecho", "contento", "complacido"]
+  },
+  "collocations": [
+    {"it": "essere soddisfatto di qualcosa", "ja": "何かに満足している"},
+    {"it": "essere soddisfatto di qualcuno", "ja": "誰かの働き・態度に満足している"},
+    {"it": "essere soddisfatto del risultato", "ja": "結果に満足している"},
+    {"it": "essere soddisfatto del proprio lavoro", "ja": "自分の仕事に満足している"},
+    {"it": "essere soddisfatto di aver scelto", "ja": "選んだことに満足している"},
+    {"it": "sentirsi soddisfatto", "ja": "満足した気持ちになる"},
+    {"it": "rimanere soddisfatto", "ja": "満足する・満足したままである"},
+    {"it": "un cliente soddisfatto", "ja": "満足している顧客"},
+    {"it": "pienamente soddisfatto", "ja": "十分に満足した"},
+    {"it": "per niente soddisfatto", "ja": "まったく満足していない"},
+    {"it": "un sorriso soddisfatto", "ja": "満足そうな笑み"},
+    {"it": "una condizione soddisfatta", "ja": "満たされた条件"}
+  ],
+  "examples": [
+    {
+      "it": "Sono molto soddisfatto del risultato.",
+      "ja": "私は結果にとても満足しています。"
+    },
+    {
+      "it": "La cliente è rimasta soddisfatta del servizio.",
+      "ja": "その顧客はサービスに満足しました。"
+    },
+    {
+      "it": "Sei soddisfatto della tua scelta?",
+      "ja": "自分の選択に満足していますか。"
+    },
+    {
+      "it": "Siamo soddisfatti di aver concluso il lavoro in tempo.",
+      "ja": "私たちは期限どおりに仕事を終えられたことに満足しています。"
+    },
+    {
+      "it": "Il direttore si è detto soddisfatto dei progressi della squadra.",
+      "ja": "責任者はチームの進歩に満足していると述べました。"
+    },
+    {
+      "it": "Non sono pienamente soddisfatta della risposta.",
+      "ja": "私はその回答に十分には納得していません。"
+    },
+    {
+      "it": "Aveva un sorriso soddisfatto sul viso.",
+      "ja": "彼・彼女は満足そうな笑みを浮かべていました。"
+    },
+    {
+      "it": "La domanda può essere accolta solo se tutte le condizioni sono soddisfatte.",
+      "ja": "すべての条件が満たされている場合に限り、申請を認めることができます。"
+    }
+  ]
 }
 ]
