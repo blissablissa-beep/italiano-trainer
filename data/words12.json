@@ -4011,5 +4011,140 @@
       "ja": "守備側は激しく抵抗しました。"
     }
   ]
+},
+{
+  "id": "a",
+  "sid": "2026-00531",
+  "word": "a",
+  "ipa": "/a/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "preposition",
+    "label": {
+      "ja": "単純前置詞",
+      "it": "preposizione semplice"
+    },
+    "invariable": true,
+    "articulatedForms": ["al", "allo", "alla", "ai", "agli", "alle"],
+    "pattern": "a + nome / a + articolo determinativo / verbo + a + persona / verbo + a + infinito / a + ora, distanza, modo o prezzo"
+  },
+  "usage": {
+    "register": ["neutral"],
+    "medium": ["spoken", "written"],
+    "situations": ["conversation", "movement", "location", "time", "daily_life", "work", "travel", "communication"]
+  },
+  "meaning": {
+    "ja": [
+      "移動の目的地・到達点を示す、～へ・～に",
+      "都市や特定の場所における位置を示す、～で・～に",
+      "行為の受け手である間接目的語を示す、～に",
+      "時刻・時期・年齢などを示す、～に・～の時に",
+      "距離・間隔・範囲を示す、～の距離に・～おきに",
+      "手段・方法・様式・特徴を示す、～で・～式の",
+      "価格・速度・割合などの基準を示す、～で・～につき",
+      "動詞の後で不定詞を導き、開始・継続・習得などの構文を作る"
+    ],
+    "it": [
+      "Indica la destinazione o il punto verso cui è diretto un movimento.",
+      "Indica la posizione in una città o in determinati luoghi.",
+      "Introduce la persona o l'elemento a cui è destinata un'azione.",
+      "Indica un'ora, un'età, un periodo o un momento determinato.",
+      "Esprime distanza, intervallo o distribuzione.",
+      "Introduce il modo, il mezzo, lo stile o una caratteristica.",
+      "Indica un prezzo, una velocità, una misura o un rapporto.",
+      "Introduce un infinito retto da verbi come cominciare, continuare e imparare."
+    ]
+  },
+  "nuance": {
+    "ja": "aはイタリア語で最も基本的な前置詞の一つである。都市名には通常aを使い、a Romaは文脈により「ローマへ」または「ローマで」となるが、国・州・大きな島には通常inを使い、in Italiaと言う。人や職業人のいる場所へ向かう場合はdaを用い、Vado dal medicoは「医者のところへ行く」を意味する。定冠詞を伴うとal、allo、alla、ai、agli、alleとなる。間接目的語ではDo il libro a Maria「私はマリアに本を渡す」のように行為の受け手を導く。スペイン語と異なり、人を表す直接目的語に一般的にaを付けることはない。",
+    "it": "A è una delle preposizioni fondamentali dell'italiano. Si usa normalmente con i nomi di città: a Roma, mentre con paesi, regioni e grandi isole si usa generalmente in: in Italia. Per indicare il luogo associato a una persona o a una professione si usa spesso da: andare dal medico. Davanti all'articolo determinativo, a forma le preposizioni articolate al, allo, alla, ai, agli e alle. Introduce inoltre il complemento di termine: Do il libro a Maria. A differenza dello spagnolo, non si usa normalmente davanti a una persona che costituisce il complemento oggetto diretto."
+  },
+  "etymology": {
+    "ja": "ラテン語の前置詞ad「～へ、～の近くに」に由来する。話し言葉の発達の中で語末のdが失われ、イタリア語のaとなった。もとの「ある地点へ近づく」という意味から、目的地・位置・受け手・時刻・方法などを示す多様な用法が発達した。フランス語à、スペイン語a、ポルトガル語aも同じラテン語adに由来する。",
+    "it": "Deriva dalla preposizione latina ad, «verso, presso», che nella lingua parlata perse la consonante finale. Dal valore originario di avvicinamento a un punto si sono sviluppati gli usi relativi a destinazione, posizione, destinatario, tempo e modo. Hanno la stessa origine il francese à, lo spagnolo a e il portoghese a."
+  },
+  "minimal": [
+    {
+      "word": "a",
+      "ja": "目的地・位置・受け手・時刻・方法などを示す基本的な前置詞",
+      "it": "preposizione che indica soprattutto destinazione, posizione, destinatario, tempo o modo"
+    },
+    {
+      "word": "in",
+      "ja": "国・地域・内部空間・交通手段などを示すことが多い前置詞",
+      "it": "indica frequentemente paesi, regioni, spazi interni e mezzi di trasporto"
+    },
+    {
+      "word": "da",
+      "ja": "出発点・起点・人物のいる場所・行為者などを示す前置詞",
+      "it": "indica origine, provenienza, luogo associato a una persona o agente"
+    },
+    {
+      "word": "per",
+      "ja": "目的・理由・経路・期間・受益者などを示す前置詞",
+      "it": "indica scopo, causa, percorso, durata o destinatario previsto"
+    },
+    {
+      "word": "verso",
+      "ja": "特定の方向へ向かうことを明示する、～の方へ",
+      "it": "indica esplicitamente la direzione verso cui ci si muove"
+    }
+  ],
+  "synonyms": ["verso", "presso", "in", "per"],
+  "equivalents": {
+    "en": ["to", "at", "in", "by"],
+    "de": ["zu", "an", "in", "um"],
+    "fr": ["à", "au", "aux"],
+    "es": ["a", "al", "en"]
+  },
+  "collocations": [
+    {"it": "andare a Roma", "ja": "ローマへ行く"},
+    {"it": "essere a casa", "ja": "家にいる"},
+    {"it": "andare al lavoro", "ja": "仕事へ行く"},
+    {"it": "dare qualcosa a qualcuno", "ja": "誰かに何かを渡す"},
+    {"it": "parlare a qualcuno", "ja": "誰かに話しかける"},
+    {"it": "alle otto", "ja": "8時に"},
+    {"it": "a vent'anni", "ja": "20歳の時に"},
+    {"it": "a piedi", "ja": "徒歩で"},
+    {"it": "a mano", "ja": "手で・手作業で"},
+    {"it": "a cento metri da", "ja": "～から100メートルの所に"},
+    {"it": "cominciare a lavorare", "ja": "働き始める"},
+    {"it": "imparare a cucinare", "ja": "料理を習得する"}
+  ],
+  "examples": [
+    {
+      "it": "Domani andiamo a Firenze.",
+      "ja": "明日、私たちはフィレンツェへ行きます。"
+    },
+    {
+      "it": "Maria è a casa con i suoi figli.",
+      "ja": "マリアは子供たちと家にいます。"
+    },
+    {
+      "it": "Ho dato le chiavi a mio fratello.",
+      "ja": "私は兄弟に鍵を渡しました。"
+    },
+    {
+      "it": "La riunione comincia alle nove.",
+      "ja": "会議は9時に始まります。"
+    },
+    {
+      "it": "Vado al lavoro a piedi.",
+      "ja": "私は歩いて仕事へ行きます。"
+    },
+    {
+      "it": "Il supermercato è a duecento metri da qui.",
+      "ja": "スーパーマーケットはここから200メートルの所にあります。"
+    },
+    {
+      "it": "Ha cominciato a studiare l'italiano l'anno scorso.",
+      "ja": "彼女は昨年イタリア語を勉強し始めました。"
+    },
+    {
+      "it": "Questo tavolo è stato fatto a mano.",
+      "ja": "このテーブルは手作業で作られました。"
+    }
+  ]
 }
 ]
