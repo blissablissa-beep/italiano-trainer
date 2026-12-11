@@ -1,9 +1,10 @@
 const CACHE_NAME =
-  "italiano-trainer-v5";
+  "italiano-trainer-v6";
 
 const ASSETS = [
   "./",
   "./index.html",
+  "./appendix.html",
   "./styles.css",
   "./app.js",
   "./manifest.webmanifest",
