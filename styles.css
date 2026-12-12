@@ -208,6 +208,16 @@ details[open]>summary:after{transform:rotate(90deg)}
 
 .mini-badge{display:inline-grid;place-items:center;min-width:31px;padding:3px 7px;border-radius:999px;background:var(--green);color:#fff;font-size:10px;font-weight:800}
 
+.grade-badge{border-radius:999px;padding:2px 9px;color:#26221c;background:var(--green2);font-size:11px;font-weight:700;white-space:nowrap}
+
+.grade-badge.grade-again{background:#f3c1c1}
+
+.grade-badge.grade-hard{background:#f6ddae}
+
+.grade-badge.grade-good{background:#cfe3c0}
+
+.grade-badge.grade-known{background:#bcd8ea}
+
 .index-arrow{color:var(--green);font-size:24px}
 
 .back-link{justify-self:start;border:1px solid var(--line);background:var(--card);color:var(--green);border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;font-weight:750;cursor:pointer}

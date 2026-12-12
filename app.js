@@ -34,6 +34,22 @@ const POS_FILTERS = [
   "other"
 ];
 
+const GRADE_FILTERS = [
+  "all",
+  "unrated",
+  "again",
+  "hard",
+  "good",
+  "known"
+];
+
+const GRADE_ORDER = {
+  again: 0,
+  hard: 1,
+  good: 2,
+  known: 3
+};
+
 const I18N = {
   ja: {
     speakLabel: "「%s」をイタリア語で読み上げる",
@@ -65,6 +81,10 @@ const I18N = {
     back: "単語一覧へ戻る",
     allLevels: "全レベル",
     allTypes: "全品詞",
+    allGrades: "すべて",
+    unrated: "未評価",
+    sortAlpha: "ABC順",
+    sortGrade: "理解度順",
 
     typeLabels: {
       verb: "動詞",
@@ -105,6 +125,10 @@ const I18N = {
     back: "Torna all’elenco",
     allLevels: "Tutti i livelli",
     allTypes: "Tutte le categorie",
+    allGrades: "Tutte",
+    unrated: "Senza valutazione",
+    sortAlpha: "Ordine alfabetico",
+    sortGrade: "Per livello di conoscenza",
 
     typeLabels: {
       verb: "Verbi",
@@ -123,6 +147,8 @@ const state = {
   query: "",
   level: "all",
   pos: "all",
+  grade: "all",
+  sort: "alpha",
   todayOverride: null,
   currentWordId: null,
 
@@ -365,6 +391,9 @@ function searchableText(word) {
     .toLocaleLowerCase();
 }
 
+const gradeOf = word =>
+  state.progress[word.id]?.grade || null;
+
 function getIndexWords() {
   let words =
     state.mode === "bookmarks"
@@ -383,6 +412,17 @@ function getIndexWords() {
     words = words.filter(
       word =>
         normalizePos(word) === state.pos
+    );
+  }
+
+  if (state.grade === "unrated") {
+    words = words.filter(
+      word => !gradeOf(word)
+    );
+  } else if (state.grade !== "all") {
+    words = words.filter(
+      word =>
+        gradeOf(word) === state.grade
     );
   }
 
@@ -427,6 +467,18 @@ function getIndexWords() {
 
       if (aStarts !== bStarts) {
         return aStarts - bStarts;
+      }
+    }
+
+    if (state.sort === "grade") {
+      const gradeA =
+        GRADE_ORDER[gradeOf(a)] ?? 4;
+
+      const gradeB =
+        GRADE_ORDER[gradeOf(b)] ?? 4;
+
+      if (gradeA !== gradeB) {
+        return gradeA - gradeB;
       }
     }
 
@@ -916,6 +968,20 @@ function makeWordIndex(words) {
             </span>
 
             <span class="index-meta">
+              ${
+                gradeOf(word)
+                  ? `
+                    <span
+                      class="grade-badge grade-${gradeOf(word)}"
+                    >
+                      ${escapeHtml(
+                        text[gradeOf(word)]
+                      )}
+                    </span>
+                  `
+                  : ""
+              }
+
               <span class="mini-badge">
                 ${escapeHtml(word.level)}
               </span>
@@ -988,6 +1054,46 @@ function renderFilters() {
         </button>
       `)
       .join("");
+
+  $("#gradeFilters").innerHTML =
+    GRADE_FILTERS
+      .map(grade => `
+        <button
+          class="filter-chip ${
+            state.grade === grade
+              ? "active"
+              : ""
+          }"
+          data-grade-filter="${grade}"
+          type="button"
+        >
+          ${
+            grade === "all"
+              ? text.allGrades
+              : text[grade]
+          }
+        </button>
+      `)
+      .join("");
+
+  $("#sortFilters").innerHTML = [
+    ["alpha", text.sortAlpha],
+    ["grade", text.sortGrade]
+  ]
+    .map(([sort, label]) => `
+      <button
+        class="filter-chip ${
+          state.sort === sort
+            ? "active"
+            : ""
+        }"
+        data-sort="${sort}"
+        type="button"
+      >
+        ${label}
+      </button>
+    `)
+    .join("");
 }
 
 function readWordRoute() {
@@ -1344,6 +1450,33 @@ document.addEventListener(
     if (posButton) {
       state.pos =
         posButton.dataset.pos;
+
+      render();
+      return;
+    }
+
+    const gradeFilterButton =
+      event.target.closest(
+        "[data-grade-filter]"
+      );
+
+    if (gradeFilterButton) {
+      state.grade =
+        gradeFilterButton.dataset
+          .gradeFilter;
+
+      render();
+      return;
+    }
+
+    const sortButton =
+      event.target.closest(
+        "[data-sort]"
+      );
+
+    if (sortButton) {
+      state.sort =
+        sortButton.dataset.sort;
 
       render();
       return;
