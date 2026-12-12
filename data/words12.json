@@ -4566,5 +4566,136 @@
       "ja": "プレゼントを受け取ったとき、彼は大喜びでした。"
     }
   ]
+},
+{
+  "id": "borsa-di-studio",
+  "sid": "2026-00535",
+  "word": "borsa di studio",
+  "ipa": "/ˈborsa di ˈstudjo/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+    "pos": "noun_phrase",
+    "label": {
+      "ja": "女性名詞句",
+      "it": "locuzione nominale femminile"
+    },
+    "gender": "feminine",
+    "plural": "borse di studio",
+    "pattern": "una borsa di studio / borse di studio / borsa di studio per + persona, corso o finalità / borsa di studio da + importo / domanda per una borsa di studio"
+  },
+  "usage": {
+    "register": ["neutral", "formal", "administrative"],
+    "medium": ["spoken", "written"],
+    "situations": ["education", "university", "finance", "applications", "research", "study_abroad"]
+  },
+  "meaning": {
+    "ja": [
+      "学生・生徒が学業を続けるために支給される奨学金",
+      "成績・能力・研究計画などの評価に基づいて与えられる給付金",
+      "経済的必要性を考慮して学費や生活費を援助する資金",
+      "留学・研修・専門教育などの費用を援助する給付金",
+      "公的機関・大学・財団・企業などが一定の条件で授与する学業支援",
+      "文脈により、奨学金を受給する資格・採用枠そのもの"
+    ],
+    "it": [
+      "Somma concessa a uno studente per permettergli di proseguire gli studi.",
+      "Finanziamento assegnato in base al merito, alle capacità o alla qualità di un progetto.",
+      "Aiuto economico attribuito tenendo conto delle condizioni finanziarie dello studente o della famiglia.",
+      "Contributo destinato a coprire in tutto o in parte un periodo di studio, formazione o mobilità all'estero.",
+      "Sostegno concesso, secondo determinate condizioni, da un ente pubblico, un'università, una fondazione o un'impresa.",
+      "Per estensione, posizione o beneficio attribuito alla persona selezionata."
+    ]
+  },
+  "nuance": {
+    "ja": "複数形では中心語borsaだけが変化し、borse di studioとなる。borsa di studioは通常、成績・研究計画・所得などの条件に基づいて支給される学業支援で、多くの場合は返済を要しないが、実際の条件は募集要項によって異なる。prestito studentescoやprestito d'onoreは原則として返済を伴う学生向け融資であり、borsa di studioとは区別される。研究活動を主目的とする場合はborsa di ricerca、特定の功績に対する一回的な賞金ならpremio di studioとも言う。vincere una borsa di studioは抽選で「当てる」のではなく、選考に合格して奨学金を獲得することを表す。申請にはfare domanda perまたはpresentare domanda perを使い、受給者はborsistaと呼ばれる。",
+    "it": "Al plurale varia soltanto il nome principale: una borsa di studio, due borse di studio. La borsa è normalmente concessa in base a criteri come merito, progetto e situazione economica e, nella maggior parte dei casi, non deve essere restituita; le condizioni concrete dipendono però dal bando. Un prestito studentesco o prestito d'onore prevede invece, in linea generale, la restituzione del denaro. Se il finanziamento è destinato principalmente a un'attività di ricerca, è comune borsa di ricerca; premio di studio indica più facilmente un riconoscimento assegnato per risultati già ottenuti. Vincere una borsa significa ottenerla attraverso una selezione, non per sorteggio. Si dice fare o presentare domanda per una borsa; chi la riceve è un borsista o una borsista."
+  },
+  "etymology": {
+    "ja": "borsa「袋、財布、資金」とdi studio「学業のための」から成る。borsaは後期ラテン語bursaを経て古代ギリシア語býrsa「皮、革」にさかのぼり、革袋・財布から、そこに入れられた金銭や資金を表すようになった。studioはラテン語studium「熱意、専念、学問」に由来する。したがって語源的には「学業のための資金袋」という構成である。",
+    "it": "La locuzione unisce borsa, nel senso di somma o fondo di denaro, e di studio. Borsa deriva dal latino tardo bursa, a sua volta dal greco býrsa, «pelle, cuoio»: dal sacchetto di cuoio il significato passò al denaro che conteneva e poi a un fondo. Studio deriva dal latino studium, «impegno, applicazione, attività intellettuale»."
+  },
+  "minimal": [
+    {
+      "word": "borsa di studio",
+      "ja": "学業・教育を支援するため、一定の条件で学生に支給される資金",
+      "it": "finanziamento concesso a uno studente per sostenere un percorso di formazione"
+    },
+    {
+      "word": "borsa di ricerca",
+      "ja": "特定の研究活動や研究計画を支援するための給付金",
+      "it": "finanziamento destinato principalmente allo svolgimento di un'attività di ricerca"
+    },
+    {
+      "word": "prestito studentesco",
+      "ja": "通常は後に返済する必要がある学生向け融資",
+      "it": "somma prestata a uno studente e normalmente soggetta a restituzione"
+    },
+    {
+      "word": "premio di studio",
+      "ja": "優れた成績・論文・成果などに対して授与される賞金",
+      "it": "riconoscimento economico attribuito per risultati scolastici o accademici"
+    },
+    {
+      "word": "contributo",
+      "ja": "費用の全部または一部を補うために支給される一般的な補助金",
+      "it": "aiuto economico destinato a coprire una parte o la totalità di una spesa"
+    }
+  ],
+  "synonyms": ["assegno di studio", "sussidio di studio", "contributo allo studio", "finanziamento per gli studi"],
+  "equivalents": {
+    "en": ["scholarship", "study grant", "fellowship"],
+    "de": ["Stipendium", "Studienbeihilfe", "Förderstipendium"],
+    "fr": ["bourse d'études", "allocation d'études"],
+    "es": ["beca", "beca de estudios", "ayuda al estudio"]
+  },
+  "collocations": [
+    {"it": "ottenere una borsa di studio", "ja": "奨学金を得る"},
+    {"it": "vincere una borsa di studio", "ja": "選考を経て奨学金を獲得する"},
+    {"it": "ricevere una borsa di studio", "ja": "奨学金を受給する"},
+    {"it": "richiedere una borsa di studio", "ja": "奨学金を申請する"},
+    {"it": "fare domanda per una borsa di studio", "ja": "奨学金に応募する"},
+    {"it": "assegnare una borsa di studio", "ja": "奨学金を授与する"},
+    {"it": "beneficiare di una borsa di studio", "ja": "奨学金の給付を受ける"},
+    {"it": "una borsa di studio universitaria", "ja": "大学の奨学金"},
+    {"it": "una borsa di studio all'estero", "ja": "海外留学のための奨学金"},
+    {"it": "una borsa di studio per merito", "ja": "成績・能力に基づく奨学金"},
+    {"it": "una borsa di studio da cinquemila euro", "ja": "5000ユーロの奨学金"},
+    {"it": "il bando per una borsa di studio", "ja": "奨学金の募集要項・公募"}
+  ],
+  "examples": [
+    {
+      "it": "Ha ottenuto una borsa di studio per frequentare l'università.",
+      "ja": "彼女は大学へ通うための奨学金を獲得しました。"
+    },
+    {
+      "it": "Vorrei fare domanda per una borsa di studio all'estero.",
+      "ja": "海外留学の奨学金に応募したいです。"
+    },
+    {
+      "it": "La fondazione assegna ogni anno dieci borse di studio.",
+      "ja": "その財団は毎年10件の奨学金を授与しています。"
+    },
+    {
+      "it": "La borsa di studio copre le tasse universitarie e parte delle spese di alloggio.",
+      "ja": "その奨学金は大学の授業料と住居費の一部を賄います。"
+    },
+    {
+      "it": "Il termine per richiedere la borsa di studio scade venerdì.",
+      "ja": "奨学金の申請期限は金曜日です。"
+    },
+    {
+      "it": "Ha vinto la borsa grazie agli ottimi risultati accademici.",
+      "ja": "彼は優秀な学業成績によって奨学金を獲得しました。"
+    },
+    {
+      "it": "Per mantenere la borsa di studio deve superare un certo numero di esami.",
+      "ja": "奨学金を継続して受給するには、一定数の試験に合格しなければなりません。"
+    },
+    {
+      "it": "Senza quella borsa di studio non avrebbe potuto continuare gli studi.",
+      "ja": "その奨学金がなければ、彼女は学業を続けられなかったでしょう。"
+    }
+  ]
 }
 ]
