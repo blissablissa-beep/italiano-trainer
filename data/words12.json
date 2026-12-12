@@ -4436,5 +4436,135 @@
       "ja": "すべての条件が満たされている場合に限り、申請を認めることができます。"
     }
   ]
+},
+{
+  "id": "contento",
+  "sid": "2026-00534",
+  "word": "contento",
+  "ipa": "/konˈtɛnto/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+    "pos": "adjective",
+    "label": {
+      "ja": "形容詞",
+      "it": "aggettivo qualificativo"
+    },
+    "forms": ["contento", "contenta", "contenti", "contente"],
+    "pattern": "essere, sembrare o rendere contento / contento di + nome, pronome o infinito / contento del, della… / contento che + congiuntivo / contento per + persona o evento"
+  },
+  "usage": {
+    "register": ["neutral"],
+    "medium": ["spoken", "written"],
+    "situations": ["conversation", "emotions", "family", "relationships", "work", "daily_life"]
+  },
+  "meaning": {
+    "ja": [
+      "望ましい出来事や結果を喜んでいる、うれしい",
+      "人・物・結果などに満足している、不満がない",
+      "ある行動をしたこと、またはこれからすることを喜ばしく思っている",
+      "人の成功や幸福を自分のことのように喜んでいる",
+      "要求が多くなく、与えられたものに満足している",
+      "ben contentoの形で、喜んで・もちろん、と積極的な同意を示す"
+    ],
+    "it": [
+      "Che prova gioia per un fatto o un risultato favorevole.",
+      "Soddisfatto di una persona, una cosa o una situazione e privo di motivi di lamentela.",
+      "Lieto di aver compiuto o di poter compiere una determinata azione.",
+      "Felice per il successo, la fortuna o il benessere di un'altra persona.",
+      "Che si accontenta di ciò che possiede o riceve senza pretendere molto.",
+      "Nell'espressione ben contento, pienamente disposto e lieto di fare qualcosa."
+    ]
+  },
+  "nuance": {
+    "ja": "contentoは日常的な「うれしい」と「満足している」の両方を表す。満足の対象には通常diを使い、Sono contento di te「君のことを誇らしく、うれしく思う」、Sono contento del risultato「結果に満足している」と言う。不定詞の前もcontento di vederti、主語の異なる節ではcontento che tu sia quiのように接続法を使う。人の成功や知らせを喜ぶ場合はcontento per te、contento per la notiziaも自然である。スペイン語では物・人に対する満足をestar contento con el resultado、estar contento con alguienのようにconで導くことが多いが、イタリア語ではcontento del risultato、contento di qualcunoが基本で、contento con teをその意味で直訳するのは通常不自然である。ただしスペイン語でも不定詞や節の前ではcontento de verte、contento de que…のようにdeを使うため、単純に常にconとなるわけではない。soddisfattoは期待や基準と照らした評価に重点があり、contentoはより広く素直な喜びにも使える。",
+    "it": "Contento esprime sia la gioia sia la soddisfazione ed è molto comune nella lingua quotidiana. L'oggetto della soddisfazione è introdotto normalmente da di: Sono contento di te, Sono contento del risultato. Si usa di anche davanti all'infinito, come in contento di vederti, mentre una proposizione con soggetto proprio è introdotta da che con il congiuntivo: contento che tu sia qui. Per esprimere partecipazione alla fortuna altrui o la causa lieta è comune per: contento per te, contento per la notizia. In spagnolo, davanti a una persona o a una cosa, è frequente contento con: contento con el resultado; in italiano il normale equivalente è contento del risultato, non contento con il risultato. Tuttavia anche lo spagnolo usa de davanti a un infinito o a una proposizione, per esempio contento de verte. Soddisfatto sottolinea più spesso una valutazione rispetto ad aspettative o criteri; contento può indicare anche una gioia semplice e spontanea."
+  },
+  "etymology": {
+    "ja": "ラテン語contentus「満足した」に由来する。これはcontinēre「一緒に保つ、範囲内に収める」の過去分詞で、もともと「自分の持つ範囲内にとどまり、それで足りるとする」という観念を持つ。同じ語源からイタリア語contenere「含む、抑える」も生じている。",
+    "it": "Deriva dal latino contentus, participio passato di continēre, «contenere, mantenere entro certi limiti». Dal senso di chi si mantiene entro ciò che possiede e lo considera sufficiente si è sviluppato il valore di «soddisfatto, lieto». Alla stessa famiglia appartiene contenere."
+  },
+  "minimal": [
+    {
+      "word": "contento",
+      "ja": "日常的な喜びと、物事に不満がない満足の両方を表す",
+      "it": "esprime comunemente sia gioia sia soddisfazione"
+    },
+    {
+      "word": "soddisfatto",
+      "ja": "結果が期待・要求・基準を満たしたという評価に重点がある",
+      "it": "sottolinea che un risultato corrisponde ad aspettative, esigenze o criteri"
+    },
+    {
+      "word": "felice",
+      "ja": "より強い喜び、幸福な状態、人生全体の幸せも表せる",
+      "it": "indica una gioia più intensa o una condizione generale di felicità"
+    },
+    {
+      "word": "lieto",
+      "ja": "うれしい・喜ばしいを表す、やや改まった語",
+      "it": "esprime gioia o disponibilità con un tono spesso più formale"
+    },
+    {
+      "word": "appagato",
+      "ja": "欲求や願望が深く満たされた充足感を表す",
+      "it": "indica una sensazione profonda di compimento e pienezza"
+    }
+  ],
+  "synonyms": ["felice", "soddisfatto", "lieto", "allegro", "appagato", "compiaciuto"],
+  "equivalents": {
+    "en": ["happy", "glad", "pleased", "content"],
+    "de": ["froh", "zufrieden", "glücklich"],
+    "fr": ["content", "heureux", "satisfait"],
+    "es": ["contento", "feliz", "satisfecho"]
+  },
+  "collocations": [
+    {"it": "essere contento di qualcosa", "ja": "何かに満足している・何かを喜んでいる"},
+    {"it": "essere contento di qualcuno", "ja": "誰かのことをうれしく思う・誰かに満足している"},
+    {"it": "essere contento del risultato", "ja": "結果に満足している"},
+    {"it": "essere contento di te", "ja": "君のことをうれしく、誇らしく思う"},
+    {"it": "essere contento di vederti", "ja": "君に会えてうれしい"},
+    {"it": "essere contento di aver accettato", "ja": "引き受けたことをよかったと思う"},
+    {"it": "essere contento che tu sia qui", "ja": "君がここにいてくれてうれしい"},
+    {"it": "essere contento per qualcuno", "ja": "誰かのために喜ぶ"},
+    {"it": "essere contento per la notizia", "ja": "その知らせを喜んでいる"},
+    {"it": "rendere contento qualcuno", "ja": "誰かを喜ばせる"},
+    {"it": "ben contento", "ja": "喜んで・もちろん"},
+    {"it": "contento come una Pasqua", "ja": "非常にうれしそうな・大喜びの"}
+  ],
+  "examples": [
+    {
+      "it": "Sono contento del risultato.",
+      "ja": "私は結果に満足しています。"
+    },
+    {
+      "it": "Sono molto contenta di vederti.",
+      "ja": "あなたに会えてとてもうれしいです。"
+    },
+    {
+      "it": "Siamo contenti che tu sia qui con noi.",
+      "ja": "君が私たちと一緒にここにいてくれて、うれしいです。"
+    },
+    {
+      "it": "Tuo padre è contento di te.",
+      "ja": "君のお父さんは君のことをうれしく、誇らしく思っています。"
+    },
+    {
+      "it": "Sono davvero contento per te e per il tuo nuovo lavoro.",
+      "ja": "君と君の新しい仕事のことを、心からうれしく思います。"
+    },
+    {
+      "it": "Non è contenta del servizio ricevuto.",
+      "ja": "彼女は受けたサービスに満足していません。"
+    },
+    {
+      "it": "Ti aiuterò ben contento.",
+      "ja": "喜んで君を手伝います。"
+    },
+    {
+      "it": "Quando ha ricevuto il regalo, era contento come una Pasqua.",
+      "ja": "プレゼントを受け取ったとき、彼は大喜びでした。"
+    }
+  ]
 }
 ]
