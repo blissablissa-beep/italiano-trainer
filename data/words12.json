@@ -4697,5 +4697,137 @@
       "ja": "その奨学金がなければ、彼女は学業を続けられなかったでしょう。"
     }
   ]
+},
+{
+  "id": "abbondante",
+  "sid": "2026-00536",
+  "word": "abbondante",
+  "ipa": "/abbonˈdante/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+    "pos": "adjective",
+    "label": {
+      "ja": "形容詞",
+      "it": "aggettivo qualificativo"
+    },
+    "forms": ["abbondante", "abbondanti"],
+    "pattern": "nome + abbondante / abbondante + nome / quantità o durata + abbondante / essere abbondante / essere abbondante con + alimento o risorsa"
+  },
+  "usage": {
+    "register": ["neutral"],
+    "medium": ["spoken", "written"],
+    "situations": ["conversation", "cooking", "food", "weather", "nature", "description", "measurement"]
+  },
+  "meaning": {
+    "ja": [
+      "必要量を超えるほど多く存在する、豊富な・十分な",
+      "食べ物・飲み物などの量が多い、たっぷりした・ボリュームのある",
+      "雨・雪・水・収穫などが大量の、豊かな",
+      "髪・植物・装飾などが密で量の多い、ふさふさした",
+      "時間・重量・数量の後に置かれ、その数値を少し上回る",
+      "人の体つきや輪郭などが豊満な、ふっくらした",
+      "abbondante conの形で、材料などを惜しまず多めに使う"
+    ],
+    "it": [
+      "Presente in quantità grande, superiore al necessario o comunque sufficiente con larghezza.",
+      "Copioso e consistente, con riferimento soprattutto a cibi, bevande o porzioni.",
+      "Cospicuo per quantità o intensità, con riferimento a pioggia, neve, acqua o raccolti.",
+      "Folto o ricco, con riferimento a capelli, vegetazione, decorazioni o elementi simili.",
+      "Posposto a una misura di tempo, peso o quantità, indica che il valore viene leggermente superato.",
+      "Pieno e prosperoso, con riferimento alla corporatura o alle forme di una persona.",
+      "Nella costruzione abbondante con, generoso nell'uso di un ingrediente o di una risorsa."
+    ]
+  },
+  "nuance": {
+    "ja": "abbondanteは単なる「多い」ではなく、必要量を十分に満たし、しばしばそれを上回る量を表す。un pasto abbondanteは品数や量が多く満腹になる食事、piogge abbondantiは大量の雨を意味する。数量表現の後ではun'ora abbondante「1時間を少し超える時間」、due chili abbondanti「2キロ強」のように基準をやや上回ることを示し、scarso「～弱」の反対になる。numerosoはpersone、errori、partecipantiのような数えられる複数の要素が多いことに適し、abbondanteは水・食事・雨・髪など量や密度として捉える対象に広く使う。riccoは種類・内容・価値が充実していること、copiosoは量の多さを表すやや改まった語である。料理で「たっぷり加える」と動作を修飾する場合は副詞abbondantementeが基本だが、口語ではSii abbondante con il formaggio「チーズをたっぷり使って」のようにも言える。",
+    "it": "Abbondante non significa soltanto «molto», ma suggerisce una quantità che soddisfa largamente il bisogno e spesso supera il necessario. Un pasto abbondante è ricco e sostanzioso; piogge abbondanti sono precipitazioni copiose. Dopo una misura, un'ora abbondante o due chili abbondanti indicano un valore leggermente superiore a quello dichiarato e si oppongono a un'ora scarsa o due chili scarsi. Numeroso si riferisce soprattutto a molti elementi contabili, come persone o errori; abbondante è naturale con sostanze, cibi, fenomeni e insiemi considerati per quantità o densità. Ricco sottolinea spesso varietà, contenuto o valore; copioso è più formale. Per modificare un verbo si usa normalmente abbondantemente, ma nel parlato è possibile Sii abbondante con il formaggio."
+  },
+  "etymology": {
+    "ja": "ラテン語abundans、属格abundantis「豊富な、あふれる」に由来し、動詞abundare「あふれる、豊富にある」の現在分詞である。abundareは水が岸を越えてあふれるという観念と結びつき、unda「波、水」と同じ語族に属する。そこから物・食料・資源などが必要以上に多くある意味へ発達した。",
+    "it": "Deriva dal latino abundans, participio presente di abundare, «traboccare, essere in grande quantità». Il verbo è collegato alla famiglia di unda, «onda, acqua», e richiama originariamente l'immagine dell'acqua che supera i propri limiti. Da questa idea si è sviluppato il significato generale di grande disponibilità o quantità."
+  },
+  "minimal": [
+    {
+      "word": "abbondante",
+      "ja": "必要を十分に満たし、しばしばそれを上回るほど量が多い",
+      "it": "presente in quantità larga e spesso superiore al necessario"
+    },
+    {
+      "word": "numeroso",
+      "ja": "人・物・事例など、数えられる要素の数が多い",
+      "it": "composto da un grande numero di elementi contabili"
+    },
+    {
+      "word": "ricco",
+      "ja": "種類・内容・価値・栄養などが充実している",
+      "it": "dotato di grande varietà, contenuto, valore o sostanza"
+    },
+    {
+      "word": "copioso",
+      "ja": "量が非常に多いことを表す、やや文章語的な語",
+      "it": "molto abbondante, spesso in un registro più formale"
+    },
+    {
+      "word": "scarso",
+      "ja": "必要量に足りない、または数量表現の後で基準を少し下回る",
+      "it": "insufficiente oppure leggermente inferiore a una misura indicata"
+    }
+  ],
+  "synonyms": ["copioso", "ricco", "consistente", "generoso", "cospicuo", "florido"],
+  "equivalents": {
+    "en": ["abundant", "plentiful", "ample", "copious"],
+    "de": ["reichlich", "üppig", "ausgiebig", "im Überfluss vorhanden"],
+    "fr": ["abondant", "copieux", "ample"],
+    "es": ["abundante", "copioso", "amplio"]
+  },
+  "collocations": [
+    {"it": "un pasto abbondante", "ja": "量の多い、たっぷりした食事"},
+    {"it": "una colazione abbondante", "ja": "ボリュームのある朝食"},
+    {"it": "una porzione abbondante", "ja": "大盛り・たっぷりした一人前"},
+    {"it": "abbondante acqua", "ja": "たっぷりの水"},
+    {"it": "piogge abbondanti", "ja": "大量の雨・豊富な降雨"},
+    {"it": "nevicate abbondanti", "ja": "大量の降雪"},
+    {"it": "un raccolto abbondante", "ja": "豊作・豊富な収穫"},
+    {"it": "una vegetazione abbondante", "ja": "豊かな植生"},
+    {"it": "capelli abbondanti", "ja": "量の多い、ふさふさした髪"},
+    {"it": "un'ora abbondante", "ja": "1時間強"},
+    {"it": "due chili abbondanti", "ja": "2キロ強"},
+    {"it": "essere abbondante con il formaggio", "ja": "チーズをたっぷり使う"}
+  ],
+  "examples": [
+    {
+      "it": "Abbiamo fatto una colazione abbondante prima di partire.",
+      "ja": "私たちは出発前にたっぷり朝食を取りました。"
+    },
+    {
+      "it": "Cuoci la pasta in abbondante acqua salata.",
+      "ja": "パスタをたっぷりの塩水でゆでてください。"
+    },
+    {
+      "it": "Le piogge abbondanti hanno fatto salire il livello del fiume.",
+      "ja": "大量の雨によって川の水位が上昇しました。"
+    },
+    {
+      "it": "Quest'anno gli agricoltori prevedono un raccolto abbondante.",
+      "ja": "今年、農家は豊作を見込んでいます。"
+    },
+    {
+      "it": "Il ristorante serve porzioni molto abbondanti.",
+      "ja": "そのレストランは非常に量の多い料理を出します。"
+    },
+    {
+      "it": "Per arrivare in cima abbiamo camminato per un'ora abbondante.",
+      "ja": "頂上へ着くまで、私たちは1時間強歩きました。"
+    },
+    {
+      "it": "La valigia pesa due chili abbondanti più del limite consentito.",
+      "ja": "そのスーツケースは許容限度を2キロ強超えています。"
+    },
+    {
+      "it": "Con il parmigiano puoi essere abbondante.",
+      "ja": "パルメザンチーズはたっぷり使って構いません。"
+    }
+  ]
 }
 ]
