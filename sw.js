@@ -1,5 +1,5 @@
 const CACHE_NAME =
-  "italiano-trainer-v9";
+  "italiano-trainer-v10";
 
 const ASSETS = [
   "./",

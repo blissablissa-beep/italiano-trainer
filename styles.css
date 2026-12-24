@@ -320,3 +320,72 @@ details[open]>summary:after{transform:rotate(90deg)}
 .quiz-missed{margin:8px 0;padding-left:20px;line-height:1.7}
 .grade.active{border-color:var(--green);background:var(--green2);color:var(--green);font-weight:800}
 @media(max-width:700px){.quiz-card{padding:22px 20px}.quiz-prompt{font-size:23px}}
+
+/* ===== 海図／星図テーマ (2026-12-24) =====
+   ライト=昼の航海（生成り地・座標グリッド・紺の罫・破線内枠）
+   ダーク=夜の航海（深い紺地・星の点・金の罫）
+   イタリアの緑・赤は控えめなアクセントとして残す */
+:root{--ink:#22364f;--muted:#5d7189;--paper:#f3ecd9;--card:rgba(255,252,242,.96);--line:#b9c6d2;--green:#14684e;--green2:#e2ece4;--terracotta:#a63a44;--gold:#a87f14;--navy:#31567a;--navy-deep:#22364f;--shadow:0 3px 10px rgba(40,60,85,.16)}
+body{background:
+  repeating-linear-gradient(0deg,rgba(49,86,122,.07) 0 1px,transparent 1px 44px),
+  repeating-linear-gradient(90deg,rgba(49,86,122,.07) 0 1px,transparent 1px 44px),
+  radial-gradient(ellipse 120% 90% at 50% 0%,#f8f3e2,#f0e7cd 60%,#e4d6b2);
+  background-attachment:fixed}
+.topbar{background:rgba(243,236,217,.92);border-bottom:1px solid rgba(49,86,122,.4)}
+.brand{color:var(--navy-deep)}
+.eyebrow{color:var(--navy)}
+.intro h1{color:var(--navy-deep)}
+.intro h1 em{color:var(--terracotta)}
+.tab.active{color:var(--navy-deep);border-bottom-color:var(--terracotta)}
+.tab.active span{background:var(--navy);color:#f4f7fb}
+.card{border:1px solid var(--navy);outline:1px dashed rgba(49,86,122,.5);outline-offset:-6px}
+.word{color:var(--navy-deep)}
+.badge{color:var(--navy);background:rgba(49,86,122,.07)}
+.badge.level{color:#f4f7fb;background:linear-gradient(160deg,#8c2f39,#641d26)}
+.badge.usage{background:#eef0e2;color:#5c6b3c}
+.label{color:var(--navy)}
+.minimal b{color:var(--terracotta)}
+.filter-panel,.word-index{border:1px solid var(--navy);outline:1px dashed rgba(49,86,122,.4);outline-offset:-6px}
+.filter-chip.active{border-color:var(--navy-deep);background:linear-gradient(160deg,#3a628a,#26476a);color:#f4f7fb}
+.mini-badge{background:linear-gradient(160deg,#8c2f39,#641d26)}
+.index-word{color:var(--navy-deep)}
+.index-arrow{color:var(--navy)}
+.back-link{color:var(--navy)}
+.quiz-next{background:linear-gradient(160deg,#3a628a,#26476a);border-color:#26476a}
+.quiz-choice.quiz-correct{border-color:var(--green);background:var(--green2)}
+.grade.active{border-color:var(--navy);background:rgba(49,86,122,.08);color:var(--navy-deep)}
+.speak-button{color:var(--navy);background:rgba(49,86,122,.08)}
+
+.dark{--ink:#e8e2cc;--muted:#9db2c9;--paper:#0f1c30;--card:rgba(18,32,54,.94);--line:rgba(168,195,221,.35);--green:#5fb598;--green2:#1d3448;--terracotta:#e08a8f;--gold:#d9bc7a;--navy:#a8c3dd;--navy-deep:#e3c98c;--shadow:0 6px 18px rgba(0,0,0,.55)}
+.dark body,.dark{background:
+  radial-gradient(circle 1px at 12% 18%,rgba(255,250,230,.85) 98%,transparent),
+  radial-gradient(circle 1px at 82% 10%,rgba(255,250,230,.75) 98%,transparent),
+  radial-gradient(circle 1.2px at 66% 30%,rgba(255,250,230,.65) 98%,transparent),
+  radial-gradient(circle 1px at 28% 62%,rgba(255,250,230,.6) 98%,transparent),
+  radial-gradient(circle 1px at 90% 74%,rgba(255,250,230,.7) 98%,transparent),
+  repeating-linear-gradient(0deg,rgba(168,195,221,.06) 0 1px,transparent 1px 44px),
+  repeating-linear-gradient(90deg,rgba(168,195,221,.06) 0 1px,transparent 1px 44px),
+  radial-gradient(ellipse 120% 90% at 50% 0%,#16263f,#0f1c30 60%,#0a1424);
+  background-attachment:fixed}
+.dark .topbar{background:rgba(10,20,36,.88);border-bottom:1px solid rgba(217,188,122,.35)}
+.dark .brand{color:#e3c98c}
+.dark .search,.dark .tool-btn,.dark .pill,.dark .icon-btn,.dark .bookmark,.dark .grade{background:rgba(18,32,54,.94)}
+.dark .card{border:1px solid rgba(217,188,122,.55);outline:1px dashed rgba(217,188,122,.45)}
+.dark .word,.dark .index-word{color:#f4ecd6}
+.dark .badge{color:#d9e4f0;background:rgba(168,195,221,.08)}
+.dark .badge.level{color:#f7ead0;background:linear-gradient(160deg,#93333e,#641d26)}
+.dark .badge.usage{background:#2c3a2e;color:#b9d3ae}
+.dark .chip,.dark .conjugation{background:rgba(13,26,45,.9)}
+.dark .filter-panel,.dark .word-index{border:1px solid rgba(217,188,122,.45);outline:1px dashed rgba(217,188,122,.35)}
+.dark .filter-chip{color:var(--muted)}
+.dark .filter-chip.active{color:#0f1c30;background:linear-gradient(160deg,#e8cf96,#c9a961);border-color:#e8cf96}
+.dark .tab.active{color:#e8cf96;border-bottom-color:#c9a961}
+.dark .tab.active span{background:linear-gradient(160deg,#e8cf96,#c9a961);color:#0f1c30}
+.dark .label{color:#c9a961}
+.dark .quiz-next{background:linear-gradient(160deg,#e8cf96,#c9a961);border-color:#e8cf96;color:#0f1c30}
+.dark .quiz-next:hover:not(:disabled){color:#0f1c30}
+.dark .grade.active{border-color:#c9a961;background:rgba(217,188,122,.14);color:#e8cf96}
+.dark .bookmark.on{background:#42391e}
+.dark .conj-table th,.dark .conj-table td{border-color:rgba(168,195,221,.25)}
+.dark .tab span{background:rgba(168,195,221,.18);color:#d9e4f0}
+.dark .grade-badge{color:#0f1c30}
