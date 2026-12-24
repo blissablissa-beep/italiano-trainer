@@ -86,6 +86,7 @@ const I18N = {
     sortAlpha: "ABC順",
     sortGrade: "理解度順",
     quiz: "Quiz",
+    showMore: "さらに表示",
     quizTitle: "10問クイズ",
     quizIntro: "意味4択と例文穴埋めを半々で出題します。",
     quizAll: "全カードから",
@@ -148,6 +149,7 @@ const I18N = {
     sortAlpha: "Ordine alfabetico",
     sortGrade: "Per livello di conoscenza",
     quiz: "Quiz",
+    showMore: "Mostra altre",
     quizTitle: "Quiz di 10 domande",
     quizIntro: "Metà domande sul significato, metà frasi da completare.",
     quizAll: "Tutte le carte",
@@ -176,6 +178,8 @@ const I18N = {
   }
 };
 
+const INDEX_PAGE_SIZE = 120;
+
 const state = {
   words: [],
   mode: "today",
@@ -187,6 +191,7 @@ const state = {
   sort: "alpha",
   todayOverride: null,
   currentWordId: null,
+  indexLimit: INDEX_PAGE_SIZE,
 
   bookmarks: new Set(
     JSON.parse(
@@ -1739,12 +1744,14 @@ function makeWordIndex(words) {
     return $("#emptyTemplate").innerHTML;
   }
 
+  const shown = words.slice(0, state.indexLimit);
+
   return `
     <div
       class="word-index"
       role="list"
     >
-      ${words
+      ${shown
         .map(word => `
           <a
             class="word-link"
@@ -1755,10 +1762,6 @@ function makeWordIndex(words) {
           >
             <span class="index-word">
               ${escapeHtml(word.word)}
-            </span>
-
-            <span class="index-ipa">
-              ${escapeHtml(word.ipa)}
             </span>
 
             <span class="index-meta">
@@ -1779,26 +1782,28 @@ function makeWordIndex(words) {
               <span class="mini-badge">
                 ${escapeHtml(word.level)}
               </span>
-
-              <span>
-                ${escapeHtml(
-                  text.typeLabels[
-                    normalizePos(word)
-                  ]
-                )}
-              </span>
-            </span>
-
-            <span
-              class="index-arrow"
-              aria-hidden="true"
-            >
-              ›
             </span>
           </a>
         `)
         .join("")}
     </div>
+
+    ${
+      words.length > shown.length
+        ? `
+          <div class="show-more-row">
+            <button
+              class="show-more"
+              id="showMoreIndex"
+              type="button"
+            >
+              ${text.showMore}
+              (${shown.length} / ${words.length})
+            </button>
+          </div>
+        `
+        : ""
+    }
   `;
 }
 
@@ -2268,6 +2273,14 @@ document.addEventListener(
       return;
     }
 
+    if (
+      event.target.closest("#showMoreIndex")
+    ) {
+      state.indexLimit += INDEX_PAGE_SIZE;
+      render();
+      return;
+    }
+
     const tabButton =
       event.target.closest(".tab");
 
@@ -2278,6 +2291,7 @@ document.addEventListener(
         tabButton.dataset.mode;
 
       state.query = "";
+      state.indexLimit = INDEX_PAGE_SIZE;
 
       $("#searchInput").value = "";
 
@@ -2293,6 +2307,7 @@ document.addEventListener(
     if (levelButton) {
       state.level =
         levelButton.dataset.level;
+      state.indexLimit = INDEX_PAGE_SIZE;
 
       render();
       return;
@@ -2306,6 +2321,7 @@ document.addEventListener(
     if (posButton) {
       state.pos =
         posButton.dataset.pos;
+      state.indexLimit = INDEX_PAGE_SIZE;
 
       render();
       return;
@@ -2320,6 +2336,7 @@ document.addEventListener(
       state.grade =
         gradeFilterButton.dataset
           .gradeFilter;
+      state.indexLimit = INDEX_PAGE_SIZE;
 
       render();
       return;
@@ -2333,6 +2350,7 @@ document.addEventListener(
     if (sortButton) {
       state.sort =
         sortButton.dataset.sort;
+      state.indexLimit = INDEX_PAGE_SIZE;
 
       render();
       return;
@@ -2392,6 +2410,7 @@ $("#searchInput").addEventListener(
 
     state.query =
       event.target.value.trim();
+    state.indexLimit = INDEX_PAGE_SIZE;
 
     render();
   }
