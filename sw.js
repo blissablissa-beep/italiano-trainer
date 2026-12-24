@@ -1,5 +1,5 @@
 const CACHE_NAME =
-  "italiano-trainer-v7";
+  "italiano-trainer-v8";
 
 const ASSETS = [
   "./",
@@ -9,6 +9,9 @@ const ASSETS = [
   "./app.js",
   "./manifest.webmanifest",
   "./icon.svg",
+  "./icons/icon-192.svg",
+  "./icons/icon-512.svg",
+  "./icons/apple-touch-icon.svg",
   "./data/words.json",
   "./data/words2.json",
   "./data/words3.json",

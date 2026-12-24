@@ -22,12 +22,20 @@
 
   <link
     rel="icon"
-    href="./icon.svg"
+    type="image/svg+xml"
+    sizes="192x192"
+    href="./icons/icon-192.svg"
+  >
+
+  <link
+    rel="apple-touch-icon"
+    sizes="180x180"
+    href="./icons/apple-touch-icon.svg"
   >
 
   <link
     rel="stylesheet"
-    href="./styles.css?v=4"
+    href="./styles.css?v=5"
   >
 </head>
 
@@ -155,6 +163,25 @@
             0
           </span>
         </button>
+        <button
+          class="tab"
+          data-mode="quiz"
+          type="button"
+        >
+          <b
+            class="tab-label"
+            id="quizLabel"
+          >
+            Quiz
+          </b>
+
+          <span
+            class="tab-count"
+            id="quizCount"
+          >
+            10
+          </span>
+        </button>
       </nav>
 
       <div class="tools">
@@ -237,7 +264,7 @@
   </template>
 
   <script
-    src="./app.js?v=4"
+    src="./app.js?v=5"
     defer
   ></script>
 </body>

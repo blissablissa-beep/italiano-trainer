@@ -85,6 +85,24 @@ const I18N = {
     unrated: "未評価",
     sortAlpha: "ABC順",
     sortGrade: "理解度順",
+    quiz: "Quiz",
+    quizTitle: "10問クイズ",
+    quizIntro: "意味4択と例文穴埋めを半々で出題します。",
+    quizAll: "全カードから",
+    quizWeak: "苦手な語から",
+    quizBookmarks: "ブックマークから",
+    quizLast: "前回",
+    quizResult: "結果",
+    quizMissed: "間違えた語",
+    quizPerfect: "全問正解です。",
+    quizMeaningQ: "この語の意味は？",
+    quizClozeQ: "例文の空欄に入る語は？",
+    quizClozeNote: "選択肢は空欄の形に合わせてあります（不規則な活用では辞書形の場合があります。活用の違いは気にしないでください）。",
+    quizScore: "スコア",
+    quizCorrect: "正解。",
+    quizWrong: "残念。",
+    quizNext: "次の問題",
+    quizSeeResult: "結果を見る",
 
     typeLabels: {
       verb: "動詞",
@@ -129,6 +147,24 @@ const I18N = {
     unrated: "Senza valutazione",
     sortAlpha: "Ordine alfabetico",
     sortGrade: "Per livello di conoscenza",
+    quiz: "Quiz",
+    quizTitle: "Quiz di 10 domande",
+    quizIntro: "Metà domande sul significato, metà frasi da completare.",
+    quizAll: "Tutte le carte",
+    quizWeak: "Parole difficili",
+    quizBookmarks: "Preferiti",
+    quizLast: "Ultima volta",
+    quizResult: "Risultato",
+    quizMissed: "Parole sbagliate",
+    quizPerfect: "Punteggio perfetto.",
+    quizMeaningQ: "Che cosa significa questa parola?",
+    quizClozeQ: "Quale parola completa la frase?",
+    quizClozeNote: "Le opzioni sono adattate alla forma richiesta quando possibile (con forme irregolari possono restare all’infinito o alla forma base).",
+    quizScore: "Punteggio",
+    quizCorrect: "Corretto.",
+    quizWrong: "Non proprio.",
+    quizNext: "Domanda successiva",
+    quizSeeResult: "Vedi il risultato",
 
     typeLabels: {
       verb: "Verbi",
@@ -490,6 +526,764 @@ function getIndexWords() {
       }
     );
   });
+}
+
+// ==================================================
+// Quiz
+// ==================================================
+
+const QUIZ = {
+  scope: "all",
+  questions: [],
+  index: 0,
+  score: 0,
+  answered: false,
+  selected: -1,
+  finished: false,
+  historySaved: false,
+  wrong: []
+};
+
+const QUIZ_HISTORY_KEY = "itn_quiz_history";
+
+const QUIZ_FUNCTION_WORDS = new Set([
+  "mi", "ti", "si", "ci", "vi", "lo", "la", "li", "le", "gli", "ne",
+  "il", "i", "un", "uno", "una", "del", "dello", "della", "dei",
+  "degli", "delle", "al", "allo", "alla", "ai", "agli", "alle",
+  "dal", "dallo", "dalla", "dai", "dagli", "dalle", "nel", "nello",
+  "nella", "nei", "negli", "nelle", "sul", "sullo", "sulla", "sui",
+  "sugli", "sulle", "col", "coi",
+  "sono", "sei", "è", "siamo", "siete", "ero", "eri", "era",
+  "eravamo", "eravate", "erano", "sarò", "sarai", "sarà", "saremo",
+  "sarete", "saranno", "sia", "fossi", "fosse", "fossimo", "foste",
+  "fossero", "stato", "stata", "stati", "state", "essendo",
+  "ho", "hai", "ha", "abbiamo", "avete", "hanno", "avevo", "avevi",
+  "aveva", "avevamo", "avevate", "avevano", "avrò", "avrai", "avrà",
+  "avremo", "avrete", "avranno", "abbia", "avessi", "avesse",
+  "avessimo", "aveste", "avessero", "avendo", "avuto"
+]);
+
+function quizShuffle(items) {
+  const copy = [...items];
+
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+
+  return copy;
+}
+
+const quizNorm = value =>
+  String(value ?? "")
+    .replace(/[​‌‍]/g, "")
+    .replace(/[’‘]/g, "'")
+    .trim()
+    .toLocaleLowerCase()
+    .replace(/\s+/g, " ");
+
+function quizGloss(card, lang = state.lang) {
+  const senses =
+    card.meaning?.[lang] || card.meaning?.ja || [];
+  const first = String(senses[0] || "").trim();
+  return first.replace(/[。.]$/, "");
+}
+
+function quizGlossAll(card) {
+  const senses =
+    card.meaning?.[state.lang] || card.meaning?.ja || [];
+  const cleaned = senses
+    .map(sense => String(sense).trim().replace(/[。.]$/, ""))
+    .filter(Boolean);
+  return cleaned.length
+    ? cleaned.join(" ／ ")
+    : quizGloss(card);
+}
+
+const quizSynonymCache = new Map();
+const quizTokenCache = new Map();
+
+function quizSynonymWords(card) {
+  if (!quizSynonymCache.has(card.id)) {
+    quizSynonymCache.set(
+      card.id,
+      new Set(
+        (Array.isArray(card.synonyms) ? card.synonyms : [])
+          .map(item =>
+            quizNorm(
+              typeof item === "string" ? item : item?.word
+            )
+          )
+          .filter(Boolean)
+      )
+    );
+  }
+  return quizSynonymCache.get(card.id);
+}
+
+function quizMeaningTokens(card) {
+  if (quizTokenCache.has(card.id)) {
+    return quizTokenCache.get(card.id);
+  }
+
+  const stop = new Set([
+    "する", "している", "される", "こと", "もの", "ように",
+    "ため", "から", "まで", "ある", "いる", "なる", "れる",
+    "られる", "させる", "など", "的", "人", "物", "事",
+    "して", "いる", "てい", "でい", "にし", "をし", "があ",
+    "はあ", "こと", "もの", "ため", "よう", "ある", "なる",
+    "れる", "られ", "させ", "れた", "した", "する", "から",
+    "まで", "への", "との", "には", "では", "ても", "でも",
+    "その", "この", "あの", "それ", "これ", "自分", "相手",
+    "場合", "状態", "行為", "対象", "意味", "表現", "用法",
+    "di", "a", "da", "in", "con", "su", "per", "tra", "fra",
+    "il", "lo", "la", "i", "gli", "le", "un", "uno", "una",
+    "che", "e", "o", "non", "si", "come", "anche", "più",
+    "essere", "avere", "qualcosa", "qualcuno", "persona",
+    "cosa", "modo", "parte", "altro", "altra", "altri", "altre",
+    "questo", "questa", "quello", "quella", "proprio", "propria",
+    "stesso", "stessa", "molto", "molta", "fare", "dire",
+    "potere", "volere", "dovere", "riferito", "riferita",
+    "indica", "esprime", "usato", "usata"
+  ]);
+  const tokens = new Set();
+  const texts = [
+    ...(card.meaning?.ja || []),
+    ...(card.meaning?.it || [])
+  ];
+
+  for (const text of texts) {
+    const parts = String(text)
+      .toLocaleLowerCase()
+      .split(/[^a-zà-öø-ÿ぀-ヿ一-鿿]+/i);
+
+    for (const token of parts) {
+      if (token.length < 2 || stop.has(token)) continue;
+      tokens.add(token);
+
+      // Japanese glosses are phrases; index kanji/kana bigrams so
+      // near-synonyms sharing a content word are also excluded.
+      if (/[぀-ヿ一-鿿]/.test(token)) {
+        for (let i = 0; i + 2 <= token.length; i += 1) {
+          const bigram = token.slice(i, i + 2);
+          if (!stop.has(bigram)) tokens.add(bigram);
+        }
+      }
+    }
+  }
+
+  quizTokenCache.set(card.id, tokens);
+  return tokens;
+}
+
+function quizMeaningOverlap(a, b) {
+  let shared = 0;
+  for (const token of a) {
+    if (b.has(token)) {
+      shared += 1;
+      if (shared >= 2) return shared;
+    }
+  }
+  return shared;
+}
+
+// keyOf(other) returns an array of uniqueness keys (e.g. the gloss in
+// each language); every key must be new so labels never repeat.
+function quizDistractors(card, keyOf) {
+  const synonyms = quizSynonymWords(card);
+  const ownTokens = quizMeaningTokens(card);
+  const ownKeys = keyOf(card).map(quizNorm);
+
+  const usable = state.words.filter(other => {
+    if (other === card) return false;
+    if (quizNorm(other.word) === quizNorm(card.word)) return false;
+    if (synonyms.has(quizNorm(other.word))) return false;
+    if (quizSynonymWords(other).has(quizNorm(card.word))) {
+      return false;
+    }
+    if (
+      quizMeaningOverlap(ownTokens, quizMeaningTokens(other)) >= 2
+    ) {
+      return false;
+    }
+    const keys = keyOf(other);
+    return keys.length && keys.every(key => key);
+  });
+
+  const pos = normalizePos(card);
+  const tiers = [
+    usable.filter(
+      other =>
+        other.level === card.level &&
+        normalizePos(other) === pos
+    ),
+    usable.filter(other => normalizePos(other) === pos),
+    usable.filter(other => other.level === card.level),
+    usable
+  ];
+
+  const picked = [];
+  const seen = new Set(ownKeys);
+
+  for (const tier of tiers) {
+    for (const other of quizShuffle(tier)) {
+      const keys = keyOf(other).map(quizNorm);
+      if (keys.some(key => seen.has(key))) continue;
+      keys.forEach(key => seen.add(key));
+      picked.push(other);
+      if (picked.length === 3) return picked;
+    }
+  }
+
+  return picked;
+}
+
+// Expand "accorto/a" -> ["accorto", "accorta"], "accorti/e" -> ...
+function quizExpandSlash(token) {
+  if (!token.includes("/")) return [token];
+  const [left, right] = token.split("/");
+  if (!left || !right) return [left || token];
+  if (right.length >= left.length) return [left, right];
+  return [left, left.slice(0, left.length - right.length) + right];
+}
+
+// Content tokens of a conjugated form string, dropping pronouns,
+// articles and auxiliaries ("mi sono accorto/a" -> accorto, accorta).
+function quizFormTokens(form) {
+  const cleaned = String(form ?? "")
+    .replace(/\([^)]*\)/g, " ")
+    .trim();
+  const tokens = [];
+
+  for (const raw of cleaned.split(/\s+/)) {
+    const token = raw.replace(/^[.,;:!?«»"“”]+|[.,;:!?«»"“”]+$/g, "");
+    if (!token) continue;
+    for (const variant of quizExpandSlash(token)) {
+      if (!QUIZ_FUNCTION_WORDS.has(quizNorm(variant))) {
+        tokens.push(variant);
+      }
+    }
+  }
+
+  return tokens;
+}
+
+// All surface forms of a card, each with the paradigm slot(s) it
+// occupies, so a distractor can be put into the same slot.
+function quizCardForms(card) {
+  const byForm = new Map();
+  const add = (form, slot) => {
+    for (const value of quizExpandSlash(
+      String(form ?? "").trim()
+    )) {
+      if (value.length < 2) continue;
+      const key = quizNorm(value);
+      if (!byForm.has(key)) {
+        byForm.set(key, { form: value, slots: [] });
+      }
+      byForm.get(key).slots.push(slot);
+    }
+  };
+
+  add(card.word, "base");
+  const grammar = card.grammar || {};
+  add(grammar.plural, "plural");
+  add(grammar.feminine, "feminine");
+  add(grammar.femininePlural, "femininePlural");
+  add(grammar.pastParticiple, "pastParticiple");
+  add(grammar.gerundPresent, "gerundPresent");
+  (grammar.adjectiveForms || []).forEach((form, index) =>
+    add(form, `adj:${index}`)
+  );
+
+  if (card.conjugations) {
+    for (const [mood, tenses] of Object.entries(card.conjugations)) {
+      for (const [tense, forms] of Object.entries(tenses || {})) {
+        (forms || []).forEach((form, person) => {
+          quizFormTokens(form).forEach((token, tokenIndex) =>
+            add(token, `conj:${mood}|${tense}|${person}|${tokenIndex}`)
+          );
+        });
+      }
+    }
+  }
+
+  return [...byForm.values()];
+}
+
+function quizFormForSlot(card, slot, matched) {
+  const grammar = card.grammar || {};
+  const pick = value => {
+    if (!value) return null;
+    const variants = quizExpandSlash(String(value).trim());
+    const ending = quizNorm(matched).slice(-1);
+    return (
+      variants.find(
+        variant => quizNorm(variant).slice(-1) === ending
+      ) || variants[0]
+    );
+  };
+
+  if (slot === "base") return card.word;
+  if (slot === "plural") return pick(grammar.plural);
+  if (slot === "feminine") return pick(grammar.feminine);
+  if (slot === "femininePlural") {
+    return pick(grammar.femininePlural);
+  }
+  if (slot === "pastParticiple") {
+    return pick(grammar.pastParticiple);
+  }
+  if (slot === "gerundPresent") {
+    return pick(grammar.gerundPresent);
+  }
+  if (slot.startsWith("adj:")) {
+    return pick(
+      (grammar.adjectiveForms || [])[Number(slot.slice(4))]
+    );
+  }
+  if (slot.startsWith("conj:")) {
+    const [mood, tense, person, tokenIndex] =
+      slot.slice(5).split("|");
+    const forms = card.conjugations?.[mood]?.[tense];
+    const form = forms?.[Number(person)];
+    if (!form) return null;
+    const tokens = quizFormTokens(form);
+    if (!tokens.length) return null;
+    // Prefer the variant whose ending matches the blank's ending
+    // (e.g. accorta vs accorto); otherwise the token at the slot.
+    const ending = quizNorm(matched).slice(-1);
+    return (
+      tokens.find(
+        token => quizNorm(token).slice(-1) === ending
+      ) ||
+      tokens[Number(tokenIndex)] ||
+      tokens[0]
+    );
+  }
+  return null;
+}
+
+const quizCapitalizeLike = (label, matched) =>
+  /^[A-ZÀ-ÖØ-Þ]/.test(matched)
+    ? label.charAt(0).toLocaleUpperCase() + label.slice(1)
+    : label;
+
+// Put a distractor into the form the blank takes, using its own
+// paradigm where possible, then regular gender/number endings.
+function quizInflectChoice(other, cloze, card) {
+  const matched = cloze.matched;
+
+  if (quizNorm(matched) === quizNorm(card.word)) {
+    return {
+      label: quizCapitalizeLike(other.word, matched),
+      adjusted: true
+    };
+  }
+
+  for (const slot of cloze.slots) {
+    if (slot === "base") continue;
+    const form = quizFormForSlot(other, slot, matched);
+    if (form) {
+      return {
+        label: quizCapitalizeLike(form, matched),
+        adjusted: true
+      };
+    }
+  }
+
+  // Regular noun/adjective ending swap: -o/-a/-e -> -a/-i/-e etc.
+  const base = quizNorm(card.word);
+  const target = quizNorm(matched);
+  if (
+    !base.includes(" ") &&
+    !target.includes(" ") &&
+    base.length > 2 &&
+    target.length > 2 &&
+    base.slice(0, -1) === target.slice(0, -1) &&
+    /[aoei]$/.test(base) &&
+    /[aoei]$/.test(target) &&
+    /[aoei]$/.test(quizNorm(other.word)) &&
+    !other.word.includes(" ")
+  ) {
+    return {
+      label: quizCapitalizeLike(
+        other.word.slice(0, -1) + target.slice(-1),
+        matched
+      ),
+      adjusted: true
+    };
+  }
+
+  return {
+    label: quizCapitalizeLike(other.word, matched),
+    adjusted: false
+  };
+}
+
+const quizEscapeRegExp = value =>
+  value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+function quizCloze(card) {
+  const examples = (card.examples || []).filter(
+    example => example?.it
+  );
+  if (!examples.length) return null;
+
+  const candidates = quizCardForms(card)
+    .filter(entry => entry.form.length >= 2)
+    .sort((a, b) => b.form.length - a.form.length);
+
+  for (const example of quizShuffle(examples)) {
+    for (const entry of candidates) {
+      const pattern = new RegExp(
+        `(?<![A-Za-zÀ-ÖØ-öø-ÿ])${quizEscapeRegExp(entry.form).replace(
+          /['’]/g,
+          "['’]"
+        )}(?![A-Za-zÀ-ÖØ-öø-ÿ])`,
+        "i"
+      );
+      const match = example.it.match(pattern);
+      if (match) {
+        return {
+          sentence: example.it.replace(pattern, "_____"),
+          full: example.it,
+          fullJa: example.ja || "",
+          matched: match[0],
+          slots: entry.slots
+        };
+      }
+    }
+  }
+
+  return null;
+}
+
+function buildQuizQuestion(card, preferCloze) {
+  if (preferCloze) {
+    const cloze = quizCloze(card);
+    if (cloze) {
+      const distractors = quizDistractors(card, other =>
+        other === card
+          ? [cloze.matched]
+          : [quizInflectChoice(other, cloze, card).label]
+      );
+      if (distractors.length === 3) {
+        const choices = quizShuffle([
+          {
+            cardId: card.id,
+            label: cloze.matched,
+            correct: true,
+            adjusted: true
+          },
+          ...distractors.map(other => ({
+            cardId: other.id,
+            ...quizInflectChoice(other, cloze, card),
+            correct: false
+          }))
+        ]);
+        return {
+          type: "cloze",
+          cardId: card.id,
+          prompt: cloze.sentence,
+          full: cloze.full,
+          fullJa: cloze.fullJa,
+          noteNeeded:
+            quizNorm(cloze.matched) !== quizNorm(card.word),
+          choices
+        };
+      }
+    }
+  }
+
+  const distractors = quizDistractors(card, other => [
+    quizGloss(other, "ja"),
+    quizGloss(other, "it")
+  ]);
+  if (distractors.length < 3) return null;
+
+  return {
+    type: "meaning",
+    cardId: card.id,
+    prompt: card.word,
+    full: "",
+    fullJa: "",
+    noteNeeded: false,
+    choices: quizShuffle([
+      { cardId: card.id, label: "", correct: true },
+      ...distractors.map(other => ({
+        cardId: other.id,
+        label: "",
+        correct: false
+      }))
+    ])
+  };
+}
+
+function quizPool(scope) {
+  if (scope === "weak") {
+    return state.words.filter(card =>
+      ["again", "hard"].includes(gradeOf(card))
+    );
+  }
+  if (scope === "bookmarks") {
+    return state.words.filter(card =>
+      state.bookmarks.has(card.id)
+    );
+  }
+  if (scope.startsWith("level:")) {
+    const level = scope.slice(6);
+    return state.words.filter(card => card.level === level);
+  }
+  return state.words;
+}
+
+function startQuiz(scope) {
+  QUIZ.scope = scope;
+  QUIZ.questions = [];
+  QUIZ.index = 0;
+  QUIZ.score = 0;
+  QUIZ.answered = false;
+  QUIZ.selected = -1;
+  QUIZ.finished = false;
+  QUIZ.historySaved = false;
+  QUIZ.wrong = [];
+
+  for (const card of quizShuffle(quizPool(scope))) {
+    if (QUIZ.questions.length >= 10) break;
+    const question = buildQuizQuestion(
+      card,
+      QUIZ.questions.length % 2 === 1
+    );
+    if (question) QUIZ.questions.push(question);
+  }
+
+  render();
+}
+
+function saveQuizHistory() {
+  if (QUIZ.historySaved) return;
+  QUIZ.historySaved = true;
+  try {
+    const parsed = JSON.parse(
+      localStorage.getItem(QUIZ_HISTORY_KEY) || "[]"
+    );
+    const list = Array.isArray(parsed) ? parsed : [];
+    list.push({
+      date: new Date().toISOString(),
+      score: QUIZ.score,
+      total: QUIZ.questions.length,
+      scope: QUIZ.scope
+    });
+    localStorage.setItem(
+      QUIZ_HISTORY_KEY,
+      JSON.stringify(list.slice(-50))
+    );
+  } catch {
+    // History is optional; ignore storage failures.
+  }
+}
+
+function lastQuizHistory() {
+  try {
+    const parsed = JSON.parse(
+      localStorage.getItem(QUIZ_HISTORY_KEY) || "[]"
+    );
+    return Array.isArray(parsed) && parsed.length
+      ? parsed[parsed.length - 1]
+      : null;
+  } catch {
+    return null;
+  }
+}
+
+function quizScopeButtons(text) {
+  const button = (scope, label, count) => `
+    <button
+      class="quiz-btn"
+      type="button"
+      data-quiz-scope="${scope}"
+      ${count < 4 ? "disabled" : ""}
+    >
+      ${escapeHtml(label)}（${count}）
+    </button>
+  `;
+
+  return `
+    <div class="quiz-scopes">
+      ${button("all", text.quizAll, quizPool("all").length)}
+      ${button("weak", text.quizWeak, quizPool("weak").length)}
+      ${button(
+        "bookmarks",
+        text.quizBookmarks,
+        quizPool("bookmarks").length
+      )}
+      ${LEVELS.map(level =>
+        button(
+          `level:${level}`,
+          state.lang === "ja" ? `${level}から` : level,
+          quizPool(`level:${level}`).length
+        )
+      ).join("")}
+    </div>
+  `;
+}
+
+function renderQuiz() {
+  const text = I18N[state.lang];
+  const cardById = id =>
+    state.words.find(word => word.id === id);
+
+  if (!QUIZ.questions.length || QUIZ.finished) {
+    const last = lastQuizHistory();
+    return `
+      <section class="card quiz-card">
+        ${
+          QUIZ.finished
+            ? `
+              <h2 class="word">
+                ${text.quizResult}: ${QUIZ.score} / ${QUIZ.questions.length}
+              </h2>
+              ${
+                QUIZ.wrong.length
+                  ? `
+                    <h3 class="label">${text.quizMissed}</h3>
+                    <ul class="quiz-missed">
+                      ${QUIZ.wrong
+                        .map(
+                          card => `
+                            <li>
+                              <strong>${escapeHtml(card.word)}</strong>
+                              — ${escapeHtml(quizGlossAll(card))}
+                            </li>
+                          `
+                        )
+                        .join("")}
+                    </ul>
+                  `
+                  : `<p>${text.quizPerfect}</p>`
+              }
+            `
+            : `
+              <h2 class="word">${text.quizTitle}</h2>
+              <p class="quiz-intro">${text.quizIntro}</p>
+              ${
+                last
+                  ? `<p class="quiz-meta">${text.quizLast}: ${last.score} / ${last.total}</p>`
+                  : ""
+              }
+            `
+        }
+        ${quizScopeButtons(text)}
+      </section>
+    `;
+  }
+
+  const question = QUIZ.questions[QUIZ.index];
+  const card = cardById(question.cardId);
+  const isLast = QUIZ.index === QUIZ.questions.length - 1;
+
+  const choices = question.choices
+    .map((choice, index) => {
+      const label =
+        question.type === "meaning"
+          ? quizGloss(cardById(choice.cardId))
+          : choice.label;
+      const classes = ["quiz-btn", "quiz-choice"];
+      if (QUIZ.answered && choice.correct) {
+        classes.push("quiz-correct");
+      } else if (QUIZ.answered && index === QUIZ.selected) {
+        classes.push("quiz-wrong");
+      }
+      return `
+        <button
+          class="${classes.join(" ")}"
+          type="button"
+          data-quiz-choice="${index}"
+          ${QUIZ.answered ? "disabled" : ""}
+        >
+          ${escapeHtml(label)}
+        </button>
+      `;
+    })
+    .join("");
+
+  const feedback = QUIZ.answered
+    ? `
+      <div class="quiz-feedback">
+        <p>
+          ${
+            question.choices[QUIZ.selected]?.correct
+              ? text.quizCorrect
+              : text.quizWrong
+          }
+          <strong>${escapeHtml(card.word)}</strong>
+          — ${escapeHtml(quizGlossAll(card))}
+        </p>
+        ${
+          question.full
+            ? `
+              <p class="example">${escapeHtml(question.full)}</p>
+              ${
+                state.lang === "ja" && question.fullJa
+                  ? `<p class="translation">${escapeHtml(question.fullJa)}</p>`
+                  : ""
+              }
+            `
+            : ""
+        }
+        <div class="grade-box">
+          <span>${text.rate}</span>
+          <div class="grades">
+            ${["again", "hard", "good", "known"]
+              .map(
+                grade => `
+                  <button
+                    class="grade ${gradeOf(card) === grade ? "active" : ""}"
+                    data-grade="${grade}"
+                    data-id="${escapeHtml(card.id)}"
+                    type="button"
+                  >
+                    ${text[grade]}
+                  </button>
+                `
+              )
+              .join("")}
+          </div>
+        </div>
+        <button
+          class="quiz-btn quiz-next"
+          type="button"
+          data-quiz-next
+        >
+          ${isLast ? text.quizSeeResult : text.quizNext}
+        </button>
+      </div>
+    `
+    : "";
+
+  return `
+    <section class="card quiz-card">
+      <p class="quiz-meta">
+        ${QUIZ.index + 1} / ${QUIZ.questions.length}
+        ・ ${text.quizScore} ${QUIZ.score}
+      </p>
+      <h3 class="label">
+        ${
+          question.type === "cloze"
+            ? text.quizClozeQ
+            : text.quizMeaningQ
+        }
+      </h3>
+      ${
+        question.type === "cloze" && question.noteNeeded
+          ? `<p class="quiz-note">${text.quizClozeNote}</p>`
+          : ""
+      }
+      <h2 class="word quiz-prompt">${escapeHtml(question.prompt)}</h2>
+      <div class="quiz-choices">${choices}</div>
+      ${feedback}
+    </section>
+  `;
 }
 
 function makeSection(label, body) {
@@ -1148,6 +1942,11 @@ function render() {
   $("#bookmarkLabel").textContent =
     text.bookmarks;
 
+  $("#quizLabel").textContent =
+    text.quiz;
+
+  $("#quizCount").textContent = 10;
+
   $("#todayCount").textContent =
     Math.min(5, state.words.length);
 
@@ -1193,6 +1992,16 @@ function render() {
 
     return;
   }
+
+  if (state.mode === "quiz") {
+    $("#filterPanel").hidden = true;
+    document.querySelector(".tools").hidden = true;
+    $("#status").textContent = text.quizTitle;
+    $("#cards").innerHTML = renderQuiz();
+    return;
+  }
+
+  document.querySelector(".tools").hidden = false;
 
   const showIndex =
     state.mode !== "today" ||
@@ -1412,6 +2221,53 @@ document.addEventListener(
       return;
     }
 
+    const quizScopeButton =
+      event.target.closest("[data-quiz-scope]");
+
+    if (quizScopeButton) {
+      startQuiz(quizScopeButton.dataset.quizScope);
+      return;
+    }
+
+    const quizChoiceButton =
+      event.target.closest("[data-quiz-choice]");
+
+    if (quizChoiceButton) {
+      if (!QUIZ.answered) {
+        const question =
+          QUIZ.questions[QUIZ.index];
+        QUIZ.selected = Number(
+          quizChoiceButton.dataset.quizChoice
+        );
+        QUIZ.answered = true;
+
+        if (question.choices[QUIZ.selected]?.correct) {
+          QUIZ.score += 1;
+        } else {
+          const card = state.words.find(
+            word => word.id === question.cardId
+          );
+          if (card) QUIZ.wrong.push(card);
+        }
+
+        render();
+      }
+      return;
+    }
+
+    if (event.target.closest("[data-quiz-next]")) {
+      if (QUIZ.index >= QUIZ.questions.length - 1) {
+        QUIZ.finished = true;
+        saveQuizHistory();
+      } else {
+        QUIZ.index += 1;
+        QUIZ.answered = false;
+        QUIZ.selected = -1;
+      }
+      render();
+      return;
+    }
+
     const tabButton =
       event.target.closest(".tab");
 
@@ -1567,7 +2423,7 @@ Promise.all(
     "./data/words12.json"
   ].map(path =>
     fetch(
-      `${path}?v=3`,
+      `${path}?v=4`,
       {
         cache: "no-store"
       }
